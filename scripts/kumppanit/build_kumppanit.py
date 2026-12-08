@@ -7,7 +7,7 @@ Yksi tietolähde kolmelle paikalle kummallakin kielellä:
   2. etusivun kortin kuvaus   (kortin <p class="k-pcw"> + <p class="k-pcy">)
   3. etusivun avautuva paneeli (tausta, miksi valitsimme, tarjonta, lähteet)
 
-Nimisäännöt (verify-pages): Gare Energy, Roofit.Solar ja JSM vain FI-sivustolla, Soleron vain ET-sivustolla,
+Nimisäännöt (verify-pages): aurinkokatto.com (Gare Energy Oy), Roofit.Solar ja JSM vain FI-sivustolla, Soleron vain ET-sivustolla,
 EP Equipment ja Energen Nordic ei koskaan. Ajo: python3 scripts/kumppanit/build_kumppanit.py [--check]
 """
 import re, sys, html
@@ -32,7 +32,7 @@ SRC = {
     'ep-cat': dict(url=None, fi='EP Energy, luettelot C&amp;I Energy Storage Solutions ja Mobile Energy &amp; Storage Charging Solutions, 12/2025', et='EP Energy, kataloogid C&amp;I Energy Storage Solutions ja Mobile Energy &amp; Storage Charging Solutions, 12/2025'),
     'yrittajat-avant': dict(url='https://www.yrittajat.fi/uutiset/ylojarvella-kehitettiin-akku-joka-ratkaisee-ison-ongelman-toimii-40-asteen-lammossa-tai-30-asteen-pakkasessa', fi='Yrittäjät, 9.1.2024', et='Yrittäjät, 9.1.2024'),
     'avant-cube': dict(url='https://avanttecno.com/fi/wp-content/uploads/sites/7/2026/08/avant-power-cube47-esite-A4-FI-web.pdf', fi='Avant Power, OptiTemp Cube 47 -esite, 6/2026', et='Avant Power, OptiTemp Cube 47 brošüür, 6/2026'),
-    'gare': dict(url='https://aurinkokatto.com/yritysesittely/', fi='Gare Energy Oy, yritysesittely (luettu 9.11.2026)', et=None),
+    'gare': dict(url='https://aurinkokatto.com/yritysesittely/', fi='aurinkokatto.com, yritysesittely (luettu 9.11.2026)', et=None),
     'scan-en': dict(url='https://www.scanoffice.fi/in-english', fi='Scanoffice Oy, In English (luettu 9.11.2026)', et='Scanoffice Oy, In English (loetud 9.11.2026)'),
     'scan-pv': dict(url='https://scanoffice.fi/aurinkopaneelit/aurinkosahkojarjestelma/', fi='Scanoffice Oy, Aurinkosähköjärjestelmä (luettu 27.9.2026)', et='Scanoffice Oy, Aurinkosähköjärjestelmä (loetud 27.9.2026)'),
     'jsm': dict(url='https://www.jsmautomaatiosahko.fi/', fi='JSM Automaatiosähkö Oy, etusivu (luettu 9.11.2026)', et=None),
@@ -105,14 +105,17 @@ P = {
             why='Vedelikku sukeldatud ja köetav aku töötab nii pakases kui ka palavuses: teisaldatava Cube&nbsp;47 töötemperatuur on −30…+50&nbsp;°C. Mikrovõrk ühendab salvesti, kiirlaadimise ja oma tootmise depoodes, logistikas ja põllumajanduses. Vajadusel on kasutada Avanti kogu valik.',
             bg='Ylöjärvil tegutseva Avant Tecno akuettevõte. Avant Tecno on tuntud kompaktlaadurite poolest, mida tarnitakse kõigile mandritele. Töötajaid on umbes 450 ja käive oli 2023. aastal umbes 288&nbsp;miljonit eurot. Akud valmistatakse ise oma sukeljahutustehnoloogiaga, millele on taotletud mitu patenti.',
             o=['Energiasalvestid', 'Mikrovõrgud', 'Mobiilne energia ja laadimine', 'Võrguvälised lahendused'])),
+ # v61 (Madis 8.12.2026, Garen René): Gare-logo pois, kumppani näkyy nimellä aurinkokatto.com ja logolla Roofit.Solar + aurinkokatto.com
+ # (aurinkokatto.com-sivun ylätunnisteen logo, ladattu 8.12.2026). Yhtiön nimi Gare Energy Oy jää profiilin sijaintiriville.
  'gare-energy': dict(
-    name='Gare Energy Oy', site=('https://aurinkokatto.com/', 'aurinkokatto.com'), src=['gare'], cat=False, only='fi',
+    name='aurinkokatto.com', logo=('aurinkokatto', 'Roofit.Solar, aurinkokatto.com'),
+    site=('https://aurinkokatto.com/', 'aurinkokatto.com'), src=['gare'], cat=False, only='fi',
     link=('/aurinkosahko/#aurinkokatto', 'Aurinkokatto'),
-    img=('/assets/valikoima/gare-katto.webp', 900, 600, 'Talo, jonka konesaumakatto tuottaa aurinkosähköä, kuva: Gare Energy Oy', None),
-    fi=dict(w='Suomi · aurinkokatto.com · Roofit.Solarin virallinen kumppani Suomessa',
+    img=('/assets/valikoima/gare-katto.webp', 900, 600, 'Talo, jonka konesaumakatto tuottaa aurinkosähköä, kuva: aurinkokatto.com', None),
+    fi=dict(w='Suomi · Gare Energy Oy · Roofit.Solarin virallinen kumppani Suomessa',
             y='Aurinkokatto, kun katto uusitaan joka tapauksessa: katto ja voimala samassa tuotteessa.',
-            why='Kun katto uusitaan joka tapauksessa, aurinkokatto tekee katosta ja voimalasta yhden tuotteen. Gare suunnittelee ja asentaa järjestelmän ja vahvistaa sen toimivuuden ennen luovutusta. Se asentaa myös aurinkokatokset ja latauspisteet.',
-            bg='Suomalainen aurinkosähkön asennusyritys, joka on erikoistunut konesaumakattoihin. Gare on integroitujen aurinkokattojen valmistajan Roofit.Solarin virallinen kumppani Suomessa, 15 vuoden kokemuksella.',
+            why='Kun katto uusitaan joka tapauksessa, aurinkokatto tekee katosta ja voimalasta yhden tuotteen. Yritys suunnittelee ja asentaa järjestelmän ja vahvistaa sen toimivuuden ennen luovutusta. Se asentaa myös aurinkokatokset ja latauspisteet.',
+            bg='Suomalainen aurinkosähkön asennusyritys, joka on erikoistunut konesaumakattoihin. Se on integroitujen aurinkokattojen valmistajan Roofit.Solarin virallinen kumppani Suomessa, 15 vuoden kokemuksella.',
             o=['Aurinkokatot', 'Aurinkokatokset', 'Lataus katoksen alla', 'Asennus'])),
  'scanoffice': dict(
     name='Scanoffice Oy', site=('https://www.scanoffice.fi/', 'scanoffice.fi'), src=['scan-en', 'scan-pv'], cat=False,
@@ -237,19 +240,24 @@ def block(L):
 # Vaihtoehto (haara draft-logot-tuotteet, Martin 9.11.2026): kumppanikorttien ja -paneelien tilalle logot yhdessä rivissä,
 # ilman linkkejä kumppaneiden sivuille. Logot kumppaneiden omilta sivuilta 9.11.2026 (Avant Power: repossa ollut logo),
 # jäljitetty yksivärisiksi vektoreiksi (potrace) osion tekstin sävyyn: assets/kumppanit/logot/<id>.svg.
-# Nimisäännöt kuten muualla: Gare Energy ja JSM vain FI, Soleron vain ET, EP Energy piilossa.
+# Nimisäännöt kuten muualla: aurinkokatto.com (Gare Energy Oy) ja JSM vain FI, Soleron vain ET, EP Energy piilossa.
 LOGOT = {
  'fi': ['ralos', 'elecnova', 'avant-power', 'scanoffice', 'gare-energy', 'jsm'],
  'et': ['ralos', 'elecnova', 'avant-power', 'scanoffice', 'soleron'],
 }
 LOGO_ALA = 3900  # optinen koko: leveys × korkeus px, jotta pitkä sanamerkki ja neliömäinen merkki näyttävät yhtä suurilta
 LOGO_H = (17, 40)
-LOGO_SKAALA = {'elecnova': 0.88, 'ralos': 1.06}  # silmämääräinen tasaus: Elecnovan lihava sanamerkki, Ralosin ohut
+LOGO_SKAALA = {'elecnova': 0.88, 'ralos': 1.06, 'gare-energy': 1.2}  # silmämääräinen tasaus: Elecnovan lihava sanamerkki, Ralosin ohut,
+# aurinkokatto.com-logon kaksirivisyys (alarivi luettavaksi)
 LOGO_LABEL = {'fi': 'Kumppanimme', 'et': 'Meie partnerid'}
 
 
+def logo_file(pid):
+    return P[pid]['logo'][0] if P[pid].get('logo') else pid
+
+
 def logo_size(pid):
-    m = re.search(r'viewBox="0 0 (\d+(?:\.\d+)?) (\d+(?:\.\d+)?)"', open(ROOT + f'assets/kumppanit/logot/{pid}.svg', encoding='utf-8').read())
+    m = re.search(r'viewBox="0 0 (\d+(?:\.\d+)?) (\d+(?:\.\d+)?)"', open(ROOT + f'assets/kumppanit/logot/{logo_file(pid)}.svg', encoding='utf-8').read())
     w, h = float(m.group(1)), float(m.group(2))
     hh = min(max((LOGO_ALA * h / w) ** 0.5, LOGO_H[0]), LOGO_H[1]) * LOGO_SKAALA.get(pid, 1)
     return round(hh * w / h), round(hh)
@@ -261,7 +269,8 @@ def logos(L):
         if pid in PIILOTETUT:
             continue
         w, h = logo_size(pid)
-        li.append(f'<li><img src="/assets/kumppanit/logot/{pid}.svg" alt="{html.escape(P[pid]["name"], quote=True)}" '
+        alt = P[pid]['logo'][1] if P[pid].get('logo') else P[pid]['name']
+        li.append(f'<li><img src="/assets/kumppanit/logot/{logo_file(pid)}.svg" alt="{html.escape(alt, quote=True)}" '
                   f'width="{w}" height="{h}" loading="lazy" decoding="async"></li>')
     return (f'<div class="k-logos"><p class="k-logos-h" id="kl-h">{LOGO_LABEL[L]}</p>'
             f'<ul class="k-logos-r" aria-labelledby="kl-h">' + ''.join(li) + '</ul></div>')

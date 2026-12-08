@@ -823,3 +823,18 @@ tai tuotekatalogit. Tehty omaan haaraan vertailtavaksi draftin rinnalla (Netlify
 - Julkaistu mainiin Madiksen päätöksellä 10.11.2026 ("Avalda päris lehele").
 - AVOIN: LinkedIn-yrityssivun osoite (sameAs), Cube 47:n kaksi lähdettä, BattBankin myyntikanava, ET-sivun Scanoffice-tuotteet,
   kumppaniperustelut ja turvallisuuslauseet (Madiksen vahvistus).
+
+## v61 — aurinkokatto.com Garen tilalle (Madis 8.12.2026, Garen René)
+
+- René (Gare Energy Oy) pyysi: Gare-logo pois, esille aurinkokatto.com. Etusivun logorivissä on nyt aurinkokatto.com-sivun
+  ylätunnisteen logo "Roofit.Solar / aurinkokatto.com" (https://aurinkokatto.com/wp-content/uploads/aurinkokatto-roofit-solar-logo.png,
+  ladattu 8.12.2026; sama kuin Madiksen lähettämä kuva), jäljitetty yksiväriseksi vektoriksi kuten muut logot
+  (`assets/kumppanit/logot/aurinkokatto.svg`, potracer; `gare-energy.svg` poistettu). Alt "Roofit.Solar, aurinkokatto.com".
+  `build_kumppanit.py`: kumppanilla voi olla `logo=(tiedosto, alt)`; LOGO_SKAALA 1,2, jotta alarivi on luettava.
+- Kumppanin näkyvä nimi Suomen sivustolla on aurinkokatto.com: profiili, kumppanimatriisi, Meistä-ruudukko, aurinkosähkö- ja
+  lataussivun ingressit, tuotekorttien valmistajarivi, kuvien kuvaajat, lähteiden nimet ja llms.txt. Yhtiön nimi Gare Energy Oy
+  jää profiilin sijaintiriville; tuotenimi Gare Solar Carport ja ankkuri #gare-energy ennallaan (linkit eivät katkea).
+- Uusi vartija `aurinkokatto-et`: aurinkokatto.com / Gare Energy ei Viron sivustolla.
+- Julkaistu mainiin Madiksen päätöksellä 8.12.2026 ennen natiivitarkistusta. Natiivitarkistukseen (FI Martin): "Yritys suunnittelee
+  ja asentaa…", "Se on integroitujen aurinkokattojen…", "…Avant Power sekä aurinkokatto.com.", "…ja aurinkokatto.com (Roofit.Solar
+  ja Gare Solar Carport).", "Suomessa toimittaa aurinkokatto.com".

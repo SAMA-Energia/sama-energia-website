@@ -173,7 +173,7 @@ Lähde: ZOE Energy Storage, Z Box-C 215-2H -datalehti (Scanoffice), luettu 9.11.
 Kaikki energiavarastot20
 Roofit.Solar
 Velario Slim
-Aurinkokatto konesaumakattoon, Suomessa toimittaa Gare Energy Oy
+Aurinkokatto konesaumakattoon, Suomessa toimittaa aurinkokatto.com
 Teho
 180 W / moduuli
 
@@ -182,7 +182,7 @@ Hyötysuhde
 
 Lähde: Roofit.Solar, Velario Slim -datalehti 2026-02 V1, luettu 9.11.2026
 
-Gare Energy
+aurinkokatto.com
 Gare Solar Carport
 Aurinkokatos 2–8 autolle, lataus ja varasto lisävarusteena
 Teho
@@ -191,7 +191,7 @@ Teho
 Autopaikat
 2, 4, 6 tai 8
 
-Lähde: Gare Energy Oy, Gare Solar Carport -tuotesivu, luettu 9.11.2026
+Lähde: aurinkokatto.com, Gare Solar Carport -tuotesivu, luettu 9.11.2026
 
 HD Hyundai
 HiT-H LE-FB
@@ -370,7 +370,7 @@ Jokainen kattotiili, pelti, profiilipelti, tasakatto, kattoon integroitu tai maa
 
 Paneelit, invertterit, aurinkokatto ja varasto.
 
-Paneelit, aurinkoseuraaja, mikroinvertterit, invertterit, aurinkokatot, aurinkokatos ja varastot kolmen kumppanin kautta: Ralos (myös Hanersun, Tongwei, Over Easy, Hoymiles ja Atmoce), Scanoffice Oy (HT-SAAE, HD Hyundai, APsystems, Sofar Solar ja SolaX) ja Gare Energy Oy (Roofit.Solar ja Gare Solar Carport). Lisäksi Elecnovan hybridikaappi.
+Paneelit, aurinkoseuraaja, mikroinvertterit, invertterit, aurinkokatot, aurinkokatos ja varastot kolmen kumppanin kautta: Ralos (myös Hanersun, Tongwei, Over Easy, Hoymiles ja Atmoce), Scanoffice Oy (HT-SAAE, HD Hyundai, APsystems, Sofar Solar ja SolaX) ja aurinkokatto.com (Roofit.Solar ja Gare Solar Carport). Lisäksi Elecnovan hybridikaappi.
 
 Kaikki 28Aurinkopaneelit 11Aurinkokatto 2Aurinkokatos 1Aurinkoseuraaja 1Mikroinvertterit 6Invertterit 3Aurinko ja varasto 4
 Ralos
@@ -562,7 +562,7 @@ Lähde: Ralos Oy, tuotesivu Over Easy xM-3, luettu 9.11.2026
 
 Roofit.Solar
 Velario Slim
-Aurinkokatto konesaumakattoon, Suomessa toimittaa Gare Energy Oy
+Aurinkokatto konesaumakattoon, Suomessa toimittaa aurinkokatto.com
 Teho
 180 W / moduuli
 
@@ -579,7 +579,7 @@ Lähde: Roofit.Solar, Velario Slim -datalehti 2026-02 V1, luettu 9.11.2026
 
 Roofit.Solar
 NuClick 2.0
-Aurinkokattomoduuli lukkosaumakattoon, Suomessa toimittaa Gare Energy Oy
+Aurinkokattomoduuli lukkosaumakattoon, Suomessa toimittaa aurinkokatto.com
 Teho
 120 W tai 180 W / moduuli
 
@@ -592,9 +592,9 @@ Class A
 Takuu
 tuote 10 v, teho 25 v
 
-Lähde: Gare Energy Oy, aurinkokattotuotteet, luettu 9.11.2026
+Lähde: aurinkokatto.com, aurinkokattotuotteet, luettu 9.11.2026
 
-Gare Energy
+aurinkokatto.com
 Gare Solar Carport
 Aurinkokatos 2–8 autolle, lataus ja varasto lisävarusteena
 Teho
@@ -609,7 +609,7 @@ Magnelis
 Takuu
 rakenne 10 v, paneelit 25 v
 
-Lähde: Gare Energy Oy, Gare Solar Carport -tuotesivu, luettu 9.11.2026
+Lähde: aurinkokatto.com, Gare Solar Carport -tuotesivu, luettu 9.11.2026
 
 Ralos
 Stalker 2.0
@@ -1499,7 +1499,7 @@ Lähteet: valmistajien datalehdet, valikoima alla.
 
 Latausasemat useammalta valmistajalta.
 
-AC-latausasemat pysäköintiin ja kotiin, energiavarastoon integroitu pikalataus, siirrettävä energiayksikkö ja aurinkokatos: Zaptec, Easee, BENY ja Raedian Scanoffice Oy:n kautta, Avant Power sekä Gare Energy Oy.
+AC-latausasemat pysäköintiin ja kotiin, energiavarastoon integroitu pikalataus, siirrettävä energiayksikkö ja aurinkokatos: Zaptec, Easee, BENY ja Raedian Scanoffice Oy:n kautta, Avant Power sekä aurinkokatto.com.
 
 Kaikki 8AC-lataus 6DC-pikalataus 1Varaston kanssa 1Siirrettävät 1Aurinkokatos 1Kotiin 3
 Zaptec
@@ -1570,7 +1570,7 @@ Paino
 
 Lähde: Avant Power, OptiTemp® Cube 47 -esite, 6/2026, luettu 9.11.2026
 
-Gare Energy
+aurinkokatto.com
 Gare Solar Carport
 Aurinkokatos 2–8 autolle, lataus ja varasto lisävarusteena
 Teho
@@ -1585,7 +1585,7 @@ Magnelis
 Takuu
 rakenne 10 v, paneelit 25 v
 
-Lähde: Gare Energy Oy, Gare Solar Carport -tuotesivu, luettu 9.11.2026
+Lähde: aurinkokatto.com, Gare Solar Carport -tuotesivu, luettu 9.11.2026
 
 Easee
 Charge Max
@@ -2156,7 +2156,7 @@ Ralos Oy · Laitteet · Laitteet · ei · ei · ei
 Elecnova · Laitteet · ei · Laitteet · ei · ei
 Avant Power · Laitteet · ei · Laitteet · ei · ei
 Scanoffice Oy · ei · Laitteet · Laitteet · Laitteet · ei
-Gare Energy Oy · Asennus · Laitteet ja asennus · Laitteet ja asennus · ei · ei
+aurinkokatto.com · Asennus · Laitteet ja asennus · Laitteet ja asennus · ei · ei
 JSM Automaatiosähkö Oy · Asennus · Asennus · Asennus · Asennus · ei
 Aggregaattori · ei · ei · ei · ei · Kohteen mukaan
 
@@ -2207,17 +2207,17 @@ Aurinkosähkö, lataus ja lämpöpumput
 Aurinkokatot, aurinkokatokset, paneelit, latausasemat ja lämpöpumput. Voimalan ja aurinkokaton asennusta johtaa asennuspäällikkömme.
 Paneelit ja aurinkokatto valikoimassa
 
-Gare Energy Oy
-Suomi · aurinkokatto.com · Roofit.Solarin virallinen kumppani Suomessa
-Miksi valitsimmeKun katto uusitaan joka tapauksessa, aurinkokatto tekee katosta ja voimalasta yhden tuotteen. Gare suunnittelee ja asentaa järjestelmän ja vahvistaa sen toimivuuden ennen luovutusta. Se asentaa myös aurinkokatokset ja latauspisteet.
-TaustaSuomalainen aurinkosähkön asennusyritys, joka on erikoistunut konesaumakattoihin. Gare on integroitujen aurinkokattojen valmistajan Roofit.Solarin virallinen kumppani Suomessa, 15 vuoden kokemuksella.
+aurinkokatto.com
+Suomi · Gare Energy Oy · Roofit.Solarin virallinen kumppani Suomessa
+Miksi valitsimmeKun katto uusitaan joka tapauksessa, aurinkokatto tekee katosta ja voimalasta yhden tuotteen. Yritys suunnittelee ja asentaa järjestelmän ja vahvistaa sen toimivuuden ennen luovutusta. Se asentaa myös aurinkokatokset ja latauspisteet.
+TaustaSuomalainen aurinkosähkön asennusyritys, joka on erikoistunut konesaumakattoihin. Se on integroitujen aurinkokattojen valmistajan Roofit.Solarin virallinen kumppani Suomessa, 15 vuoden kokemuksella.
 Aurinkokatot
 Aurinkokatokset
 Lataus katoksen alla
 Asennus
 
 Aurinkokatto aurinkokatto.com
-Lähteet: Gare Energy Oy, yritysesittely (luettu 9.11.2026).
+Lähteet: aurinkokatto.com, yritysesittely (luettu 9.11.2026).
 
 Scanoffice Oy
 Suomi · Espoo · perustettu 1984 · lähes sata ammattilaista
@@ -2637,7 +2637,7 @@ OCPP 1.6J
 
 Lähde: Easee, Charge Pro -datalehti 10/2025, versio 1.03 (Scanoffice), luettu 9.11.2026
 
-Gare Energy
+aurinkokatto.com
 Gare Solar Carport
 Aurinkokatos 2–8 autolle, lataus ja varasto lisävarusteena
 Teho
@@ -2652,7 +2652,7 @@ Magnelis
 Takuu
 rakenne 10 v, paneelit 25 v
 
-Lähde: Gare Energy Oy, Gare Solar Carport -tuotesivu, luettu 9.11.2026
+Lähde: aurinkokatto.com, Gare Solar Carport -tuotesivu, luettu 9.11.2026
 
 Easee
 Charge Max
@@ -2891,7 +2891,7 @@ Lähde: Ralos Oy, tuotesivu Over Easy xM-3, luettu 9.11.2026
 
 Roofit.Solar
 Velario Slim
-Aurinkokatto konesaumakattoon, Suomessa toimittaa Gare Energy Oy
+Aurinkokatto konesaumakattoon, Suomessa toimittaa aurinkokatto.com
 Teho
 180 W / moduuli
 
@@ -2908,7 +2908,7 @@ Lähde: Roofit.Solar, Velario Slim -datalehti 2026-02 V1, luettu 9.11.2026
 
 Roofit.Solar
 NuClick 2.0
-Aurinkokattomoduuli lukkosaumakattoon, Suomessa toimittaa Gare Energy Oy
+Aurinkokattomoduuli lukkosaumakattoon, Suomessa toimittaa aurinkokatto.com
 Teho
 120 W tai 180 W / moduuli
 
@@ -2921,7 +2921,7 @@ Class A
 Takuu
 tuote 10 v, teho 25 v
 
-Lähde: Gare Energy Oy, aurinkokattotuotteet, luettu 9.11.2026
+Lähde: aurinkokatto.com, aurinkokattotuotteet, luettu 9.11.2026
 
 Ralos
 Stalker 2.0
@@ -3420,13 +3420,13 @@ Avant Powerenergiavarastot ja mikroverkot
 
 Aurinkosähkö
 Ralos Oyaurinkovoimalat yrityksille
-Gare Energy Oyintegroidut aurinkokatot
+aurinkokatto.comintegroidut aurinkokatot
 Scanoffice Oyaurinkopaneelit maahantuojalta
 
 Lataus ja mikroverkot
 Avant Powermikroverkot, siirrettävä energia ja lataus
 Scanoffice Oysähköautojen latausasemat
-Gare Energy Oyaurinkokatos ja latauspisteet
+aurinkokatto.comaurinkokatos ja latauspisteet
 
 Lämpöpumput
 Scanoffice Oyilma-, ilma-vesi- ja maalämpöpumput
@@ -3434,7 +3434,7 @@ JSM Automaatiosähkö Oyasennus
 
 Asennus ja käyttöönotto
 JSM Automaatiosähkö Oysähkötyöt ja käyttöönotto, Pirkanmaa
-Gare Energy Oykatto-, paneeli- ja akkuasennus
+aurinkokatto.comkatto-, paneeli- ja akkuasennus
 SAMAasennuspäällikkö johtaa työmaata
 
 Reservimarkkinat
