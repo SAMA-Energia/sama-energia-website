@@ -230,6 +230,10 @@ const GUARDS = [
     find: t => [...t.matchAll(/EP Equipment|\bEnergen\b/gi)] },
   { id: 'roofit-et', langs: 'et', why: 'Roofit ei Viron sivustolla (Suomessa sallittu Gare Energy Oy:n yhteydessä 6.11.2026)',
     find: t => [...t.matchAll(/Roofit/gi)] },
+  // 8.12.2026 (Madis, Garen René): Gare-logo pois, kumppani näkyy Suomen sivustolla nimellä aurinkokatto.com ja logolla
+  // Roofit.Solar + aurinkokatto.com. Kumppani vain Suomen sivustolla.
+  { id: 'aurinkokatto-et', langs: 'et', why: 'aurinkokatto.com / Gare Energy vain Suomen sivustolla (8.12.2026)',
+    find: t => [...t.matchAll(/aurinkokatto\.com|Gare Energy/gi)] },
   // 9.11.2026 klo 12.59 (perustajan päätös): EP Energy ei näy sivustolla toistaiseksi.
   // Palautus perustajan päätöksellä: poista tämä vartija, PIILOTETUT_VALMISTAJAT (scripts/tuotteet/build_tuotteet.py) ja
   // PIILOTETUT (scripts/kumppanit/build_kumppanit.py) ja palauta etusivun kortit tiedostoista scripts/kumppanit/piilotetut/.

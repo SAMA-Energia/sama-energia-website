@@ -90,7 +90,7 @@ SRC = {
     'r-av': dict(fi='Ralos Oy, ratkaisusivu aurinkovoimalat', et='Ralos Oy, lahenduste leht päikesejaamad', url='https://ralos.fi/ratkaisut/aurinkovoimalat'),
     'avant-ogp': dict(fi='Avant Power, OptiGrid™-sivu', et='Avant Power, OptiGrid™ leht', url='https://avantpower.fi/optigrid/'),
     'avant-ogs': dict(fi='Avant Power, OptiGrid™-sivu, kohta Kiinteät energiavarastot', et='Avant Power, OptiGrid™ leht, statsionaarsete salvestite osa', url='https://avantpower.fi/optigrid/'),
-    'gare-carport': dict(fi='Gare Energy Oy, Gare Solar Carport -tuotesivu', et='Gare Energy Oy, Gare Solar Carport', url='https://aurinkokatto.com/carport-autokatos-gare-energy/'),
+    'gare-carport': dict(fi='aurinkokatto.com, Gare Solar Carport -tuotesivu', et='aurinkokatto.com, Gare Solar Carport', url='https://aurinkokatto.com/carport-autokatos-gare-energy/'),
     'easee-max': dict(fi='Easee, Charge Max -datalehti (Scanoffice)', et='Easee, Charge Max andmeleht (Scanoffice)', url='https://scanoffice.fi/wp-content/uploads/2026/02/Datalehti_Charge_Max.pdf'),
     'easee-up': dict(fi='Easee, Charge Up -datalehti (Scanoffice)', et='Easee, Charge Up andmeleht (Scanoffice)', url='https://scanoffice.fi/wp-content/uploads/2026/02/Datalehti_Charge_Up.pdf'),
     'zaptec-go': dict(fi='Zaptec Charger AS, Zaptec Go -tuotelehti (Scanoffice)', et='Zaptec Charger AS, Zaptec Go tooteleht (Scanoffice)', url='https://scanoffice.fi/wp-content/uploads/2023/11/Datalehti_Zaptec_Go.pdf'),
@@ -127,7 +127,7 @@ SRC = {
     'so-maalampo': dict(fi='Scanoffice, tuotesivu maalämpöpumput suuriin kiinteistöihin', et='Scanoffice, tooteleht maasoojuspumbad suurtele kinnistutele', url='https://scanoffice.fi/kiinteistotuotteet/maalampopumput-suuriin-kiinteistoihin/'),
     'so-flowair': dict(fi='Scanoffice, tuotesivu Flowair LEO', et='Scanoffice, tooteleht Flowair LEO', url='https://scanoffice.fi/kiinteistotuotteet/kiertoilmakojeet/tuotteet/flowair-leo-kiertoilmakojeet/'),
     'so-varaajat': dict(fi='Scanoffice, tuotesivu puskuri- ja käyttövesivaraajat', et='Scanoffice, tooteleht puhver- ja tarbeveeboilerid', url='https://scanoffice.fi/muut-tuotteet/tuotteet/puskurivaraajat-ja-kayttovesivaraajat/'),
-    'gare-nuclick': dict(fi='Gare Energy Oy, aurinkokattotuotteet', et='Gare Energy Oy, päikesekatuse tooted', url='https://aurinkokatto.com/aurinkokatto-tuotteet/'),
+    'gare-nuclick': dict(fi='aurinkokatto.com, aurinkokattotuotteet', et='aurinkokatto.com, päikesekatuse tooted', url='https://aurinkokatto.com/aurinkokatto-tuotteet/'),
     'el-b100': dict(fi='Elecnova, tuotesivu ECO-B100/120WP-2H', et='Elecnova, tooteleht ECO-B100/120WP-2H', url='https://www.elecnova-ess.com/eco-b100120wp-2h-1'),
     'el-h3200': dict(fi='Elecnova, tuotesivu PCS-Boost-kontti ECO-H3200K', et='Elecnova, tooteleht PCS-Boost konteiner ECO-H3200K', url='https://www.elecnova-ess.com/eco-h1000k-10g'),
     'el-p20': dict(fi='Elecnova, tuotesivu ECO-P1P20WS', et='Elecnova, tooteleht ECO-P1P20WS', url='https://www.elecnova-ess.com/eco-p1p20ws'),
@@ -211,7 +211,7 @@ P = [
          t=('STS-kaappi saarekekäyttöön', 'STS-kapp saartalitluseks'),
          s=[('Varastoille', 'Salvestitele', '2, 4 tai 6 × 125 kW', '2, 4 või 6 × 125 kW'), ('Siirto', 'Ümberlülitus', '20 ms', '20 ms'),
             ('Kotelointi', 'Kaitseaste', 'IP54', 'IP54'), ('Jännite', 'Pinge', '400 V', '400 V')]),
-    # aurinkosähkö (v53): paneelit ja aurinkokatto; Roofit.Solar vain Suomen sivustolla (Gare Energy Oy, vartija roofit-et)
+    # aurinkosähkö (v53): paneelit ja aurinkokatto; Roofit.Solar vain Suomen sivustolla (aurinkokatto.com / Gare Energy Oy, vartija roofit-et)
     dict(id='ralos-rls-585', mk='Ralos', model='RLS-585', cats=['paneeli'], src='ralos-585',
          alt=('Ralosin kaksipuolinen aurinkopaneeli RLS-585 edestä ja takaa, kuva: Ralos Oy', 'Ralose kahepoolne päikesepaneel RLS-585 eest ja tagant, foto: Ralos Oy'),
          t=('Kaksipuolinen aurinkopaneeli, HJT-kennot', 'Kahepoolne päikesepaneel, HJT-elemendid'),
@@ -228,8 +228,8 @@ P = [
          s=[('Teho', 'Võimsus', '525 Wp', '525 Wp'), ('Hyötysuhde', 'Kasutegur', '22,1 %', '22,1 %'),
             ('Takuu', 'Garantii', 'tuote 25 v, teho 30 v', 'toode 25 a, võimsus 30 a'), ('Koko', 'Mõõdud', '2,09 × 1,13 m', '2,09 × 1,13 m')]),
     dict(id='roofit-velario-slim', mk='Roofit.Solar', model='Velario Slim', cats=['katto'], src='roofit-vs', photo=True, langs=['fi'],
-         alt=('Aurinkokatto omakotitalossa, kuva: Gare Energy Oy', ''),
-         t=('Aurinkokatto konesaumakattoon, Suomessa toimittaa Gare Energy Oy', ''),
+         alt=('Aurinkokatto omakotitalossa, kuva: aurinkokatto.com', ''),
+         t=('Aurinkokatto konesaumakattoon, Suomessa toimittaa aurinkokatto.com', ''),
          s=[('Teho', '', '180 W / moduuli', ''), ('Hyötysuhde', '', '19,1 %', ''),
             ('Paloluokka', '', 'BROOF(t2)', ''), ('Kattokaltevuus', '', 'vähintään 10°', '')]),
     # v57: lataus, ZOE, Scanofficen aurinkosähkö ja kiinteistölämpöpumput (Madis 9.11.2026: "pane kõik tooted üles")
@@ -436,8 +436,8 @@ P = [
             ('Pikalataus', 'Kiirlaadimine', 'integroitu, 200–600 kW', 'integreeritud, 200–600 kW'),
             ('Jäähdytys', 'Jahutus', 'uppojäähdytys', 'sukeljahutus'), ('Käyttö', 'Kasutus', 'osana OptiGrid-mikroverkkoa tai itsenäisenä', 'OptiGridi mikrovõrgu osana või iseseisvalt')]),
     # v57b: Gare Energy Oy (vain FI) ja Scanofficen kotilataus ja -akut
-    dict(id='gare-solar-carport', mk='Gare Energy', model='Gare Solar Carport', cats=['katos'], src='gare-carport', photo=True, langs=['fi'],
-         alt=('Gare Solar Carport -aurinkokatos autojen päällä, kuva: Gare Energy Oy', ''),
+    dict(id='gare-solar-carport', mk='aurinkokatto.com', model='Gare Solar Carport', cats=['katos'], src='gare-carport', photo=True, langs=['fi'],
+         alt=('Gare Solar Carport -aurinkokatos autojen päällä, kuva: aurinkokatto.com', ''),
          t=('Aurinkokatos 2–8 autolle, lataus ja varasto lisävarusteena', ''),
          s=[('Teho', '', '8,78 kWp kahdelle autolle', ''), ('Autopaikat', '', '2, 4, 6 tai 8', ''),
             ('Pinnoite', '', 'Magnelis', ''), ('Takuu', '', 'rakenne 10 v, paneelit 25 v', '')]),
@@ -485,7 +485,7 @@ P = [
             ('Ohjaus', 'Juhtimine', 'ajastus ja aurinkosähkö', 'ajastus ja päikeseelekter'), ('Kotelointi', 'Kaitseaste', 'IP55', 'IP55')]),
     dict(id='roofit-nuclick', mk='Roofit.Solar', model='NuClick 2.0', cats=['katto'], src='gare-nuclick', langs=['fi'],
          alt=('Roofit.Solar NuClick 2.0 -aurinkokattomoduuli edestä ja takaa, kuva: Roofit.Solar', ''),
-         t=('Aurinkokattomoduuli lukkosaumakattoon, Suomessa toimittaa Gare Energy Oy', ''),
+         t=('Aurinkokattomoduuli lukkosaumakattoon, Suomessa toimittaa aurinkokatto.com', ''),
          s=[('Teho', '', '120 W tai 180 W / moduuli', ''), ('Saumaus', '', 'lukkosauma, Ruukki Classic C', ''),
             ('Paloluokka', '', 'Class A', ''), ('Takuu', '', 'tuote 10 v, teho 25 v', '')]),
 ]
