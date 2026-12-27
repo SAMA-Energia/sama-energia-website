@@ -51,8 +51,8 @@ What the company says about itself, in its own documented positioning:
   Scanoffice Oy and aurinkokatto.com; heat pumps from Scanoffice Oy;
   installation and commissioning by JSM Automaatiosähkö Oy and
   aurinkokatto.com under SAMA's installation manager;
-  the aggregator is chosen per site from the reserve providers approved by
-  Fingrid. Estonian site: energy storage from Ralos Oy, Elecnova and
+  the aggregator is chosen per site and named in the offer; it passes
+  Fingrid’s prequalification tests before the storage enters the market. Estonian site: energy storage from Ralos Oy, Elecnova and
   Avant Power; solar from Ralos Oy, Scanoffice Oy and SAMA's own installation;
   charging, mobile energy and microgrids from Avant Power and
   Scanoffice Oy; heat pumps from Scanoffice Oy; energy management and

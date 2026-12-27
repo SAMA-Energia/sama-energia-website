@@ -838,3 +838,23 @@ tai tuotekatalogit. Tehty omaan haaraan vertailtavaksi draftin rinnalla (Netlify
 - Julkaistu mainiin Madiksen päätöksellä 8.12.2026 ennen natiivitarkistusta. Natiivitarkistukseen (FI Martin): "Yritys suunnittelee
   ja asentaa…", "Se on integroitujen aurinkokattojen…", "…Avant Power sekä aurinkokatto.com.", "…ja aurinkokatto.com (Roofit.Solar
   ja Gare Solar Carport).", "Suomessa toimittaa aurinkokatto.com".
+
+## v62 — lupaukset samaan linjaan tarjousten kanssa (27.12.2026, haara v62-lubadused, luonnos)
+
+- Sivuston lauseet verrattiin tarjouksiin ja kirjeisiin lause lauseelta. 36 lausetta muutettu (FI 22, ET 14), rakenne ja ulkoasu ennallaan.
+  Periaatteet, joita sivusto ja tarjous noudattavat samalla tavalla:
+  - **Aikataulu** on tarjouksessa: laitteen toimitusaika, asennusaika ja mahdollinen rakentamislupa omilla riveillään. Etusivun vaiheessa 5
+    ei ole enää "2–3 päivää kohteella" eikä "noin kaksi viikkoa" (ne koskivat yhden kaapin asennusta).
+  - **Reservitulo** alkaa, kun Fingrid (ET: Elering) on hyväksynyt säätökokeet, ei heti käyttöönotosta. Korvaus maksetaan hyväksytyiltä tunneilta.
+  - **Aggregaattori** nimetään tarjouksessa perusteluineen. Se toimii Fingridin sopimuksella ja läpäisee säätökokeet ennen markkinoille pääsyä.
+    Ei enää "Fingridin hyväksymistä reservitoimittajista" eikä "sama aggregaattori kuin isoilla toimijoilla".
+  - **Raportti**, ei seurantanäkymä: raportoinnin tapa kirjataan aggregaattorisopimukseen. (Aurinkosähkösivun seurantanäkymä jää, se on invertterin oma.)
+  - **Laitevaatimukset** dokumentoidaan ennen tilausta. Valmistaja vahvistaa talvikäytön ja alimman käyttölämpötilan kirjallisesti; huollon ja
+    varaosien saatavuus ja vasteaika kirjallisesti.
+  - **Kiinteistön myynti:** varasto voi siirtyä ostajalle samassa kaupassa, ja liittymä siirtyy, kun siirto mainitaan kauppakirjassa
+    (Energiateollisuus, LE 2026, kohta 9.3).
+- Tuotevalikoima: Elecnova ECO-E261LP-2A taulukosta omaksi kortikseen (125 kW, 261 kWh, pohja 1,05 × 1,35 m; valmistajan datalehti 21.7.2026,
+  kuva Elecnovan myyntiaineistosta). Ei vielä etusivun nostossa: etusivun kolme tuotetta ovat Madiksen valinta 10.11.2026.
+- AVOIN (perustajat): natiivitarkistus muutetuille lauseille (FI Martin, ET Madis); kohdekäynnin hinta ("Maksullinen, hyvitetään sopimuksessa")
+  suhteessa tammikuun tarjouksiin; asennuskumppanin nimi; aggregaattorin nimi Suomen sivustolla.
+- Main vain Madiksen OK:lla.

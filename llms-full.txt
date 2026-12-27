@@ -120,9 +120,9 @@ teidän aikataulunne
 Kun hinta on vahvistettu ja verkkoyhtiön kirjallinen vastaus on käsissä, vertaamme rinnakkain kolmea vaihtoehtoa: oma pääoma, leasing ja osamaksu. Päätöksen aikataulun määräätte te.
 
 5Projekti, asennus, markkinat
-2–3 päivää kohteella
+tarjouksen mukaan
 
-Asennusajan määrää asentajan jono, noin kaksi viikkoa, ja kaikki muu kulkee asennuksen rinnalla. Verkkoyhtiön kirjallinen vastaus on saatu jo ennen tilausta; sähköurakoitsija tekee virallisen ilmoituksen tilausvahvistuksen päivänä. Käyttöönoton jälkeen aggregaattori liittää sähkövaraston monimarkkinapalveluun.
+Laitteen toimitusaika, asennusaika ja mahdollinen rakentamislupa ovat tarjouksessa omilla riveillään. Verkkoyhtiön kirjallinen vastaus on saatu jo ennen tilausta; sähköurakoitsija tekee virallisen ilmoituksen tilausvahvistuksen päivänä. Käyttöönoton jälkeen aggregaattori tekee Fingridin säätökokeet. Reservitulo alkaa, kun Fingrid on hyväksynyt ne.
 
 Pyydä maksuton kartoitus
 
@@ -170,7 +170,7 @@ Energia
 
 Lähde: ZOE Energy Storage, Z Box-C 215-2H -datalehti (Scanoffice), luettu 9.11.2026
 
-Kaikki energiavarastot20
+Kaikki energiavarastot21
 Roofit.Solar
 Velario Slim
 Aurinkokatto konesaumakattoon, Suomessa toimittaa aurinkokatto.com
@@ -986,7 +986,7 @@ Valikoima kaapista konttiin.
 
 Ulkokaapeista ja suurista varastoista siirrettäviin yksiköihin ja pienkohteiden akkuihin: Ralos, Elecnova, Avant Power ja ZOE Energy Storage sekä Raloksen ja Scanoffice Oy:n kautta Hoymiles, Pytes, Enershare, Atmoce, Raystech ja SolaX. Latausasemat ovat lataussivulla.
 
-Kaikki 20Ulkokaapit 4Hybridikaapit 2Kontit ja suuret varastot 2Siirrettävät 1Varavoima 4Pienkohteet 10
+Kaikki 21Ulkokaapit 5Hybridikaapit 2Kontit ja suuret varastot 2Siirrettävät 1Varavoima 4Pienkohteet 10
 Ralos
 Beast 125 HD
 Nestejäähdytetty energiavarasto sisä- tai ulkoasennukseen
@@ -1003,6 +1003,23 @@ Aurinkosähkö, optio
 2 × 63 kW
 
 Lähde: Ralos Oy, tekninen tiedote Ralos Beast 125, versio V10, tarkistettu 9.11.2026
+
+Elecnova
+ECO-E261LP-2A
+Nestejäähdytetty ulkokaappi
+Teho
+125 kW
+
+Energia
+261 kWh
+
+Jäähdytys
+neste
+
+Pohja
+1,05 × 1,35 m
+
+Lähde: Elecnova, datalehti 21.7.2026 ja tuotesivu ECO-E261LP-2A, luettu 9.11.2026
 
 Ralos
 Mini-Beast 50
@@ -1331,7 +1348,6 @@ Muut mallit ja ratkaisut
 Tiedot valmistajien tuotesivuilta ja tiedotteista.
 
 Malli · Tyyppi · Päätiedot · Lähde
-ECO-E261LP-2AElecnova · Nestejäähdytetty ulkokaappi · 125 kW, 261 kWh · Elecnova, tuotesivu ECO-E261LP-2A, luettu 9.11.2026
 ECO-E241WP-2AElecnova · Ilmajäähdytteinen ulkokaappi · 125 kW, 241 kWh · Elecnova, tuotesivu ECO-E241WP-2A, luettu 9.11.2026
 ECO-E233LSElecnova · Nestejäähdytetty ulkokaappi · 100 kW, 233 kWh · Elecnova, tuotesivu ECO-E233LS, luettu 9.11.2026
 ECO-E215WSElecnova · Ilmajäähdytteinen ulkokaappi · 100 kW, 215 kWh · Elecnova, tuotesivu ECO-E215WS, luettu 9.11.2026
@@ -1385,10 +1401,10 @@ Lähde: Caruna Oy, verkkopalveluhinnasto · 1.9.2024 · alv 0 %
 
 Kiinteistön arvo: pienempi pysyvä kulu, korkeampi hinta.
 Liikekiinteistön hinta lasketaan nettotuotosta: jokainen euro, jolla pysyvä käyttökulu laskee, nostaa arvoa moninkertaisesti. Esimerkkilaskelma: pysyvä 10 000 euron vuosisäästö tarkoittaa 10 %:n tuottovaatimuksella noin 100 000 ja 8 %:n vaatimuksella noin 125 000 euroa korkeampaa arvoa. Laskemme vain pysyvän osan: tehomaksun ja energiakulun. Reservimarkkinatuotto riippuu markkinahinnasta, eikä sitä lasketa arvoon.
-Järjestelmä jää liittymän taakse ja siirtyy kiinteistön mukana. Ostaja saa huipputehon hallinnan ja pääsyn reservimarkkinoille ensimmäisestä päivästä, ilman projektia ja jonotusta.
+Varasto voi siirtyä ostajalle samassa kaupassa. Silloin ostaja saa valmiin järjestelmän liittymän taakse ilman uutta projektia.
 Esimerkkilaskelma. Teidän kohteenne tuottovaatimus riippuu kiinteistötyypistä ja sijainnista. Arviossa laskemme sen teidän omilla tiedoillanne.
 
-Alle 1 MW:n varasto ei tarvitse Fingridin liittymissopimushakemusta missään Suomessa, ja useimmilla alueilla raja on 2 MW: se liitetään olemassa olevan liittymän taakse verkkoyhtiön ehdoilla. Liittymä, jonka takana on toimiva varasto, siirtyy kiinteistön mukana.
+Alle 1 MW:n varasto ei tarvitse Fingridin liittymissopimushakemusta missään Suomessa, ja useimmilla alueilla raja on 2 MW: se liitetään olemassa olevan liittymän taakse verkkoyhtiön ehdoilla. Liittymä siirtyy uudelle omistajalle, kun siirto mainitaan kauppakirjassa.
 
 Lähde: Fingrid, liittymissopimushakemuksen kartta · voimassa 1.6.2026
 
@@ -1762,7 +1778,7 @@ Sähkövarasto muuttaa kuluerän tulonlähteeksi. Varastonne saa kapasiteettikor
 Lähde: Fingrid, Reservimarkkinat tutuiksi · 11.6.2025
 
 Todistettu ja turvallinen: varastot kannattelevat verkkoa jo nyt
-Tämä ei ole kokeilu vaan verkon arkea. Helmikuussa 2025 energiavarastojen osuus säätökokein todennetusta kapasiteetista oli FCR-N-reservissä 29 %, FCR-D-reservissä 13 % (ylös) ja 18 % (alas) sekä FFR-reservissä 54 %, ja Fingridin mukaan osuus kasvaa. Sama tekniikka, samat markkinat, sama aggregaattori kuin isoilla toimijoilla, teidän kokoluokassanne.
+Tämä ei ole kokeilu vaan verkon arkea. Helmikuussa 2025 energiavarastojen osuus säätökokein todennetusta kapasiteetista oli FCR-N-reservissä 29 %, FCR-D-reservissä 13 % (ylös) ja 18 % (alas) sekä FFR-reservissä 54 %, ja Fingridin mukaan osuus kasvaa. Sama tekniikka ja samat markkinat kuin isoilla toimijoilla, teidän kokoluokassanne.
 Lähde: Fingrid, Energiavarastot reservimarkkinoilla · 10.2.2025
 
 Nopeus: liittymänne on jo olemassa
@@ -1789,7 +1805,7 @@ Miten reservihinnat muodostuvat.
 
 Hinnat vaihtelevat. Reservin hinta muodostuu markkinoilla joka päivä, ja markkina, jolle tulee lisää tarjoajia, ei pysy paikallaan. Siksi emme lupaa lukua, jota kukaan ei tiedä. Arviomme perustuu siihen, mitä Fingrid oikeasti hankkii ja mitä on tulossa, ja näytämme tulevan vaihteluvälinä, kirjallisesti.
 
-Teidän ei tarvitse seurata markkinaa. Aggregaattorin automaattinen ohjaus vie varaston joka tunti kannattavimpaan reserviin, FCR-D:hen, FFR:ään tai muihin, ja vaihtaa tuotetta, kun hinnat liikkuvat. Te näette tuloksen seurantanäkymästä. Se on koko idea: itseohjautuva sähkövarasto.
+Teidän ei tarvitse seurata markkinaa. Aggregaattorin automaattinen ohjaus vie varaston joka tunti kannattavimpaan reserviin, FCR-D:hen, FFR:ään tai muihin, ja vaihtaa tuotetta, kun hinnat liikkuvat. Te saatte tuloksesta raportin. Se on koko idea: itseohjautuva sähkövarasto.
 
 Me rakennamme järjestelmän, aggregaattorin ohjelmisto hoitaa kaupankäynnin, ja te saatte optimoidut energiakulut. Kartoituksesta käyttöönottoon ja seurantaan, yhdellä yhteyshenkilöllä.
 
@@ -1807,7 +1823,7 @@ Siksi sanomme myös rehellisesti ei, kun sähkövarasto ei kohteessanne kannata.
 RiippumattomuusFingrid arvioi tarvitsevansa vuoteen 2030 mennessä 1 200 MW nykyistä enemmän reserviä. Se kapasiteetti rakennetaan joka tapauksessa. Kysymys on vain siitä, seisooko se suomalaisten yritysten omien liittymien takana vai ostetaanko se muualta. Huoltovarmuus ei ole julistus vaan laitteita, jotka ovat fyysisesti täällä ja reagoivat sekunneissa.
 Lähde: Fingrid, Reservimarkkinat tutuiksi · 11.6.2025
 
-VaurausReservin ylläpidosta maksetaan korvaus joka tunnilta, ja se raha menee sille, joka reservin tarjoaa. Jos tarjoajia ovat vain suuret rahastot, raha lähtee alueelta. Jos tarjoajia ovat sastamalalainen konepaja, hämäläinen viljankuivaamo ja tamperelainen kiinteistö, raha jää tänne ja investoidaan tänne uudelleen. Meidän kantamme on tiedossa.
+VaurausReservin ylläpidosta maksetaan korvaus hyväksytyiltä tunneilta, ja se raha menee sille, joka reservin tarjoaa. Jos tarjoajia ovat vain suuret rahastot, raha lähtee alueelta. Jos tarjoajia ovat sastamalalainen konepaja, hämäläinen viljankuivaamo ja tamperelainen kiinteistö, raha jää tänne ja investoidaan tänne uudelleen. Meidän kantamme on tiedossa.
 Lähde: Fingrid, Energiavarastot reservimarkkinoilla · 10.2.2025
 
 VapausYritys, joka pystyy varastoimaan ja ajoittamaan oman energiansa, ei ole yhden tunnin hinnan armoilla. Maa, jossa tällaisia yrityksiä on tuhat, ei ole yhdenkään toimittajan armoilla. Sama logiikka kahdessa kokoluokassa, ja se on syy siihen, miksi tämä työ on isompi asia kuin yksi laite yhden rakennuksen vieressä.
@@ -1823,7 +1839,7 @@ Etusivu›Laitevaatimukset
 
 Laitevaatimuksemme.
 
-Tämän listan pyydämme jokaiselta valmistajalta dokumentoituna, ennen kuin tarjoamme sen laitetta. Se koskee jokaista kohdetta, johon asennamme. Mallien päätiedot ovat valikoimassa, ja kohteen luvut lasketaan arviossa.
+Tämän listan pyydämme jokaiselta valmistajalta dokumentoituna, ennen kuin laite tilataan. Se koskee jokaista kohdetta, johon asennamme. Mallien päätiedot ovat valikoimassa, ja kohteen luvut lasketaan arviossa.
 
 01Kemia
 LFP eli litiumrautafosfaatti: vakaa teollinen akkukemia ulkoasennukseen.
@@ -1832,7 +1848,7 @@ LFP eli litiumrautafosfaatti: vakaa teollinen akkukemia ulkoasennukseen.
 Kennotason valvonta: jännite ja lämpötila jokaisesta kennosta, suoja ylilataukselta ja syväpurkaukselta.
 
 03Lämpötilanhallinta
-Aktiivinen jäähdytys ja lämmitys, jotta järjestelmä toimii meidän ilmastossamme täydellä teholla ympäri vuoden.
+Aktiivinen jäähdytys ja lämmitys. Valmistaja vahvistaa talvikäytön ja alimman käyttölämpötilan kirjallisesti.
 
 04Kaappi
 Ulko-olosuhteisiin tarkoitettu kaappi valmistajan määrittämällä suojausluokalla; palosuojaratkaisu valmistajan dokumentaatiossa.
@@ -1850,7 +1866,7 @@ Fingridin sähkövarastojen järjestelmätekniset vaatimukset (SJV2024) sekä ve
 Kirjalliset takuuehdot vuosina ja sykleinä, sallittu kapasiteetin lasku ja se, kuka vastaa mistäkin viasta (arviossa omalla rivillään).
 
 09Huolto ja varaosat
-Huolto ja varaosat Suomessa sovitulla vasteajalla; dokumentaatio suomeksi tai englanniksi.
+Huollon ja varaosien saatavuus Suomessa ja vasteaika kirjallisesti; dokumentaatio suomeksi tai englanniksi.
 
 Valmistajille ja maahantuojille.
 Jos laitteenne täyttää listan ja haluatte Suomen ja Viron markkinoille, kirjoittakaa info@samaenergia.fi. Mitä me annamme: kaksi markkinaa, pääsy reservimarkkinoille kummallakin aggregaattorin kautta, asennuskumppanit ja arvioon perustuva myynti, joka ei lupaa laitteelta enempää kuin se tekee.
@@ -1936,7 +1952,7 @@ Ohjaa sähkövarastoa automaattisesti
 Ohjelmisto vie varaston joka tunti kannattavimpaan reserviin ja vaihtaa tuotetta, kun hinnat liikkuvat. Mitä täydemmin aggregaattori ohjaa varastoa, sitä enemmän se tuottaa. Teidän ei tarvitse tehdä mitään.
 
 Tilittää tuoton ja raportoi
-Fingrid maksaa korvauksen reservitoimittajalle, joka tilittää sen teille sopimuksen mukaan. Seurantanäkymästä näette, missä reservissä varasto on ollut ja mitä se on tuottanut.
+Fingrid maksaa korvauksen reservitoimittajalle, joka tilittää sen teille sopimuksen mukaan. Raportista näette, missä reservissä varasto on ollut ja mitä se on tuottanut.
 
 Näin liittyminen etenee.
 
@@ -1955,7 +1971,7 @@ Rakennamme tiedonsiirto- ja ohjausyhteyden varaston ja aggregaattorin välille. 
 SAMA + aggregaattori + Fingrid
 
 Markkinoille ja seurantaan
-Aggregaattori tekee tarjoukset joka päivälle, ohjaa varastoa ja tilittää tuoton. Te näette tuloksen seurantanäkymästä, selkokielellä.
+Aggregaattori tekee tarjoukset joka päivälle, ohjaa varastoa ja tilittää tuoton. Te saatte tuloksesta raportin selkokielellä.
 Aggregaattori, te seuraatte
 
 Lähde säätökokeista ja pienimmistä tarjouksista: Fingrid, Aggregointi reservimarkkinoilla, tietopaketti · 3/2026
@@ -1977,10 +1993,10 @@ Tilitys ja raportointi · Itse · Aggregaattori tilittää tuoton ja raportoi
 
 Näin valitsemme aggregaattorin.
 
-SAMA Energia ei ole aggregaattori. Fingridin reservitoimittajaluettelossa on useita aggregaattoreita, ja niiden tuotteet ja ehdot eroavat. Me emme ole sidottuja yhteen. Vertaamme vaihtoehtoja kohteenne varaston, kulutuksen ja tuotteiden mukaan samoilla neljällä perusteella, kirjaamme valinnan perusteet kirjalliseen arvioon ja rakennamme yhteyden valittuun aggregaattoriin: sopimuksen, tiedonsiirron ja ohjauksen.
+SAMA Energia ei ole aggregaattori. Suomessa on useita aggregaattoreita, ja niiden tuotteet ja ehdot eroavat. Me emme ole sidottuja yhteen. Vertaamme vaihtoehtoja kohteenne varaston, kulutuksen ja tuotteiden mukaan samoilla neljällä perusteella, kirjaamme valinnan perusteet kirjalliseen arvioon ja rakennamme yhteyden valittuun aggregaattoriin: sopimuksen, tiedonsiirron ja ohjauksen.
 
-Hyväksytty reservitoimittaja
-Aggregaattori on Fingridin reservitoimittajaluettelossa tai toimii sellaisen kautta, ja sen varastot ovat läpäisseet säätökokeet niissä tuotteissa, joihin teidän varastonne tarjotaan.
+Fingridin sopimus ja säätökokeet
+Aggregaattori toimii Fingridin sopimuksella ja läpäisee säätökokeet ennen kuin varastonne on markkinoilla. Jos se aloittaa Suomessa teidän kohteellanne, laitteet tilataan vasta, kun aloituspäivä, markkinat ja palkkio on vahvistettu kirjallisesti.
 
 Ehdot ja palkkio auki
 Palkkio, sopimuksen kesto ja irtisanomisehdot ovat kirjallisesti ennen allekirjoitusta, ja palkkio on arviossa omana rivinään, ei piilotettuna tuottoon.
@@ -2011,7 +2027,7 @@ Miten aggregaattori saa palkkionsa?
 Palkkio sovitaan aggregaattorisopimuksessa, ja kirjallisessa arviossa se on omana rivinään, ei piilotettuna tuottoarvioon. Näette reservituoton ennen palkkiota, mitä aggregaattori ottaa ja mitä teille jää.
 
 Minkä aggregaattorin kanssa SAMA toimii?
-Emme ole sidottuja yhteen aggregaattoriin. Valitsemme kohteellenne sopivimman Fingridin hyväksymistä reservitoimittajista tällä sivulla kuvatuilla neljällä perusteella ja kirjaamme valinnan perusteet arvioon. Sopimuksen aggregaattorin kanssa teette te; me neuvottelemme ehdot, rakennamme yhteyden ja viemme liittymisen läpi.
+Emme ole sidottuja yhteen aggregaattoriin. Nimeämme kohteellenne sopivimman aggregaattorin tarjouksessa ja perustelemme valinnan tällä sivulla kuvatuilla neljällä perusteella. Sopimuksen aggregaattorin kanssa teette te; me neuvottelemme ehdot, rakennamme yhteyden ja viemme liittymisen läpi.
 
 Mitä jos haluamme myöhemmin vaihtaa aggregaattoria?
 Sähkövarasto ja liittymä ovat teidän. Sopimuksen kesto ja irtisanomisehdot käydään läpi ennen allekirjoitusta ja kirjataan arvioon, jotta tiedätte etukäteen, mihin sitoudutte ja kuinka pitkäksi aikaa.
@@ -2068,7 +2084,7 @@ Aika
 Aika kohdekäynnistä käyttöönottoon riippuu verkkoyhtiön vastauksesta ja toimituksesta; odotusajat on arviossa eritelty.
 
 Mitä sitten
-Tuotto alkaa aggregaattoriin liittämisen jälkeen; me seuraamme, että järjestelmä tekee sen, minkä arvio näytti.
+Reservituotto alkaa, kun Fingrid on hyväksynyt säätökokeet; me seuraamme, että järjestelmä tekee sen, minkä arvio näytti.
 
 Energiavarastot
 
@@ -2255,14 +2271,14 @@ Aggregaattori kokoaa sähkövarastot tarjoukseksi, ohjaa niitä automaattisesti 
 Näin valitsemme aggregaattorin
 
 Aggregaattori valitaan kohteen mukaan
-Fingridin hyväksymä reservitoimittaja
-Vertaamme reservitoimittajia kohteenne varaston ja tuotteiden mukaan. Valinnan perusteet kirjataan arvioon, ja me rakennamme yhteyden valittuun aggregaattoriin.
+Nimetään tarjouksessa
+Vertaamme aggregaattoreita kohteenne varaston ja tuotteiden mukaan. Valinnan perusteet kirjataan arvioon, ja me rakennamme yhteyden valittuun aggregaattoriin. Fingridin säätökokeet tehdään ennen markkinoille pääsyä.
 
 Koko valikoima kuvin ja tiedoin.
 
-Energiavarastot, latausasemat, aurinkosähkö ja lämpöpumput kumppaneidemme kautta: valmistaja, malli ja päätiedot valmistajan datalehdeltä lähteineen. Lopullinen kokoonpano lasketaan kartoituksessa kulutustiedoistanne, ja jokainen energiavarasto käy läpi laitevaatimuksemme ennen kuin se on tarjouksessa.
+Energiavarastot, latausasemat, aurinkosähkö ja lämpöpumput kumppaneidemme kautta: valmistaja, malli ja päätiedot valmistajan datalehdeltä lähteineen. Lopullinen kokoonpano lasketaan kartoituksessa kulutustiedoistanne, ja jokainen energiavarasto käy läpi laitevaatimuksemme ennen kuin se tilataan.
 
-Kaikki 58Energiavarastot 20Lataus 8Aurinkosähkö 24Lämpöpumput 9Siirrettävät 1Varavoima 4Pienkohteet 17
+Kaikki 59Energiavarastot 21Lataus 8Aurinkosähkö 24Lämpöpumput 9Siirrettävät 1Varavoima 4Pienkohteet 17
 Ralos
 Beast 125 HD
 Nestejäähdytetty energiavarasto sisä- tai ulkoasennukseen
@@ -2279,6 +2295,23 @@ Aurinkosähkö, optio
 2 × 63 kW
 
 Lähde: Ralos Oy, tekninen tiedote Ralos Beast 125, versio V10, tarkistettu 9.11.2026
+
+Elecnova
+ECO-E261LP-2A
+Nestejäähdytetty ulkokaappi
+Teho
+125 kW
+
+Energia
+261 kWh
+
+Jäähdytys
+neste
+
+Pohja
+1,05 × 1,35 m
+
+Lähde: Elecnova, datalehti 21.7.2026 ja tuotesivu ECO-E261LP-2A, luettu 9.11.2026
 
 Ralos
 Mini-Beast 50
@@ -3238,7 +3271,6 @@ Muut mallit ja ratkaisut
 Tiedot valmistajien tuotesivuilta ja tiedotteista.
 
 Malli · Tyyppi · Päätiedot · Lähde
-ECO-E261LP-2AElecnova · Nestejäähdytetty ulkokaappi · 125 kW, 261 kWh · Elecnova, tuotesivu ECO-E261LP-2A, luettu 9.11.2026
 ECO-E241WP-2AElecnova · Ilmajäähdytteinen ulkokaappi · 125 kW, 241 kWh · Elecnova, tuotesivu ECO-E241WP-2A, luettu 9.11.2026
 ECO-E233LSElecnova · Nestejäähdytetty ulkokaappi · 100 kW, 233 kWh · Elecnova, tuotesivu ECO-E233LS, luettu 9.11.2026
 ECO-E215WSElecnova · Ilmajäähdytteinen ulkokaappi · 100 kW, 215 kWh · Elecnova, tuotesivu ECO-E215WS, luettu 9.11.2026
@@ -3376,7 +3408,7 @@ Valmistajista riippumaton
 Valitsemme laitteet useammalta valmistajalta kohteen mukaan ja vertaamme ne samoilla luvuilla. Jokainen energiavarasto käy läpi julkiset laitevaatimuksemme.
 
 Aggregaattori kohteen mukaan
-Valitsemme aggregaattorin kohteenne mukaan Fingridin hyväksymistä reservitoimittajista ja rakennamme liitännän. Aggregaattori ohjaa varastoa reservimarkkinoilla.
+Valitsemme aggregaattorin kohteenne mukaan, nimeämme sen tarjouksessa ja rakennamme liitännän. Fingridin säätökokeet tehdään ennen markkinoille pääsyä.
 
 Yksi vastuu, yksi yhteyshenkilö
 Projektinjohto on meillä: toimitus, asennus, verkkoyhtiön ilmoitukset ja aggregaattorisopimus. Asennusta johtaa asennuspäällikkömme, ja sähkötyöt tekee rekisteröity sähköurakoitsijakumppanimme.
@@ -3438,7 +3470,7 @@ aurinkokatto.comkatto-, paneeli- ja akkuasennus
 SAMAasennuspäällikkö johtaa työmaata
 
 Reservimarkkinat
-Aggregaattorivalitaan kohteen mukaan Fingridin hyväksymistä reservitoimittajista
+Aggregaattorivalitaan kohteen mukaan ja nimetään tarjouksessa
 
 Koko valikoima kuvin ja datalehden tiedoin
 
@@ -4107,9 +4139,9 @@ teie ajakava
 Kui hind on kinnitatud ja võrguettevõtja kirjalik vastus käes, paneme kõrvuti kolm teed: omakapital, liising ja järelmaks. Otsuse aja määrate teie.
 
 5Projekt, paigaldus, turg
-2–3 päeva objektil
+ajakava pakkumises
 
-Paigalduse aja lepime kokku tellimuse kinnitamisel ja kõik muu kulgeb paigaldusega kõrvuti. Võrguettevõtja kirjalik vastus on saadud juba enne tellimust; mõõtepunkti taotlused esitame tellimuse kinnitamise päeval. Pärast kontrolle ja käivitamist viib agregaator salvesti mitmeturuteenusesse.
+Seadme tarneaeg ja paigalduse aeg on pakkumises eraldi real. Võrguettevõtja kirjalik vastus on saadud juba enne tellimust; mõõtepunkti taotlused esitame tellimuse kinnitamise päeval. Pärast käivitamist teeb agregaator Eleringi eelkvalifitseerimise. Reservitulu algab, kui see on läbitud.
 
 Küsi tasuta hinnangut
 
@@ -4157,7 +4189,7 @@ Energia
 
 Allikas: ZOE Energy Storage, Z Box-C 215-2H andmeleht (Scanoffice), loetud 9.11.2026
 
-Kõik energiasalvestid20
+Kõik energiasalvestid21
 HD Hyundai
 HiT-H LE-FB
 Täismust HJT-päikesepaneel
@@ -4922,7 +4954,7 @@ Valik kapist konteinerini.
 
 Väliskappidest ja suurtest salvestitest teisaldatavate seadmete ja väikeobjektide akudeni: Ralos, Elecnova, Avant Power ja ZOE Energy Storage ning Ralose ja Scanoffice Oy kaudu Hoymiles, Pytes, Enershare, Atmoce, Raystech ja SolaX. Laadimisjaamad on laadimise lehel.
 
-Kõik 20Väliskapid 4Hübriidkapid 2Konteinerid ja suured salvestid 2Teisaldatavad 1Varutoide 4Väikeobjektid 10
+Kõik 21Väliskapid 5Hübriidkapid 2Konteinerid ja suured salvestid 2Teisaldatavad 1Varutoide 4Väikeobjektid 10
 Ralos
 Beast 125 HD
 Vedelikjahutusega salvesti sise- või välipaigalduseks
@@ -4939,6 +4971,23 @@ Päikeseelekter, lisavarustus
 2 × 63 kW
 
 Allikas: Ralos Oy, tehniline andmeleht Ralos Beast 125, versioon V10, kontrollitud 9.11.2026
+
+Elecnova
+ECO-E261LP-2A
+Vedelikjahutusega väliskapp
+Võimsus
+125 kW
+
+Energia
+261 kWh
+
+Jahutus
+vedelik
+
+Põhi
+1,05 × 1,35 m
+
+Allikas: Elecnova, andmeleht 21.7.2026 ja tooteleht ECO-E261LP-2A, loetud 9.11.2026
 
 Ralos
 Mini-Beast 50
@@ -5267,7 +5316,6 @@ Teised mudelid ja lahendused
 Andmed tootjate tootelehtedelt ja pressiteadetest.
 
 Mudel · Tüüp · Põhiandmed · Allikas
-ECO-E261LP-2AElecnova · Vedelikjahutusega väliskapp · 125 kW, 261 kWh · Elecnova, tooteleht ECO-E261LP-2A, loetud 9.11.2026
 ECO-E241WP-2AElecnova · Õhkjahutusega väliskapp · 125 kW, 241 kWh · Elecnova, tooteleht ECO-E241WP-2A, loetud 9.11.2026
 ECO-E233LSElecnova · Vedelikjahutusega väliskapp · 100 kW, 233 kWh · Elecnova, tooteleht ECO-E233LS, loetud 9.11.2026
 ECO-E215WSElecnova · Õhkjahutusega väliskapp · 100 kW, 215 kWh · Elecnova, tooteleht ECO-E215WS, loetud 9.11.2026
@@ -5320,7 +5368,7 @@ Allikas: Konkurentsiameti otsus nr 7-3/2026-028 · 2.3.2026, pakett Võimsus VMA
 
 Kinnistu väärtus: väiksem püsikulu, kõrgem hind.
 Ärikinnistu hind arvutatakse puhastulust: iga euro, mille võrra püsikulu langeb, tõstab väärtust mitmekordselt. Näidisarvutus: püsiv 10 000 euro suurune aastane sääst tähendab 10 % tootlusnõude juures ligikaudu 100 000 ja 8 % juures ligikaudu 125 000 eurot kõrgemat väärtust. Arvestame ainult püsiva osa: võimsustasu ja energiakulu. Reserviturutulu sõltub turuhinnast ja seda väärtusesse ei arvestata.
-Süsteem jääb liitumise taha ja liigub kinnisvaraga kaasa. Ostja saab tippvõimsuse juhtimise ja pääsu reserviturule esimesest päevast, ilma projekti ja järjekorrata.
+Salvesti võib minna ostjale sama tehinguga. Siis saab ostja liitumise taha valmis süsteemi ilma uue projektita.
 Näidisarvutus. Teie objekti tootlusnõue sõltub kinnisvara liigist ja asukohast. Hinnangus arvutame selle teie enda andmetega.
 
 Mida me tarnime ja mida seadmetelt nõuame.
@@ -5657,7 +5705,7 @@ Allikas: Elering, tasakaalustamisteenuste energia- ja võimsusturg · miinimumpa
 
 Reserv · Mida võrk vajab · Kui kiiresti · Kuidas salvesti teenib
 
-FCR · Hoiab sagedust igal sekundil 50 Hz juures, esimene reageerija · Sekunditega · Tasu reserveeritud võimsuse eest igal tunnil, mil salvesti on turul
+FCR · Hoiab sagedust igal sekundil 50 Hz juures, esimene reageerija · Sekunditega · Tasu reserveeritud võimsuse eest tundidel, mil pakkumine vastu võetakse
 
 aFRR · Taastab tasakaalu automaatselt pärast kõrvalekallet · Minutitega · Tasu reserveeritud võimsuse eest ja lisaks tasu aktiveeritud energia eest
 
@@ -5699,7 +5747,7 @@ Kuidas reservihinnad kujunevad.
 
 Hinnad kõiguvad. Reservi hind kujuneb turul iga päev. Turg, kuhu tuleb juurde pakkujaid, ei püsi paigal. Seepärast ei luba me numbrit, mida keegi ei tea. Meie hinnang põhineb sellel, mida Elering tegelikult hangib ja mis on tulemas. Tuleviku näitame vahemikuna, kirjalikult.
 
-Teie ei pea turgu jälgima. Agregaatori automaatne juhtimine viib salvesti iga tund kõige tasuvamasse reservi ja vahetab toodet, kui hinnad liiguvad. Teie näete tulemust seirevaatest. See ongi kogu mõte: isejuhtiv salvesti.
+Teie ei pea turgu jälgima. Agregaatori automaatne juhtimine viib salvesti iga tund kõige tasuvamasse reservi ja vahetab toodet, kui hinnad liiguvad. Teie saate tulemusest aruande. See ongi kogu mõte: isejuhtiv salvesti.
 
 „Me ei müü hirmu ega lubadusi. Me paneme teie enda numbrid lauale ja otsuse teete teie.“
 
@@ -5738,7 +5786,7 @@ Avaleht›Nõuded seadmetele
 
 Meie nõuded seadmetele.
 
-Selle nimekirja küsime igalt tootjalt dokumenteerituna enne, kui tema seadet pakume. See kehtib igal objektil, kuhu paigaldame. Mudelite põhinäitajad on valikus ja objekti numbrid arvutatakse hinnangus.
+Selle nimekirja küsime igalt tootjalt dokumenteerituna enne, kui seade tellitakse. See kehtib igal objektil, kuhu paigaldame. Mudelite põhinäitajad on valikus ja objekti numbrid arvutatakse hinnangus.
 
 01Keemia
 LFP ehk liitiumraudfosfaat: stabiilne tööstuslik akukeemia välispaigalduseks.
@@ -5747,7 +5795,7 @@ LFP ehk liitiumraudfosfaat: stabiilne tööstuslik akukeemia välispaigalduseks.
 Rakutaseme jälgimine: pinge ja temperatuur iga raku kohta, kaitse ülelaadimise ja süvatühjenemise eest.
 
 03Temperatuurijuhtimine
-Aktiivne jahutus ja küte, et süsteem töötaks meie kliimas aastaringselt täisvõimsusel.
+Aktiivne jahutus ja küte. Tootja kinnitab talvise kasutuse ja madalaima töötemperatuuri kirjalikult.
 
 04Kapp
 Välitingimustele mõeldud kapp tootja määratud kaitseastmega; tulekaitse lahendus tootja dokumentatsioonis.
@@ -5765,7 +5813,7 @@ Vastavus võrguettevõtja liitumis- ja kaitsenõuetele; tootja annab andmed, mid
 Kirjalikud garantiitingimused aastates ja tsüklites, lubatud mahtuvuse langus ja see, kes vastutab millise rikke eest (hinnangus eraldi real).
 
 09Hooldus ja varuosad
-Hooldus ja varuosad Eestis kokkulepitud reageerimisajaga; dokumentatsioon eesti või inglise keeles.
+Hoolduse ja varuosade kättesaadavus Eestis ja reageerimisaeg kirjalikult; dokumentatsioon eesti või inglise keeles.
 
 Tootjatele ja maaletoojatele.
 Kui teie seade vastab nimekirjale ja te soovite Eesti ja Soome turule, kirjutage info@samaenergia.fi. Mida meie anname: kaks turgu, juurdepääs reserviturule kummalgi turul agregaatori kaudu, paigalduspartnerid ja hinnangupõhine müük, mis ei luba seadmelt rohkem, kui see teeb.
@@ -5813,7 +5861,7 @@ Juhib salvestit automaatselt
 Tarkvara viib salvesti iga tund kõige tasuvamasse reservi ja vahetab toodet, kui hinnad liiguvad. Mida täielikumalt agregaator salvestit juhib, seda rohkem see teenib. Teie ei pea midagi tegema.
 
 Maksab tulu välja ja raporteerib
-Elering maksab tasu teenusepakkujale, kes maksab selle lepingu järgi teile edasi. Seirevaatest näete, millises reservis salvesti on olnud ja mida ta on teeninud.
+Elering maksab tasu teenusepakkujale, kes maksab selle lepingu järgi teile edasi. Aruandest näete, millises reservis salvesti on olnud ja mida ta on teeninud.
 
 Kuidas liitumine käib.
 
@@ -5832,7 +5880,7 @@ Reservüksus läbib Eleringi eelkvalifitseerimise ehk vastavuskatsed enne turule
 Agregaator + Elering
 
 Turule ja seiresse
-Agregaator teeb pakkumised iga päev järgmise päeva jaoks, juhib salvestit ja maksab tulu välja. Teie näete tulemust seirevaatest, arusaadavalt.
+Agregaator teeb pakkumised iga päev järgmise päeva jaoks, juhib salvestit ja maksab tulu välja. Teie saate tulemusest arusaadava aruande.
 Agregaator, teie jälgite
 
 Allikas eelkvalifitseerimise, volituse ja päev-ette oksjonite kohta: Elering, sageduse hoidmise reservi teenuse osutamise tüüptingimused · p 1.8, 2.1, 3.2, 4.2–4.5
@@ -5939,7 +5987,7 @@ Aeg
 Aeg objektikülastusest käivitamiseni sõltub võrguettevõtja vastusest ja tarnest; ooteajad on hinnangus eraldi välja toodud.
 
 Mis edasi
-Tulu algab pärast agregaatoriga liitumist; meie jälgime, et süsteem teeks seda, mida hinnang näitas.
+Reservitulu algab, kui salvesti on Eleringi eelkvalifitseerimise läbinud; meie jälgime, et süsteem teeks seda, mida hinnang näitas.
 
 Energiasalvestid
 
@@ -6112,9 +6160,9 @@ Allikad: Soleron Energy, avaleht (loetud 9.11.2026); Soleron Energy, Soleron Ene
 
 Kogu valik piltide ja andmetega.
 
-Energiasalvestid, laadimisjaamad, päikeseelekter ja soojuspumbad meie partnerite kaudu: tootja, mudel ja põhiandmed tootja andmelehelt koos allikaga. Lõpliku lahenduse arvutame hinnangus teie tarbimisandmetest ning iga energiasalvesti läbib meie seadmenõuded enne, kui see pakkumisse jõuab.
+Energiasalvestid, laadimisjaamad, päikeseelekter ja soojuspumbad meie partnerite kaudu: tootja, mudel ja põhiandmed tootja andmelehelt koos allikaga. Lõpliku lahenduse arvutame hinnangus teie tarbimisandmetest ning iga energiasalvesti läbib meie seadmenõuded enne, kui see tellitakse.
 
-Kõik 55Energiasalvestid 20Laadimine 7Päikeseelekter 21Soojuspumbad 9Teisaldatavad 1Varutoide 4Väikeobjektid 17
+Kõik 56Energiasalvestid 21Laadimine 7Päikeseelekter 21Soojuspumbad 9Teisaldatavad 1Varutoide 4Väikeobjektid 17
 Ralos
 Beast 125 HD
 Vedelikjahutusega salvesti sise- või välipaigalduseks
@@ -6131,6 +6179,23 @@ Päikeseelekter, lisavarustus
 2 × 63 kW
 
 Allikas: Ralos Oy, tehniline andmeleht Ralos Beast 125, versioon V10, kontrollitud 9.11.2026
+
+Elecnova
+ECO-E261LP-2A
+Vedelikjahutusega väliskapp
+Võimsus
+125 kW
+
+Energia
+261 kWh
+
+Jahutus
+vedelik
+
+Põhi
+1,05 × 1,35 m
+
+Allikas: Elecnova, andmeleht 21.7.2026 ja tooteleht ECO-E261LP-2A, loetud 9.11.2026
 
 Ralos
 Mini-Beast 50
@@ -7039,7 +7104,6 @@ Teised mudelid ja lahendused
 Andmed tootjate tootelehtedelt ja pressiteadetest.
 
 Mudel · Tüüp · Põhiandmed · Allikas
-ECO-E261LP-2AElecnova · Vedelikjahutusega väliskapp · 125 kW, 261 kWh · Elecnova, tooteleht ECO-E261LP-2A, loetud 9.11.2026
 ECO-E241WP-2AElecnova · Õhkjahutusega väliskapp · 125 kW, 241 kWh · Elecnova, tooteleht ECO-E241WP-2A, loetud 9.11.2026
 ECO-E233LSElecnova · Vedelikjahutusega väliskapp · 100 kW, 233 kWh · Elecnova, tooteleht ECO-E233LS, loetud 9.11.2026
 ECO-E215WSElecnova · Õhkjahutusega väliskapp · 100 kW, 215 kWh · Elecnova, tooteleht ECO-E215WS, loetud 9.11.2026

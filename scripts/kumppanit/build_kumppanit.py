@@ -164,8 +164,8 @@ GROUPS = {
     ('/aurinkosahko/#asennus', 'Näin asennus etenee'), ['jsm'], None),
    ('Pääsy reservimarkkinoille', 'Aggregaattori kokoaa sähkövarastot tarjoukseksi, ohjaa niitä automaattisesti ja tilittää tuoton.',
     ('/aggregaattori/', 'Näin valitsemme aggregaattorin'), [],
-    ('Aggregaattori valitaan kohteen mukaan', 'Fingridin hyväksymä reservitoimittaja',
-     'Vertaamme reservitoimittajia kohteenne varaston ja tuotteiden mukaan. Valinnan perusteet kirjataan arvioon, ja me rakennamme yhteyden valittuun aggregaattoriin.')),
+    ('Aggregaattori valitaan kohteen mukaan', 'Nimetään tarjouksessa',
+     'Vertaamme aggregaattoreita kohteenne varaston ja tuotteiden mukaan. Valinnan perusteet kirjataan arvioon, ja me rakennamme yhteyden valittuun aggregaattoriin. Fingridin säätökokeet tehdään ennen markkinoille pääsyä.')),
  ],
  'et': [
    ('Energiasalvestid ja mikrovõrgud', 'Kapist konteinerini ja laadimisjaama mikrovõrguni. Valime mudeli objekti võimsuse, energia, ruumi ja kasutuse järgi ning variante võrreldakse pakkumises samade numbritega.',

@@ -53,7 +53,7 @@ SRC = {
     'me-idh': dict(fi='Mitsubishi Electric, IDH-esite (Scanoffice)', et='Mitsubishi Electric, IDH brošüür (Scanoffice)', url='https://scanoffice.fi/wp-content/uploads/2018/06/Esite_IDH-2.pdf'),
     'me-pac': dict(fi='Mitsubishi Electric, PAC-IF013-esite (Scanoffice)', et='Mitsubishi Electric, PAC-IF013 brošüür (Scanoffice)', url='https://scanoffice.fi/wp-content/uploads/2024/10/Esite_PAC-IF013_uudet_mallit-2.pdf'),
     'el-e241': dict(fi='Elecnova, tuotesivu ECO-E241WP-2A', et='Elecnova, tooteleht ECO-E241WP-2A', url='https://www.elecnova-ess.com/eco-e241wp-2a'),
-    'el-e261': dict(fi='Elecnova, tuotesivu ECO-E261LP-2A', et='Elecnova, tooteleht ECO-E261LP-2A', url='https://www.elecnova-ess.com/eco-e261lp-2a'),
+    'el-e261': dict(fi='Elecnova, datalehti 21.7.2026 ja tuotesivu ECO-E261LP-2A', et='Elecnova, andmeleht 21.7.2026 ja tooteleht ECO-E261LP-2A', url='https://www.elecnova-ess.com/eco-e261lp-2a'),
     'el-e215': dict(fi='Elecnova, tuotesivu ECO-E215WS', et='Elecnova, tooteleht ECO-E215WS', url='https://www.elecnova-ess.com/eco-e215ws'),
     'el-e233': dict(fi='Elecnova, tuotesivu ECO-E233LS', et='Elecnova, tooteleht ECO-E233LS', url='https://www.elecnova-ess.com/eco-e233ls'),
     'el-b418': dict(fi='Elecnova, tuotesivu ECO-B418LP-2N', et='Elecnova, tooteleht ECO-B418LP-2N', url='https://www.elecnova-ess.com/eco-b418lp-2n-1'),
@@ -151,6 +151,12 @@ P = [
          s=[('Teho', 'Võimsus', '125 kW', '125 kW'), ('Energia', 'Energia', '261 kWh', '261 kWh'),
             ('Varavoima, optio', 'Varutoide, lisavarustus', 'STS, alle 10 ms', 'STS, alla 10 ms'),
             ('Aurinkosähkö, optio', 'Päikeseelekter, lisavarustus', '2 × 63 kW', '2 × 63 kW')]),
+    # v62 (27.12.2026): tammikuun tarjousten kaappi omaksi kortikseen; kuva Elecnovan myyntiaineistosta (Chace Jin, 12/2026), tiedot datalehdestä
+    dict(id='elecnova-eco-e261lp-2a', mk='Elecnova', model='ECO-E261LP-2A', cats=['kaappi'], src='el-e261',
+         alt=('Elecnovan ECO-E261LP-2A-energiavarastokaappi, kuva: Elecnova', 'Elecnova ECO-E261LP-2A salvestikapp, foto: Elecnova'),
+         t=('Nestejäähdytetty ulkokaappi', 'Vedelikjahutusega väliskapp'),
+         s=[('Teho', 'Võimsus', '125 kW', '125 kW'), ('Energia', 'Energia', '261 kWh', '261 kWh'),
+            ('Jäähdytys', 'Jahutus', 'neste', 'vedelik'), ('Pohja', 'Põhi', '1,05 × 1,35 m', '1,05 × 1,35 m')]),
     dict(id='elecnova-eco-e418lp', mk='Elecnova', model='ECO-E418LP', cats=['kaappi'], src='el-e418', photo=True,
          alt=('Elecnovan ECO-E418LP-energiavarastokaappi, kuva: Elecnova', 'Elecnova ECO-E418LP salvestikapp, foto: Elecnova'),
          t=('Nestejäähdytetty ulkokaappi', 'Vedelikjahutusega väliskapp'),
@@ -592,7 +598,6 @@ BYID = {p['id']: p for p in P}
 # Mallit ilman käyttökelpoista tuotekuvaa (Elecnovan kuvapalvelin on bottitarkistuksen takana; OptiGridista ei julkisia arvoja):
 # rivi = (valmistaja, malli, (FI-tyyppi, ET-tyyppi), (FI-päätiedot, ET-päätiedot), lähde, ryhmät, kielet)
 MUUT = [
-    ('Elecnova', 'ECO-E261LP-2A', ('Nestejäähdytetty ulkokaappi', 'Vedelikjahutusega väliskapp'), ('125 kW, 261 kWh', '125 kW, 261 kWh'), 'el-e261', ['varasto']),
     ('Elecnova', 'ECO-E241WP-2A', ('Ilmajäähdytteinen ulkokaappi', 'Õhkjahutusega väliskapp'), ('125 kW, 241 kWh', '125 kW, 241 kWh'), 'el-e241', ['varasto']),
     ('Elecnova', 'ECO-E233LS', ('Nestejäähdytetty ulkokaappi', 'Vedelikjahutusega väliskapp'), ('100 kW, 233 kWh', '100 kW, 233 kWh'), 'el-e233', ['varasto']),
     ('Elecnova', 'ECO-E215WS', ('Ilmajäähdytteinen ulkokaappi', 'Õhkjahutusega väliskapp'), ('100 kW, 215 kWh', '100 kW, 215 kWh'), 'el-e215', ['varasto']),
@@ -678,7 +683,7 @@ def catalog(L, name):
             + muut(L, b.get('muut', []))
             + f'<p class="tuo-note">{note}</p>')
 
-VARASTOT = ['ralos-beast-125-hd', 'ralos-mini-beast-50', 'elecnova-eco-e418lp', 'elecnova-eco-e101wx', 'zoe-z-box-c215', 'ep-energy-epes233', 'ep-energy-ephs',
+VARASTOT = ['ralos-beast-125-hd', 'elecnova-eco-e261lp-2a', 'ralos-mini-beast-50', 'elecnova-eco-e418lp', 'elecnova-eco-e101wx', 'zoe-z-box-c215', 'ep-energy-epes233', 'ep-energy-ephs',
             'elecnova-eco-e64wx', 'elecnova-eco-e20ft2170lp', 'avant-power-bess', 'ep-energy-epes5000', 'ep-energy-epps93-m', 'ep-energy-epps210-m',
             'ep-energy-epcs209', 'avant-power-cube-47', 'elecnova-eco-sts-c125', 'atmoce-battbank',
             'hoymiles-hione', 'solax-x3-t30', 'hoymiles-lb-16d-g3', 'enershare-core', 'enershare-active16', 'pytes-pilv1', 'pytes-v16', 'atmoce-m-elv', 'raystech-rt16076mplus']
