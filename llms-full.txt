@@ -1996,7 +1996,7 @@ Näin valitsemme aggregaattorin.
 SAMA Energia ei ole aggregaattori. Suomessa on useita aggregaattoreita, joiden tuotteet ja ehdot eroavat toisistaan. Me emme ole sidottuja yhteen. Vertaamme vaihtoehtoja kohteenne varaston, kulutuksen ja tuotteiden mukaan samoilla neljällä perusteella, kirjaamme valinnan perusteet kirjalliseen arvioon ja rakennamme yhteyden valittuun aggregaattoriin: sopimuksen, tiedonsiirron ja ohjauksen.
 
 Fingridin sopimus ja säätökokeet
-Aggregaattorilla on sopimus Fingridin kanssa ja se läpäisee säätökokeet, ennen kuin varastonne tarjotaan markkinoille. Jos se aloittaa Suomessa teidän kohteellanne, laitteet tilataan vasta, kun aloituspäivä, markkinat ja palkkio on vahvistettu kirjallisesti.
+Aggregaattorilla on sopimus Fingridin kanssa ja se läpäisee säätökokeet, ennen kuin varastonne tarjotaan markkinoille. Jos se aloittaa Suomessa teidän kohteellanne, laitteet tilataan vasta, kun aloituspäivä ja markkinat on vahvistettu kirjallisesti.
 
 Ehdot ja palkkio auki
 Palkkio, sopimuksen kesto ja irtisanomisehdot ovat kirjallisesti ennen allekirjoitusta, ja palkkio on arviossa omana rivinään, ei piilotettuna tuottoon.
