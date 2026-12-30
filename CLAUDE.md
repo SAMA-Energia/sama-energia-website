@@ -897,3 +897,8 @@ tai tuotekatalogit. Tehty omaan haaraan vertailtavaksi draftin rinnalla (Netlify
 - Perustelu: "hyvin johdettu" viittaa tuttuun ilmaisuun "hyvin johdettu yritys"; "älykäs / nutikas" on kilpailijoiden sana (Powera, Sunergia);
   alue vahvistuu, ei "kasva", kuten Meistä-sivulla ("alueesta vahvan" / "piirkonna tugevaks"). Vakaumus, ei lupaus: ei lukua, ei "teidän".
 - Kappale lauseen alla ennallaan. AVOIN: FI natiivitarkistus (Martin).
+- Samalla korjattu Meistä-sivun verkosto-osio: "valitaan kohteen mukaan Fingridin hyväksymistä reservitoimittajista" oli palannut
+  v71-tiedoston mukana → v62:n sanamuoto "valitaan kohteen mukaan ja nimetään tarjouksessa". Vartija `reservitoimittaja-v62`.
+  Muut v62-lauseet tarkistettu julkisia sivuja vasten 30.12.2026: vanhoja sanamuotoja ei ole.
+- Madis 30.12.2026: SAMA perustettiin myös läpinäkyväksi kumppaniksi, joka tekee siirtymästä sujuvan luotettavien kumppaneiden kanssa.
+  Ajatus on Meistä-sivulla ("läpinäkyvä, sujuva ja ennakoitava") ja kumppanisivulla ("Miksi valitsimme"); etusivun kappale pysyy lyhyenä.
