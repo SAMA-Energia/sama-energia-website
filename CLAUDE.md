@@ -918,7 +918,7 @@ tai tuotekatalogit. Tehty omaan haaraan vertailtavaksi draftin rinnalla (Netlify
 - Perustelu: konkreettinen kieli lisää tyytyväisyyttä ja ostohalukkuutta (Packard & Berger 2021, Journal of Consumer Research 47(5), 787–806).
 - Julkaistu mainiin Madiksen hyväksynnällä 30.12.2026, samoin aggregaattoririvi (v71-2:n viimeinen kohta). AVOIN: FI natiivitarkistus (Martin).
 
-## v71-4 — Eleringin tasapainotuskapasiteetin kulu 2027 (LUONNOS 30.12.2026, ei julkaistu ennen Madiksen hyväksyntää)
+## v71-4 — Eleringin tasapainotuskapasiteetin kulu 2027 (Madis 30.12.2026)
 
 - Lähde: Eleringin tiedote "Elering vähendab Kiisa elektrijaama osalemist reserviturul ja alustab ettevalmistusi jaama rendile andmiseks",
   lokakuu 2026 (elering.ee/artikkel/elering-vahendab-kiisa-elektrijaama-osalemist-rese; luettu hakutuloksista 30.12.2026, sivua ei voi avata
@@ -928,3 +928,12 @@ tai tuotekatalogit. Tehty omaan haaraan vertailtavaksi draftin rinnalla (Netlify
   (kaavio kolmella pylväällä, "Uuendatud", laskuesimerkki sidottu vuoden 2026 kulutukseen), kartta-data.json (tasot 5 ja 7, lähde `el-kiisa`).
 - Samassa artikkelissa kaavion tekstit olivat vaalealla pohjalla lukukelvottomia (v53:sta jäänyt tumma väritys) → samat värit kuin muissa
   vaaleissa kaavioissa. Kaikki 31 sivua tarkistettu: muita samanlaisia ei ole.
+- Julkaistu mainiin Madiksen hyväksynnällä 30.12.2026.
+
+## v71-5 — "Tiimi" pois suomenkielisistä otsikoista (Madis 30.12.2026)
+
+- Madis: "tiimi" on englannista tullut sana, tilalle parempi nimitys. Etusivun otsikko "Tiimi" → "Keitä olemme", Meistä-sivun
+  "Miten tämä tiimi syntyi" → "Mikä toi meidät yhteen" (sama asia kuin kappaleessa: "Meitä yhdistää se, miten näemme verkon").
+- Viron sivulla otsikko on "Meeskond" ja "Kuidas see kooslus tekkis", ne jäävät. Wattwisen kuvauksen "tiimit" jää: se kertoo toisen
+  yrityksen asentajista. Osoitteiden ankkurit (#tiimi, #meeskond) ja kansio assets/tiimi/ ennallaan, jotta linkit eivät katkea.
+- AVOIN: FI natiivitarkistus (Martin).
