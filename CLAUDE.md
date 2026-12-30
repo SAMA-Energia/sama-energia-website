@@ -941,7 +941,7 @@ tai tuotekatalogit. Tehty omaan haaraan vertailtavaksi draftin rinnalla (Netlify
 ## v71-6 — henkilöstöosion nimi ja viestit (Madis 30.12.2026), valmis haarassa, odottaa Madiksen julkaisulupaa
 
 - Madis: "Keitä olemme" ei ole osion nimi, ehdotus "Henkilöstö", ja kaikki osion lauseet on hiottava viimeistä myöten. Etusivun otsikko FI "Henkilöstö"
-  (yleisin nimi suomalaisten energia-alan yritysten sivuilla, haku 30.12.2026); ET "Meeskond" ennallaan. Korvaa v71-5:n otsikon "Keitä olemme".
+  (kolme kuudesta haussa löytyneestä suomalaisesta energia-alan yrityksestä käyttää sitä, haku 30.12.2026, sivuja ei avattu); ET "Meeskond" ennallaan. Korvaa v71-5:n otsikon "Keitä olemme".
 - Lause `.k-son`: tekijä on yritys, ei energia (Madiksen oma ajatus: yritystä kasvattaa se, miten energiaa johdetaan).
   ET "Ettevõte, mis juhib oma energiat hästi, kasvab ise ja tugevdab kogu piirkonda." / FI "Yritys, joka hallitsee omaa energiaansa, kasvaa itse ja
   vahvistaa koko aluetta." FI ei käytä muotoa "johdettu energia" (sähköä johdetaan myös johdossa).
