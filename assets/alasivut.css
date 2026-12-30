@@ -223,6 +223,9 @@
 @media (max-width:640px){.lt .team.t4 .person.wp .top{grid-template-columns:112px minmax(0,1fr);gap:16px}}
 .lt .ccard.wp .top{display:flex;gap:14px;align-items:center}
 .lt .ccard .cpf{display:block;width:72px;height:90px;object-fit:cover;border-radius:10px;flex:none;background:#1C1A17}
+/* Viisi laatikkoa: neljä ihmistä rivissä, yritys koko rivin levyisenä alla. */
+@media (min-width:621px){.lt .ccard.co{grid-column:1/-1}.lt .ccard.co ul{grid-template-columns:repeat(3,max-content);grid-auto-flow:row;gap:8px clamp(28px,5vw,72px)}}
+@media (min-width:621px) and (max-width:1000px){.lt .ccard.co ul{grid-template-columns:repeat(2,max-content)}}
 /* v63b tiimiosio tummalla pohjalla (Madis 30.12.2026: "võiks hoopis tumedal taustal olla") */
 .lt .section.tume{--paper:#0B0B0A;--paper-2:#11100E;--paper-3:#1A1815;--card:#11100E;--ink:#F3EEE1;--ink-2:#CFC8B8;--ink-3:#A9A294;--line:#26241F;--line-2:#3A372F;--gold:#D4B574;--gold-2:#C7A45C;--gold-deep:#D4B574;--gold-soft:#1E1A10;--gold-pale:#16130C;background:var(--paper);color:var(--ink);color-scheme:dark}
 .lt .tume .person,.lt .tume .team.t4 .person.wp .top>div{border-top-color:var(--line-2)}
