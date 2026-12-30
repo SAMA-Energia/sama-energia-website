@@ -838,3 +838,46 @@ tai tuotekatalogit. Tehty omaan haaraan vertailtavaksi draftin rinnalla (Netlify
 - Julkaistu mainiin Madiksen päätöksellä 8.12.2026 ennen natiivitarkistusta. Natiivitarkistukseen (FI Martin): "Yritys suunnittelee
   ja asentaa…", "Se on integroitujen aurinkokattojen…", "…Avant Power sekä aurinkokatto.com.", "…ja aurinkokatto.com (Roofit.Solar
   ja Gare Solar Carport).", "Suomessa toimittaa aurinkokatto.com".
+
+## v62 — lupaukset samaan linjaan tarjousten kanssa (27.12.2026, haara v62-lubadused, luonnos)
+
+- Sivuston lauseet verrattiin tarjouksiin ja kirjeisiin lause lauseelta. 36 lausetta muutettu (FI 22, ET 14), rakenne ja ulkoasu ennallaan.
+  Periaatteet, joita sivusto ja tarjous noudattavat samalla tavalla:
+  - **Aikataulu** on tarjouksessa: laitteen toimitusaika, asennusaika ja mahdollinen rakentamislupa omilla riveillään. Etusivun vaiheessa 5
+    ei ole enää "2–3 päivää kohteella" eikä "noin kaksi viikkoa" (ne koskivat yhden kaapin asennusta).
+  - **Reservitulo** alkaa, kun Fingrid (ET: Elering) on hyväksynyt säätökokeet, ei heti käyttöönotosta. Korvaus maksetaan hyväksytyiltä tunneilta.
+  - **Aggregaattori** nimetään tarjouksessa perusteluineen. Se toimii Fingridin sopimuksella ja läpäisee säätökokeet ennen markkinoille pääsyä.
+    Ei enää "Fingridin hyväksymistä reservitoimittajista" eikä "sama aggregaattori kuin isoilla toimijoilla".
+  - **Raportti**, ei seurantanäkymä: raportoinnin tapa kirjataan aggregaattorisopimukseen. (Aurinkosähkösivun seurantanäkymä jää, se on invertterin oma.)
+  - **Laitevaatimukset** dokumentoidaan ennen tilausta. Valmistaja vahvistaa talvikäytön ja alimman käyttölämpötilan kirjallisesti; huollon ja
+    varaosien saatavuus ja vasteaika kirjallisesti.
+  - **Kiinteistön myynti:** varasto voi siirtyä ostajalle samassa kaupassa, ja liittymä siirtyy, kun siirto mainitaan kauppakirjassa
+    (Energiateollisuus, LE 2026, kohta 9.3).
+- Tuotevalikoima: Elecnova ECO-E261LP-2A taulukosta omaksi kortikseen (125 kW, 261 kWh, pohja 1,05 × 1,35 m; valmistajan datalehti 21.7.2026,
+  kuva Elecnovan myyntiaineistosta). Ei vielä etusivun nostossa: etusivun kolme tuotetta ovat Madiksen valinta 10.11.2026.
+- AVOIN (perustajat): natiivitarkistus muutetuille lauseille (FI Martin, ET Madis); kohdekäynnin hinta ("Maksullinen, hyvitetään sopimuksessa")
+  suhteessa tammikuun tarjouksiin; asennuskumppanin nimi; aggregaattorin nimi Suomen sivustolla.
+- Main vain Madiksen OK:lla.
+
+## v63–v71 — tiimikuvat, tarina, Wattwise ja lyhyemmät tekstit (Madis 30.12.2026)
+
+- Lähde: Madiksen esikatselutiedostot `samaenergia-{fi,et}-v71-2026-12-30.standalone.html` (haara v71-taustad tehtiin toisessa
+  keskustelussa, git-paketti ei saapunut). Tiedostot purettu lähteiksi build-standalone.py:n käänteisellä muunnoksella ja sivut
+  yhdistetty v62-lähteisiin (v71 rakentui haaran v62-lubadused päälle, joten v62 on mukana). Tarkistus: näistä lähteistä rakennettu
+  esikatselu on normalisoituna identtinen molempien tiedostojen kanssa.
+- Tiimi: neljä henkilöä studiokuvin (`assets/tiimi/<nimi>-{260,520}.webp`): Madis Maastik, Daniel Lammi (henkilöstö- ja
+  projektipäällikkö / personali- ja projektijuht), Martin Rautio, Viljar Petersell. Etusivulla tumma osio `.k-team` / `.k-ini`
+  (Tiimi / Meeskond → Tarinamme / Meie lugu). Meistä/Meist: tumma osio #tarina / #lugu (tiimi, yhtyvä linja, "Miten tämä tiimi
+  syntyi" / "Kuidas see kooslus tekkis", "Mitä se teille tarkoittaa"), sitten Miksi nyt / Miks praegu. Yhteystiedot/Kontakt: kortit kuvin.
+- Yhtyvä linja: etusivun `.liin` (aurinkosähkö, energiavarasto, omat laitteet, lataus, lämpöpumppu → yksi järjestelmä) ja sama
+  aihe Meistä-sivulla `.lugu-j`. Animaatio pysähtyy, kun prefers-reduced-motion on päällä.
+- Asennuskumppani Suomessa on Wattwise Oy (kumppanisivu #wattwise, logorivi, matriisi, Meistä-ruudukko; vain FI). JSM pois
+  sivustolta; data jää `build_kumppanit.py`:hyn ilman ryhmää. Wattwisen luvut ovat yrityksen omalta sivulta (luettu 30.12.2026).
+- Tekstit: "kirjallinen", "samoilla luvuilla" ja lupauksen toisto pois useista kohdista (arvio, vaihtoehdot rinnakkain); etusivun
+  kuvaus uusi. Muiden sivujen meta-kuvaukset eivät näkyneet esikatselussa, joten ne ovat ennallaan.
+- Kartta (scene.js, scene-et.js): tarra ei katkea reunaan eikä peitä kohteen merkkiä; tasokuvat `kk-*` uusittu.
+- Generaattorit (build_tuotteet.py, build_kumppanit.py, kaart/build_page.py) tuottavat uuden sisällön; llms.txt päivitetty.
+- build-pages.mjs: `REVIEW_BASE` (oletus origin/main). Julkaisukäännös `REVIEW_BASE=HEAD node scripts/build-pages.mjs`, kun lähteet
+  on commitattu → tyhjä review.json, jolloin vanhat tekstit eivät jää julkiseen tiedostoon.
+- Julkaistu mainiin Madiksen päätöksellä 30.12.2026. AVOIN: natiivitarkistus (FI Martin, ET Madis); kunkin tiimiläisen oma suostumus
+  kuvaansa (kuva poistetaan heti pyynnöstä).

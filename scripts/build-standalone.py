@@ -124,7 +124,7 @@ def build(lang):
     html=re.sub(r'(<source\b[^>]*?)srcset="([^"]*)"',src_set,html)
     html=re.sub(r'(<img\b[^>]*?)\ssrcset="[^"]*"',r'\1',html)
     start=START.get(lang,'')
-    router=(f"<script>if(!location.hash)history.replaceState(null,'','#{start}');</script>" if start else '')+'''<script>(function(){var cur=null;function go(){var h=location.hash||'#/';var anchor=null;
+    router=(f"<script>if(!location.hash)history.replaceState(null,'','#{start}');</script>" if start else '')+'''<script>(function(){var cur=null;function go(x){var h=(typeof x==='string'&&x)||location.hash||'#/';var anchor=null;
 if(h.indexOf('#/')!==0){anchor=h.slice(1);h='#/'+(cur||'');}
 var s=h.slice(2),k=s.indexOf('::');if(k>=0){anchor=s.slice(k+2);s=s.slice(0,k);}
 s=s.replace(/\\/$/,'');var ps=document.querySelectorAll('.page[data-route]'),hit=null;
@@ -132,7 +132,12 @@ ps.forEach(function(p){if(p.getAttribute('data-route')===s)hit=p;});if(!hit){hit
 if(cur!==s){ps.forEach(function(p){p.classList.toggle('on',p===hit);});cur=s;window.scrollTo(0,0);
 document.querySelectorAll('.reveal').forEach(function(e){e.classList.add('in');});}
 if(anchor){var el=document.getElementById(anchor);if(el)setTimeout(function(){el.scrollIntoView();},30);}}
-window.addEventListener('hashchange',go);go();})();</script>'''
+/* Linkit ilman selaimen siirtymää (30.12.2026): sovellusten rajatussa esikatselukehyksessä (srcdoc- tai blob-iframe, sandbox)
+   #-linkki avasi tyhjän sivun tai ei tehnyt mitään. Historia päivitetään vain, jos kehys sallii sen. */
+document.addEventListener('click',function(e){if(e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a||a.target==='_blank')return;var h=a.getAttribute('href');e.preventDefault();
+try{if(location.hash!==h)history.pushState(null,'',h);}catch(_){}go(h==='#'?'#/':h);});
+window.addEventListener('popstate',function(){go();});window.addEventListener('hashchange',function(){go();});go();})();</script>'''
     kartta_json=''
     if 'data-kartta' in html:   # /verkko/-sivun kartta: data sivun sisään, koska esikatselutiedosto ei voi hakea tiedostoja
         for jid,f in (('kartta-pohja-json','assets/kartta-pohja.json'),('kartta-data-json','assets/kartta-data.json'),('kartta-110-json','assets/kartta-110.json'),('kartta-solmut-json','assets/kartta-solmut.json')):

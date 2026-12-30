@@ -212,3 +212,36 @@
 @media (prefers-reduced-motion:reduce){.tuo-f label{transition:none}}
 /* v57: tiimikortit ilman kuvapaikkaa (valokuvat lisätään kuvauksen jälkeen), toimintatapa ja tuotetaulukko */
 .lt .team{gap:clamp(24px,3vw,44px)}.lt .person{padding:22px 0 0;border:0;border-top:1px solid var(--ink);border-radius:0;background:transparent;box-shadow:none;gap:10px}.lt .person h3{font:400 24px/1.2 var(--font-display);color:var(--ink)}.lt .person .role{margin-top:-6px}.lt .person p b{color:var(--ink);font-weight:600}.lt .person .contact a{color:var(--gold-deep)}.tuo-x{margin-top:clamp(28px,3vw,40px)}.tuo-x td b{display:block;font-weight:600;color:var(--ink);white-space:nowrap}.tuo-x td b+span{display:block;font-size:13px;color:var(--ink-3)}.tuo-x .tuo-xs{font-size:13px;color:var(--ink-3)}@media (max-width:700px){.tuo-x table.tbl{min-width:0}.tuo-x table.tbl,.tuo-x tbody,.tuo-x tr,.tuo-x table.tbl td{display:block;width:auto}.tuo-x thead{display:none}.tuo-x tr{padding:14px 18px}.tuo-x tr+tr{border-top:1px solid var(--line)}.tuo-x table.tbl td{padding:2px 0;border:0;white-space:normal}.tuo-x table.tbl td:first-child{margin-bottom:4px}.tuo-x td b{white-space:normal}}
+/* v63 tiimikuvat: Meistä/Meist ja Yhteystiedot/Kontakt (Madis 30.12.2026) */
+.lt .team.t4{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:1100px){.lt .team.t4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.lt .team.t4{grid-template-columns:minmax(0,1fr)}}
+.lt .person.wp .pf{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:12px;background:#1C1A17}
+.lt .person.wp .top .role{margin-top:4px}
+@media (min-width:1101px){.lt .team.t4 .person.wp{border-top:0;padding-top:0}.lt .team.t4 .person.wp .top{display:block}.lt .team.t4 .person.wp .top>div{margin-top:20px;padding-top:18px;border-top:1px solid var(--ink)}}
+@media (max-width:1100px){.lt .team.t4 .person.wp .top{display:grid;grid-template-columns:132px minmax(0,1fr);gap:18px;align-items:end}}
+@media (max-width:640px){.lt .team.t4 .person.wp .top{grid-template-columns:112px minmax(0,1fr);gap:16px}}
+.lt .ccard.wp .top{display:flex;gap:14px;align-items:center}
+.lt .ccard .cpf{display:block;width:72px;height:90px;object-fit:cover;border-radius:10px;flex:none;background:#1C1A17}
+/* v63b tiimiosio tummalla pohjalla (Madis 30.12.2026: "võiks hoopis tumedal taustal olla") */
+.lt .section.tume{--paper:#0B0B0A;--paper-2:#11100E;--paper-3:#1A1815;--card:#11100E;--ink:#F3EEE1;--ink-2:#CFC8B8;--ink-3:#A9A294;--line:#26241F;--line-2:#3A372F;--gold:#D4B574;--gold-2:#C7A45C;--gold-deep:#D4B574;--gold-soft:#1E1A10;--gold-pale:#16130C;background:var(--paper);color:var(--ink);color-scheme:dark}
+.lt .tume .person,.lt .tume .team.t4 .person.wp .top>div{border-top-color:var(--line-2)}
+/* v64 (30.12.2026): tarina ja tiimi samassa tummassa osiossa — kaksi kultaista linjaa yhtyy yhdeksi kuten kaapelit etusivun kuvassa */
+.lt .tume .lead{max-width:none;margin-top:14px;font-size:clamp(19px,1.7vw,23px)}
+.lugu-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px clamp(36px,8vw,120px);margin-top:clamp(32px,4vw,52px)}
+.lugu-2 h3{margin:0 0 12px;font:400 26px/1.2 var(--font-display);color:var(--ink)}.lugu-2 p{margin:0;font-size:17px;line-height:1.62;color:var(--ink-2)}
+.lugu-w{margin:clamp(20px,2.4vw,32px) 0 0}.lugu-j{display:block;width:100%;height:clamp(110px,13vw,170px);overflow:visible;filter:drop-shadow(0 0 7px rgba(232,209,147,.55))}.lugu-j .l1,.lugu-j .l2{display:none}.lood{margin-top:clamp(34px,4vw,56px)}.lt .tume .lugu-2+.join{margin-top:clamp(40px,4.4vw,60px)}.lt .tume .lugu-2+.join{margin-top:clamp(40px,4.4vw,60px)}.lt .tume .lood .person p:not(.contact){font-size:15.5px;line-height:1.58}.lood .contact{margin-top:auto;padding-top:6px}@media (max-width:1100px){.lugu-j .l4{display:none}.lugu-j .l2{display:inline}}@media (max-width:640px){.lugu-j .l2{display:none}.lugu-j .l1{display:inline}}.lugu-j path{fill:none;stroke:#C7A45C;stroke-width:2.5;vector-effect:non-scaling-stroke}
+/* rajaus on sisemmässä svg:ssä: IntersectionObserver ei näe elementtiä, jonka oma clip-path on tyhjä (30.12.2026: viiva ei piirtynyt vierittäjälle) */
+.lugu-j{clip-path:inset(0 -20px -20px);transition:clip-path 1.5s var(--ease)}.js .lugu-w.pre .lugu-j{clip-path:inset(0 -20px 100%)}
+.lugu-s{margin:clamp(22px,2.6vw,36px) 0 0;text-align:center;font:400 clamp(34px,3.9vw,54px)/1.12 var(--font-display);letter-spacing:-.015em;color:var(--ink)}.lugu-s span{white-space:nowrap}.lt .story .body .src{font-size:13.5px;line-height:1.55}
+.lt .lugu-t{margin:clamp(64px,8vw,112px) 0 clamp(26px,3vw,40px)}
+.lt .tume .team.t4 .person.wp .top>div{margin-top:16px;padding-top:0;border-top:0}.lt .tume .person .role{color:var(--ink);font-weight:500}.lt .tume .person .contact a{color:var(--ink);border-bottom:1px solid var(--line-2)}
+.lt h2+.principles{margin-top:clamp(26px,3vw,40px)}
+@media (max-width:760px){.lugu-2{grid-template-columns:minmax(0,1fr)}.lugu-j{height:96px}.lugu-s span{display:block}}
+@media (prefers-reduced-motion:reduce){.js .lugu-w .lugu-j{clip-path:none;transition:none}}
+.lt .story .body p:not(.src) a,.lt .lead a{color:#7A5E22;border-bottom:1px solid rgba(122,94,34,.35)}.join a{color:var(--ink);border-bottom:1px solid rgba(233,216,166,.4)}
+/* viiden lohkon verkosto (ET): viimeinen lohko täyttää rivin, ei tyhjää harmaata ruutua */
+@media (min-width:981px){.lt .k-pgrid>.k-pf:last-child:nth-child(3n+2){grid-column:span 2}}
+@media (max-width:980px){.lt .k-pgrid>.k-pf:last-child:nth-child(odd){grid-column:1/-1}}
+.lt .tume .person.wp .pf{box-shadow:0 0 0 1px rgba(243,238,225,.1)}
+.lt .tume .lead{text-wrap:balance}
