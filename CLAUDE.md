@@ -917,3 +917,14 @@ tai tuotekatalogit. Tehty omaan haaraan vertailtavaksi draftin rinnalla (Netlify
 - Jokainen väite on jo julkisella sivulla (etusivun vaiheet 3–5, Palvelut, Kumppanit) ja lupauslistassa (kohdat kontakt, hind, liit, bron).
 - Perustelu: konkreettinen kieli lisää tyytyväisyyttä ja ostohalukkuutta (Packard & Berger 2021, Journal of Consumer Research 47(5), 787–806).
 - Julkaistu mainiin Madiksen hyväksynnällä 30.12.2026, samoin aggregaattoririvi (v71-2:n viimeinen kohta). AVOIN: FI natiivitarkistus (Martin).
+
+## v71-4 — Eleringin tasapainotuskapasiteetin kulu 2027 (LUONNOS 30.12.2026, ei julkaistu ennen Madiksen hyväksyntää)
+
+- Lähde: Eleringin tiedote "Elering vähendab Kiisa elektrijaama osalemist reserviturul ja alustab ettevalmistusi jaama rendile andmiseks",
+  lokakuu 2026 (elering.ee/artikkel/elering-vahendab-kiisa-elektrijaama-osalemist-rese; luettu hakutuloksista 30.12.2026, sivua ei voi avata
+  tästä ympäristöstä; ERR 1610181805 kertoo saman): 2,97 €/MWh 1.1.2027 alkaen, 3,89 €/MWh 1.5.2027 alkaen (Kiisan voimalaitoksen osuus
+  Baltian taajuusreservimarkkinalla pienenee 100 MW 1.5.2027). Sivuilla oli "2,97 €/MWh alates 2027" ja kartassa vain 3,73 (2026).
+- Korjattu lauseet, jotka pätevät ennen vuodenvaihdetta ja sen jälkeen: /et/reserviturg/, /et/uudised/, /et/uudised/reservitasu-2026/
+  (kaavio kolmella pylväällä, "Uuendatud", laskuesimerkki sidottu vuoden 2026 kulutukseen), kartta-data.json (tasot 5 ja 7, lähde `el-kiisa`).
+- Samassa artikkelissa kaavion tekstit olivat vaalealla pohjalla lukukelvottomia (v53:sta jäänyt tumma väritys) → samat värit kuin muissa
+  vaaleissa kaavioissa. Kaikki 31 sivua tarkistettu: muita samanlaisia ei ole.

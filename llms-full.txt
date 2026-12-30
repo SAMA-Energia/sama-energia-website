@@ -3900,6 +3900,8 @@ Elering: 2025 turu kokkuvõte · 4.2.2026
 
 Elering: Sagedusreservide turu kokkuvõtted · 2.11.2026
 
+Elering: Elering vähendab Kiisa elektrijaama osalemist reserviturul ja alustab ettevalmistusi jaama rendile andmiseks · lokakuu 2026
+
 Elering: Tasakaalustamisvõimsuse kulu · 29.6.2026
 
 Elering: Eesti-Läti neljas elektriühendus · 10.6.2026
@@ -5736,7 +5738,7 @@ Kolm põhjust reserviturgu nüüd uurida.
 Kõik kolm põhinevad Eleringi ja Kliimaministeeriumi enda arvudel, mitte meie hinnangutel. Allikad on iga punkti all.
 
 Uus tuluallikas: salvesti teenib valmisolekust
-Salvesti muudab kuluartikli tuluallikaks. Alates 1. jaanuarist 2026 maksab iga tarbija arvel tasakaalustamisvõimsuse kulu, 3,73 €/MWh 2026 ja 2,97 €/MWh alates 2027, millega Elering ostab sagedusreservid kiiretelt elektrijaamadelt ja salvestitelt. Kes salvesti omab, on sellel arvel ka teisel pool: tarbijana maksja, reservi pakkujana saaja.
+Salvesti muudab kuluartikli tuluallikaks. Alates 1. jaanuarist 2026 maksab iga tarbija arvel tasakaalustamisvõimsuse kulu (3,73 €/MWh 2026. aastal, 2,97 €/MWh alates 1. jaanuarist 2027 ja 3,89 €/MWh alates 1. maist 2027), millega Elering ostab sagedusreservid kiiretelt elektrijaamadelt ja salvestitelt. Kes salvesti omab, on sellel arvel ka teisel pool: tarbijana maksja, reservi pakkujana saaja.
 Allikas: Elering, tasakaalustamisvõimsuse kulu · 2026
 
 Võrgutasu netotarbimiselt ja Elering ootab 2035. aastaks 1 500 MW salvesteid
@@ -7367,7 +7369,7 @@ Salvestid stsenaariumis
 258 → 1 500 MW2028 → 2035, juhitava võimsusena. Allikas: Elering, varustuskindluse aruanne 2025 · tabelid 2.2–2.4, lk 36–37.
 
 Tasakaalustamisvõimsuse kulu
-3,73 → 2,97 €/MWh2026 → alates 1.1.2027. Allikas: Elering, tasakaalustamisvõimsuse kulu.
+3,73 → 2,97 → 3,89 €/MWh2026 → 1.1.2027 → 1.5.2027. Allikad: Elering, tasakaalustamisvõimsuse kulu ja Eleringi teade, oktoober 2026.
 
 Lühemad teated.
 Muudatused, mis mõjutavad salvesti tasuvust ja liitumist, allika ja tähtajaga.
@@ -7400,7 +7402,7 @@ Kvalifitseerunud võimsused ja hinnad toote kaupa, kuu haaval. Siin näeb ka sed
 
 Elering · 2026
 Tasakaalustamisvõimsuse kulu
-See on rida, mida iga tarbija maksab: 3,73 €/MWh 2026. aastal ja 2,97 €/MWh alates 2027. Korrutage see oma aastase tarbimisega. Arv tuleb välja ilma meie abita.
+See on rida, mida iga tarbija maksab: 3,73 €/MWh 2026. aastal, 2,97 €/MWh alates 1. jaanuarist 2027 ja 3,89 €/MWh alates 1. maist 2027. Korrutage see oma aastase tarbimisega. Arv tuleb välja ilma meie abita.
 
 Nord Pool · 1.10.2025
 15-minutiline turuajaühik päev-ette turul
@@ -7417,23 +7419,23 @@ Küsi tasuta hinnangut
 
 Avaleht›Uudised›Reservitasu 2026
 
-Reserviturg3. september 20266 min lugemist
+Reserviturg3. september 2026Uuendatud 30. detsembril 20266 min lugemist
 
 Alates 2026 maksate reservide eest. Küsimus on, kummal pool arvet te olete.
 
-1. jaanuaril 2026 lisandus Eesti elektriarvele rida, mida seal varem ei olnud. See on 3,73 €/MWh, see puudutab iga tarbijat ja see raha läheb kellelegi. Siin on, kellele see läheb ja mida see tähendab ettevõttele, kelle liitumine on suur.
+1. jaanuaril 2026 lisandus Eesti elektriarvele rida, mida seal varem ei olnud. See on 2026. aastal 3,73 €/MWh, see puudutab iga tarbijat ja see raha läheb kellelegi. Siin on, kellele see läheb ja mida see tähendab ettevõttele, kelle liitumine on suur.
 
 Mis täpselt muutus
 
 8. veebruaril 2025 lahkusid Balti riigid Venemaa sagedusalast ja sünkroniseerusid 9. veebruaril 2025 Mandri-Euroopa võrguga. Sellest hetkest peab Elering ise hoidma Eesti võrgu sagedust 50 hertsi juures ja selleks tuleb reserve turult osta. Juulis 2026 oli Eestis reservitoodete pakkumiseks kvalifitseerunud 76 MW sageduse hoidmise reservi (FCR) ja ligi 490 / 580 MW automaatset taastamisreservi (aFRR) (üles / alla).
 
-Selle ostmine maksab ja see kulu pandi tarbija arvele. 1. jaanuarist 2026 on igal Eesti elektriarvel tasakaalustamisvõimsuse kulu: 3,73 €/MWh 2026. aastal ja 2,97 €/MWh alates 2027. aastast. See ei ole börsihind ega võrgutasu, vaid eraldi rida, mis rahastab valmisolekut.
+Selle ostmine maksab ja see kulu pandi tarbija arvele. 1. jaanuarist 2026 on igal Eesti elektriarvel tasakaalustamisvõimsuse kulu: 3,73 €/MWh 2026. aastal, 2,97 €/MWh alates 1. jaanuarist 2027 ja 3,89 €/MWh alates 1. maist 2027. See ei ole börsihind ega võrgutasu, vaid eraldi rida, mis rahastab valmisolekut.
 
-Tasakaalustamisvõimsuse kulu Eesti elektriarvel. Allikas: Elering, tasakaalustamisvõimsuse kulu, 2026.
+Tasakaalustamisvõimsuse kulu Eesti elektriarvel. Allikad: Elering, tasakaalustamisvõimsuse kulu, 2026, ja Eleringi teade Kiisa elektrijaama kohta, oktoober 2026.
 
 Mida see teie arvel tähendab
 
-Arvutus on lihtne ja te saate selle ise teha: võtke oma aastane tarbimine megavatt-tundides ja korrutage 3,73-ga. 900 MWh aastas teeb ligikaudu 3 400 eurot (km-ta) aastas ainult selle ühe rea eest. 5 000 MWh teeb ligikaudu 18 700 eurot (km-ta). See ei ole ennustus ega pakkumine, vaid avaldatud tariifi korrutamine teie enda tarbimisega.
+Arvutus on lihtne ja te saate selle ise teha: võtke oma 2026. aasta tarbimine megavatt-tundides ja korrutage 3,73-ga. 900 MWh aastas teeb ligikaudu 3 400 eurot (km-ta) aastas ainult selle ühe rea eest. 5 000 MWh teeb ligikaudu 18 700 eurot (km-ta). See ei ole ennustus ega pakkumine, vaid avaldatud tariifi korrutamine teie enda tarbimisega.
 
 Suurele tarbijale ei ole see arve suurim rida. Aga see on rida, mis eelmisel aastal puudus ja mis ütleb midagi olulisemat: Eestis on nüüd hind ka valmisolekul, mitte ainult energial.
 
@@ -7461,7 +7463,9 @@ Laske arvutada, mitte lubada. Küsige kirjalikku hinnangut, kus igal arvul on al
 
 Allikad
 
-Elering, tasakaalustamisvõimsuse kulu: 3,73 €/MWh 2026, 2,97 €/MWh alates 2027 (vaadatud 2.9.2026).
+Elering, tasakaalustamisvõimsuse kulu: 3,73 €/MWh 2026, 2,97 €/MWh alates 1.1.2027 (vaadatud 2.9.2026).
+
+Elering, teade Kiisa elektrijaama kohta, oktoober 2026: 3,89 €/MWh alates 1.5.2027.
 
 Elering, sagedusreservide turu kokkuvõte, juuli 2026, tabel 2: 76 MW FCR-i ja ligi 490 / 580 MW aFRR-i pakkumiseks kvalifitseerunud võimsust.
 
@@ -7585,7 +7589,7 @@ Näita kaardil
 
 Kui palju reserve vajatakse ja kes maksab?
 
-Balti põhivõrguettevõtjate prognoosis kasvab mFRR-reservi vajadus 2035. aastaks üles 604-lt 754 megavatini ja alla 691-lt 991 megavatini. Reservide kulu maksab alates 2026. aastast iga tarbija oma elektriarvel 3,73 eurot megavatt-tunni kohta.
+Balti põhivõrguettevõtjate prognoosis kasvab mFRR-reservi vajadus 2035. aastaks üles 604-lt 754 megavatini ja alla 691-lt 991 megavatini. Reservide kulu maksab alates 2026. aastast iga tarbija oma elektriarvel: 2,97 eurot megavatt-tunni kohta alates 1. jaanuarist 2027 ja 3,89 eurot alates 1. maist 2027.
 
 604 → 754 MWmFRR üles vajadus Balti juhtimisplokis 2026 → 2035 · alla 691 → 991 MW
 
@@ -7593,7 +7597,7 @@ Balti vajadus: aFRR kuni 120 MW üles / 115 MW alla · mFRR üles 604 → 754 MW
 Kulu: 74 M€ veebruar–detsember 2025 · prognoos 2026: 60 M€ (Elering, 2025 turu kokkuvõte, 4.2.2026)
 Eelkvalifitseeritud (pakkumine): FCR 76 · aFRR 602 / 685 · mFRR 1 617 / 1 657 MW (oktoober 2026) (Elering, 2.11.2026)
 
-Kes maksab: Iga elektritarbija maksab alates 2026. aastast arvel tasakaalustamisvõimsuse kulu 3,73 €/MWh; raha saavad reserve pakkuvate elektrijaamade omanikud, mitte Elering ega riik.
+Kes maksab: Iga elektritarbija maksab alates 2026. aastast arvel tasakaalustamisvõimsuse kulu, 2,97 €/MWh alates 1.1.2027 ja 3,89 €/MWh alates 1.5.2027; raha saavad reserve pakkuvate elektrijaamade omanikud, mitte Elering ega riik.
 
 Soome samal mõõdupuul
 Võrreldavus: Osaliselt võrreldav: Soome arvud on Fingridi riiklikud kohustused ja hange, Eesti vajadus on Balti ühise juhtimisploki (Eesti, Läti, Leedu) dimensioneerimine. Eelkvalifitseeritud võimsus on pakkumine, mitte vajadus.
@@ -7602,7 +7606,7 @@ Kohustused 2026: FCR-N 128 MW · FCR-D üles 309 / alla 298 MW · aFRR u 50 MW �
 Hankeprognoos: mFRR alla 567 → 1 100 MW (2026 → 2032) · aFRR üles 44 → 85 MW (2026 → 2028) (Fingrid, Power system reserves, 2026)
 2027: FCR hangitakse ainult tunniturult (Fingrid, 8.9.2026)
 
-Allikad: Elering, AST, Litgrid: Baltic LFC block FRR dimensioning forecast 2026–2035 · 29.7.2025; Elering: 2025 turu kokkuvõte · 4.2.2026; Elering: Sagedusreservide turu kokkuvõtted · 2.11.2026; Elering: Tasakaalustamisvõimsuse kulu · 29.6.2026
+Allikad: Elering, AST, Litgrid: Baltic LFC block FRR dimensioning forecast 2026–2035 · 29.7.2025; Elering: 2025 turu kokkuvõte · 4.2.2026; Elering: Sagedusreservide turu kokkuvõtted · 2.11.2026; Elering: Elering vähendab Kiisa elektrijaama osalemist reserviturul ja alustab ettevalmistusi jaama rendile andmiseks · oktoober 2026; Elering: Tasakaalustamisvõimsuse kulu · 29.6.2026
 
 Näita kaardil
 
@@ -7636,7 +7640,7 @@ Teie liitumine on juba olemas: selle taha paigaldatud salvesti ühendatakse võr
 
 60 M€reservide kulu 2026, Eleringi prognoos · veebruar–detsember 2025: 74 M€ · raha saavad reservide pakkujad
 
-Kes maksab: 3,73 €/MWh igal arvel 2026; raha reservide pakkujatele (Elering, 29.6.2026)
+Kes maksab: igal arvel 2,97 €/MWh alates 1.1.2027 ja 3,89 €/MWh alates 1.5.2027; raha reservide pakkujatele (Elering, 29.6.2026 ja oktoober 2026)
 Reservide vajadus: mFRR üles 604 → 754 MW, alla 691 → 991 MW (2026 → 2035) (Elering, AST, Litgrid, 29.7.2025)
 Tiputarbimine: rekord 1 723 MW 5.2.2026 (Elering, arengukava 2026–2035, 9.7.2026)
 
@@ -7645,7 +7649,7 @@ Tasuta hinnang näitab, mida teie liitumine suudab: võimsustasu, börsihind ja 
 Kasuta minu asukohtavõi vali koht kaardilObjekti aadressOtsi
 Aadressiotsing käib meie serveri kaudu Maa- ja Ruumiametisse või Soome Maanmittauslaitosesse ja päikesetoodang EL-i PVGIS-teenusest. Asukohta me ei salvesta; vormi läheb see ainult siis, kui te selle ise sinna viite.
 
-Allikad: Elering: Tasakaalustamisvõimsuse kulu · 29.6.2026; Elering, AST, Litgrid: Baltic LFC block FRR dimensioning forecast 2026–2035 · 29.7.2025; Elering: Eesti elektriülekandevõrgu arengukava 2026–2035 · 9.7.2026; Elering: 2025 turu kokkuvõte · 4.2.2026
+Allikad: Elering: Tasakaalustamisvõimsuse kulu · 29.6.2026; Elering, AST, Litgrid: Baltic LFC block FRR dimensioning forecast 2026–2035 · 29.7.2025; Elering: Eesti elektriülekandevõrgu arengukava 2026–2035 · 9.7.2026; Elering: 2025 turu kokkuvõte · 4.2.2026; Elering: Elering vähendab Kiisa elektrijaama osalemist reserviturul ja alustab ettevalmistusi jaama rendile andmiseks · oktoober 2026
 
 Näita kaardil
 Küsi tasuta hinnangut
@@ -7692,6 +7696,8 @@ Elering, AST, Litgrid: Baltic LFC block FRR dimensioning forecast 2026–2035 ·
 Elering: 2025 turu kokkuvõte · 4.2.2026
 
 Elering: Sagedusreservide turu kokkuvõtted · 2.11.2026
+
+Elering: Elering vähendab Kiisa elektrijaama osalemist reserviturul ja alustab ettevalmistusi jaama rendile andmiseks · oktoober 2026
 
 Elering: Tasakaalustamisvõimsuse kulu · 29.6.2026
 
