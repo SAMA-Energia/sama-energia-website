@@ -888,3 +888,12 @@ tai tuotekatalogit. Tehty omaan haaraan vertailtavaksi draftin rinnalla (Netlify
   myös vaalealla pohjalla (`.k-chalk`, `.lt`); samoin alasivujen valittu suodatin. Kumoaa v44:n "vaalealla musta" ja v53:n
   "painikkeet grafiittina". Hiiren alla ja painettuna tummempi kulta (#C7A45C, #B8954F), jotta painike erottuu vaalealta.
 - verify-pages vartioi: `.btn-primary` ei saa muuta kuin kultaista taustaa.
+
+## v71-2 — tiimiosion viesti (Madis 30.12.2026)
+
+- Etusivun tiimiosion lause (`.k-son`): ET "Hästi juhitud energia kasvatab ettevõtet ja tugevdab kogu piirkonda." / FI "Hyvin johdettu
+  energia kasvattaa yritystä ja vahvistaa koko aluetta." Korvaa lauseen "Teie energia kasvatab teie ettevõtet ja kogu piirkonda." /
+  "Energianne kasvattaa yritystänne ja koko aluetta." Madis: yritystä ei kasvata energia vaan se, miten sitä johdetaan.
+- Perustelu: "hyvin johdettu" viittaa tuttuun ilmaisuun "hyvin johdettu yritys"; "älykäs / nutikas" on kilpailijoiden sana (Powera, Sunergia);
+  alue vahvistuu, ei "kasva", kuten Meistä-sivulla ("alueesta vahvan" / "piirkonna tugevaks"). Vakaumus, ei lupaus: ei lukua, ei "teidän".
+- Kappale lauseen alla ennallaan. AVOIN: FI natiivitarkistus (Martin).
