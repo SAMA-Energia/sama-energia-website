@@ -3466,7 +3466,7 @@ aurinkokatto.comkatto-, paneeli- ja akkuasennus
 SAMAasennuspäällikkö johtaa työmaata
 
 Reservimarkkinat
-Aggregaattorivalitaan kohteen mukaan ja nimetään tarjouksessa
+Aggregaattorivalitaan kohteen mukaan Fingridin hyväksymistä reservitoimittajista
 
 Koko valikoima kuvin ja datalehden tiedoin
 

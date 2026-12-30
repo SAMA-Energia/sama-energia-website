@@ -898,6 +898,3 @@ tai tuotekatalogit. Tehty omaan haaraan vertailtavaksi draftin rinnalla (Netlify
   alue vahvistuu, ei "kasva", kuten Meistä-sivulla ("alueesta vahvan" / "piirkonna tugevaks"). Vakaumus, ei lupaus: ei lukua, ei "teidän".
 - Kappale lauseen alla ennallaan. AVOIN: FI natiivitarkistus (Martin).
 - Danielin puhelinnumero etusivun tiimiosioon ja Meistä/Meist-sivulle samaan muotoon kuin muilla (Madis 30.12.2026).
-- Meistä-sivun verkosto-osio: "valitaan kohteen mukaan Fingridin hyväksymistä reservitoimittajista" palasi v71-tiedoston mukana → v62:n
-  sanamuoto "valitaan kohteen mukaan ja nimetään tarjouksessa", vartija `reservitoimittaja-v62`. Muut v62-lauseet tarkistettu julkisia
-  sivuja vasten 30.12.2026: vanhoja sanamuotoja ei ole.
