@@ -285,18 +285,18 @@ Valmistaja ja malli valitaan kohteenne kulutuksen, liittymän ja tilan mukaan.
 
 Kumppanimme
 
-Keitä olemme
-Hyvin johdettu energia kasvattaa yritystä ja vahvistaa koko aluetta.
-Kun liittymä toimii yrityksen omaksi eduksi, raha ja päätösvalta pysyvät yrityksessä. Se antaa alueen teollisuudelle tilaa kasvaa ja uusille ratkaisuille paikan näyttää voimansa. Siksi perustimme SAMA Energian.
+Henkilöstö
+Yritys, joka hallitsee omaa energiaansa, kasvaa itse ja vahvistaa koko aluetta.
+Siksi perustimme SAMA Energian. Teemme tästä askeleesta teille helpon: kokoamme järjestelmän luotettavien kumppaneiden kanssa, hankimme luvat ja näytämme ennen päätöstä hinnan, aikataulun ja jokaisen valinnan perusteet. Samalla yhteisestä verkosta tulee varmempi ja alueen teollisuus saa tilaa kasvaa.
 Tarinamme
 
-Madis MaastikmyyntijohtajaKartoitus, arvio, asiakassuhde ja aggregaattori+358 44 965 4614
+Madis MaastikmyyntijohtajaYhteyshenkilönne alusta loppuun, tekee arvion ja tarjouksen+358 44 965 4614
 
-Daniel Lammihenkilöstö- ja projektipäällikköHankkeet, palvelut ja henkilöstö+358 40 410 9192
+Daniel Lammihenkilöstö- ja projektipäällikköJohtaa projektia, ihmisiä ja aikataulua+358 40 410 9192
 
-Martin RautiotoimitusjohtajaSopimukset, kumppanuudet ja toimitukset+358 40 701 9099
+Martin RautiotoimitusjohtajaVastaa sopimuksista, kumppaneista ja toimituksista+358 40 701 9099
 
-Viljar PetersellasennuspäällikköAsennuksen toteutus ja laatu kohteella+358 40 635 3245
+Viljar PetersellasennuspäällikköJohtaa asennusta ja vastaa sen laadusta kohteella+358 40 635 3245
 
 Vaikeat kysymykset, suorat vastaukset.
 
@@ -3393,21 +3393,21 @@ Oman energian hallinta tekee yrityksestä itsenäisen ja alueesta vahvan. Sen pu
 Madis Maastik
 Myyntijohtaja
 
-Uusiutuvan energian myynnissä vuodesta 2014. Vuodesta 2023 hän on selvittänyt, miten hybridivoimalat ja parempi ohjaus toisivat asiakkaalle enemmän. Vuodesta 2024 hän on tehnyt yritysten ratkaisuja ja energiavarastoja.
+Uusiutuvan energian myynnissä vuodesta 2014. Vuodesta 2023 hän on selvittänyt, miten hybridivoimalat ja parempi ohjaus tuovat asiakkaalle enemmän. Vuodesta 2024 hän on keskittynyt yritysten energiaratkaisuihin ja energiavarastoihin.
 madis.maastik@samaenergia.fi
 +358 44 965 4614
 
 Daniel Lammi
 Henkilöstö- ja projektipäällikkö
 
-Systeemitieteiden ja viestinnän tausta. Martinin ystävä, jonka kanssa hän on johtanut yhteisiä projekteja vuosia. Yhdistää ihmiset, palvelut ja aikataulun yhdeksi projektiksi.
+Systeemitieteiden ja viestinnän tausta. Martinin kanssa hän on johtanut projekteja jo vuosia. Yhdistää ihmiset, palvelut ja aikataulun yhdeksi projektiksi.
 info@samaenergia.fi
 +358 40 410 9192
 
 Martin Rautio
 Toimitusjohtaja
 
-Pankki- ja rahoitusalan tausta. Rakentaa järjestelmiä, näkee yhteyksiä ja etsii ratkaisuja, jotka toimivat kustannustehokkaasti ja kaikkien osapuolten hyväksi.
+Pankki- ja rahoitusalan tausta. Vastaa sopimuksista, kumppaneista ja toimituksista sekä etsii kustannustehokkaita ratkaisuja, jotka hyödyttävät kaikkia osapuolia.
 martin.rautio@samaenergia.fi
 +358 40 701 9099
 
@@ -4315,17 +4315,17 @@ Tootja ja mudel valitakse teie objekti tarbimise, liitumise ja ruumi järgi.
 Meie partnerid
 
 Meeskond
-Hästi juhitud energia kasvatab ettevõtet ja tugevdab kogu piirkonda.
-Kui liitumine töötab ettevõtte enda huvides, jäävad raha ja otsustusõigus ettevõttesse. See annab piirkonna tööstusele ruumi kasvada ja uutele lahendustele koha, kus end tõestada. Selleks me SAMA Energia lõimegi.
+Ettevõte, mis juhib oma energiat hästi, kasvab ise ja tugevdab kogu piirkonda.
+Selleks me SAMA Energia lõimegi. Teeme selle sammu teile lihtsaks: paneme süsteemi kokku usaldusväärsete partneritega, hangime load ja näitame enne otsust hinda, ajakava ja iga valiku põhjust. Nii muutub ka ühine võrk kindlamaks ja piirkonna tööstus saab ruumi kasvada.
 Meie lugu
 
-Madis MaastikmüügijuhtHinnang, kliendisuhe ja agregaator+358 44 965 4614
+Madis MaastikmüügijuhtTeie kontakt algusest lõpuni, teeb hinnangu ja pakkumise+358 44 965 4614
 
-Daniel Lammipersonali- ja projektijuhtProjektid, teenused ja personal+358 40 410 9192
+Daniel Lammipersonali- ja projektijuhtJuhib projekti, inimesi ja ajakava+358 40 410 9192
 
-Martin RautiotegevjuhtLepingud, partnerlused ja tarned+358 40 701 9099
+Martin RautiotegevjuhtVastutab lepingute, partnerite ja tarnete eest+358 40 701 9099
 
-Viljar PetersellpaigaldusjuhtPaigalduse teostus ja kvaliteet objektil+358 40 635 3245
+Viljar PetersellpaigaldusjuhtJuhib paigaldust ja vastutab selle kvaliteedi eest+358 40 635 3245
 
 Rasked küsimused, otsesed vastused.
 
@@ -7236,21 +7236,21 @@ Kontroll oma energia üle teeb ettevõtte iseseisvaks ja piirkonna tugevaks. Sel
 Madis Maastik
 Müügijuht
 
-Taastuvenergia müügis aastast 2014. Aastast 2023 on ta otsinud, kuidas hübriidjaamad ja parem juhtimine annaksid kliendile rohkem. Aastast 2024 teeb ta ettevõtete lahendusi ja energiasalvesteid.
+Taastuvenergia müügis aastast 2014. Aastast 2023 on ta uurinud, kuidas hübriidjaamad ja parem juhtimine annavad kliendile rohkem. Aastast 2024 on ta keskendunud ettevõtete energialahendustele ja salvestitele.
 madis.maastik@samaenergia.fi
 +358 44 965 4614
 
 Daniel Lammi
 Personali- ja projektijuht
 
-Süsteemiteaduse ja kommunikatsiooni taust. Martini sõber, kellega ta on aastaid koos projekte juhtinud. Ühendab inimesed, teenused ja ajakava üheks projektiks.
+Süsteemiteaduse ja kommunikatsiooni taust. Martiniga on ta aastaid koos projekte juhtinud. Ühendab inimesed, teenused ja ajakava üheks projektiks.
 info@samaenergia.fi
 +358 40 410 9192
 
 Martin Rautio
 Tegevjuht
 
-Panganduse ja rahanduse taust. Ehitab süsteeme, näeb seoseid ja otsib lahendusi, mis töötavad kulutõhusalt ja kõigi osapoolte kasuks.
+Panganduse ja rahanduse taust. Vastutab lepingute, partnerite ja tarnete eest ning otsib kulutõhusaid lahendusi, mis toovad kasu kõigile osapooltele.
 martin.rautio@samaenergia.fi
 +358 40 701 9099
 

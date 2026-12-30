@@ -937,3 +937,17 @@ tai tuotekatalogit. Tehty omaan haaraan vertailtavaksi draftin rinnalla (Netlify
 - Viron sivulla otsikko on "Meeskond" ja "Kuidas see kooslus tekkis", ne jäävät. Wattwisen kuvauksen "tiimit" jää: se kertoo toisen
   yrityksen asentajista. Osoitteiden ankkurit (#tiimi, #meeskond) ja kansio assets/tiimi/ ennallaan, jotta linkit eivät katkea.
 - AVOIN: FI natiivitarkistus (Martin).
+
+## v71-6 — henkilöstöosion nimi ja viestit (Madis 30.12.2026), valmis haarassa, odottaa Madiksen julkaisulupaa
+
+- Madis: "Keitä olemme" ei ole osion nimi, ehdotus "Henkilöstö", ja kaikki osion lauseet on hiottava viimeistä myöten. Etusivun otsikko FI "Henkilöstö"
+  (yleisin nimi suomalaisten energia-alan yritysten sivuilla, haku 30.12.2026); ET "Meeskond" ennallaan. Korvaa v71-5:n otsikon "Keitä olemme".
+- Lause `.k-son`: tekijä on yritys, ei energia (Madiksen oma ajatus: yritystä kasvattaa se, miten energiaa johdetaan).
+  ET "Ettevõte, mis juhib oma energiat hästi, kasvab ise ja tugevdab kogu piirkonda." / FI "Yritys, joka hallitsee omaa energiaansa, kasvaa itse ja
+  vahvistaa koko aluetta." FI ei käytä muotoa "johdettu energia" (sähköä johdetaan myös johdossa).
+- Kappale: miksi SAMA perustettiin, miten askel tehdään helpoksi (luotettavat kumppanit, luvat, hinta, aikataulu ja valintojen perusteet ennen päätöstä)
+  ja mitä siitä seuraa verkolle ja alueelle. Pois "uusille ratkaisuille paikan näyttää voimansa": lukija voi ymmärtää kohteensa koepaikaksi.
+- Roolirivit kertovat verbillä, mitä kukin tekee asiakkaalle. Madis on yhteyshenkilö alusta loppuun (lupauslistan kohta "kontakt").
+- Meistä/Meist: Madiksen, Danielin ja Martinin esittelyt täsmällisemmiksi (pois "Martinin ystävä", "näkee yhteyksiä"). Muu tarina ennallaan.
+- site.css: `.k-team .lead` text-wrap:pretty (viimeiselle riville ei jää yksittäistä sanaa).
+- AVOIN: Madiksen julkaisulupa; natiivitarkistus FI (Martin, myös oma esittelynsä) ja ET (Madis).
