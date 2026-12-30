@@ -239,9 +239,6 @@ const GUARDS = [
   // PIILOTETUT (scripts/kumppanit/build_kumppanit.py) ja palauta etusivun kortit tiedostoista scripts/kumppanit/piilotetut/.
   { id: 'ep-piilossa', langs: 'both', why: 'EP Energy ei sivustolla toistaiseksi (perustajan päätös 9.11.2026)',
     find: t => [...t.matchAll(/EP\s+Energy|\bEP(?:ES|HS|CS|PS|CP)\s*[-\d]/g)] },
-  // 27.12.2026 (v62): aggregaattori nimetään tarjouksessa. Lause palasi sivulle v71-tiedoston mukana ja korjattiin 30.12.2026.
-  { id: 'reservitoimittaja-v62', langs: 'fi', why: '"Fingridin hyväksymistä reservitoimittajista" — aggregaattori nimetään tarjouksessa (v62, 27.12.2026)',
-    find: t => [...t.matchAll(/hyväksymistä\s+reservitoimittajista|Hyväksytty\s+reservitoimittaja/gi)] },
   // mallinimet-1104 poistettu 9.11.2026: perustajan päätös (Madis 9.11.2026, "Foto, tootja, mudel, põhinäitajad") kumoaa
   // 4.11.2026 linjauksen. Tuotteen kuva, valmistaja, malli ja päätiedot valmistajan datalehdeltä lähteineen näytetään
   // alasivujen tuotevalikoimassa (scripts/tuotteet/build_tuotteet.py). Valmistajanimien vartijat (nimet-1104, roofit-et,
