@@ -7,7 +7,7 @@ Yksi tietolähde kolmelle paikalle kummallakin kielellä:
   2. etusivun kortin kuvaus   (kortin <p class="k-pcw"> + <p class="k-pcy">)
   3. etusivun avautuva paneeli (tausta, miksi valitsimme, tarjonta, lähteet)
 
-Nimisäännöt (verify-pages): aurinkokatto.com (Gare Energy Oy), Roofit.Solar ja JSM vain FI-sivustolla, Soleron vain ET-sivustolla,
+Nimisäännöt (verify-pages): aurinkokatto.com (Gare Energy Oy), Roofit.Solar ja Wattwise vain FI-sivustolla, Soleron vain ET-sivustolla,
 EP Equipment ja Energen Nordic ei koskaan. Ajo: python3 scripts/kumppanit/build_kumppanit.py [--check]
 """
 import re, sys, html
@@ -35,6 +35,7 @@ SRC = {
     'gare': dict(url='https://aurinkokatto.com/yritysesittely/', fi='aurinkokatto.com, yritysesittely (luettu 9.11.2026)', et=None),
     'scan-en': dict(url='https://www.scanoffice.fi/in-english', fi='Scanoffice Oy, In English (luettu 9.11.2026)', et='Scanoffice Oy, In English (loetud 9.11.2026)'),
     'scan-pv': dict(url='https://scanoffice.fi/aurinkopaneelit/aurinkosahkojarjestelma/', fi='Scanoffice Oy, Aurinkosähköjärjestelmä (luettu 27.9.2026)', et='Scanoffice Oy, Aurinkosähköjärjestelmä (loetud 27.9.2026)'),
+    'wattwise': dict(url='https://wattwise.fi/', fi='Wattwise Oy, etusivu (luettu 30.12.2026)', et=None),
     'jsm': dict(url='https://www.jsmautomaatiosahko.fi/', fi='JSM Automaatiosähkö Oy, etusivu (luettu 9.11.2026)', et=None),
     'sol-web': dict(url='https://soleronenergy.ee/', fi=None, et='Soleron Energy, avaleht (loetud 9.11.2026)'),
     'sol-blog': dict(url='https://www.soleronenergy.ee/blogi/sagedusreservide-turg/', fi=None, et='Soleron Energy, Soleron Energy sagedusreservide turul, 10.9.2025'),
@@ -130,6 +131,15 @@ P = {
             why='Kui objekt vajab lisaks salvestile päikesepaneele, soojuspumpasid või laadimist, tulevad need maaletoojalt, kellel on oma garantii- ja hooldusteenus. Paneelidel on 12-aastane tootegarantii ja 25-aastane lineaarne võimsusgarantii.',
             bg='Puhta energia seadmete maaletooja ja hulgimüüja aastast 1984, osa Scanoffice’i kontsernist. Valikus on õhk-, õhk-vesi- ja maasoojuspumbad, päikeseelektrisüsteemid, ventilatsiooniseadmed ja elektriautode laadimisjaamad.',
             o=['Õhksoojuspumbad', 'Õhk-vesisoojuspumbad', 'Maasoojuspumbad', 'Päikesepaneelid', 'Laadimisjaamad', 'Ventilatsioon'])),
+ # v71 (Madis 30.12.2026): asennuskumppani Suomessa on Wattwise Oy. JSM:n data jää alle, mutta se ei ole enää ryhmissä eikä logorivissä.
+ 'wattwise': dict(
+    name='Wattwise Oy', site=('https://wattwise.fi/', 'wattwise.fi'), src=['wattwise'], cat=False, only='fi',
+    img=('/assets/kumppanit/wattwise.webp', 900, 600, 'Wattwise Oy:n logo', None),
+    fi=dict(w='Suomi · tiimit Tampereelta, Turusta ja Oulusta · koko maa',
+            y='Asentaa yritysakustot kaapista MWh-luokkaan ja kytkee ohjauksen reservimarkkinoita varten.',
+            why='Wattwise asentaa yritysakustot 215 kWh:sta MWh-luokkaan, kytkee ohjauksen ja tekee kohteen valmiiksi reservimarkkinoille. Samalta tekijältä tulevat aurinkovoimala, latauspisteet ja kohteen muut sähkötyöt, ja työtä johtaa asennuspäällikkömme.',
+            bg='Vuonna 2024 perustettu asennusyritys, jonka pääpaino on sähkövarastoissa ja aurinkosähkössä. Yrityksen mukaan se on asentanut noin 2 000 akustoa ja 2 500 aurinkovoimalaa. Tiimit lähtevät Tampereelta, Turusta ja Oulusta ympäri Suomen.',
+            o=['Energiavarastojen asennus', 'Aurinkovoimalat', 'Latauspisteet', 'Sähkötyöt', 'Käyttöönotto'])),
  'jsm': dict(
     name='JSM Automaatiosähkö Oy', site=('https://www.jsmautomaatiosahko.fi/', 'jsmautomaatiosahko.fi'), src=['jsm'], cat=False, only='fi',
     img=('/assets/valikoima/jsm-asentajat.webp', 900, 600, 'JSM Automaatiosähkön asentajat rakentavat maahan asennettavaa aurinkovoimalaa, kuva: JSM Automaatiosähkö Oy', None),
@@ -156,19 +166,19 @@ PIILOTETUT = {'ep-energy'}
 
 GROUPS = {
  'fi': [
-   ('Energiavarastot ja mikroverkot', 'Kaapista konttiin ja latausaseman mikroverkkoon. Valitsemme mallin kohteen tehon, energian, tilan ja käytön mukaan, ja vaihtoehdot vertaillaan tarjouksessa samoilla luvuilla.',
+   ('Energiavarastot ja mikroverkot', 'Kaapista konttiin ja latausaseman mikroverkkoon. Valitsemme mallin kohteen tehon, energian, tilan ja käytön mukaan.',
     ('/energiavarastot/#tuotteet', 'Mallit ja tekniset tiedot'), ['ralos', 'elecnova', 'ep-energy', 'avant-power'], None),
    ('Aurinkosähkö, lataus ja lämpöpumput', 'Aurinkokatot, aurinkokatokset, paneelit, latausasemat ja lämpöpumput. Voimalan ja aurinkokaton asennusta johtaa asennuspäällikkömme.',
     ('/aurinkosahko/#tuotteet', 'Paneelit ja aurinkokatto valikoimassa'), ['gare-energy', 'scanoffice'], None),
    ('Asennus ja käyttöönotto', 'Asennusta johtaa asennuspäällikkömme: yksi aikataulu toimintanne mukaan ja yksi dokumentaatio. Sähkötyöt ja käyttöönoton tekee rekisteröity sähköurakoitsijakumppanimme.',
-    ('/aurinkosahko/#asennus', 'Näin asennus etenee'), ['jsm'], None),
+    ('/aurinkosahko/#asennus', 'Näin asennus etenee'), ['wattwise'], None),
    ('Pääsy reservimarkkinoille', 'Aggregaattori kokoaa sähkövarastot tarjoukseksi, ohjaa niitä automaattisesti ja tilittää tuoton.',
     ('/aggregaattori/', 'Näin valitsemme aggregaattorin'), [],
     ('Aggregaattori valitaan kohteen mukaan', 'Nimetään tarjouksessa',
      'Vertaamme aggregaattoreita kohteenne varaston ja tuotteiden mukaan. Valinnan perusteet kirjataan arvioon ja me rakennamme yhteyden valittuun aggregaattoriin. Fingridin säätökokeet tehdään ennen markkinoille pääsyä.')),
  ],
  'et': [
-   ('Energiasalvestid ja mikrovõrgud', 'Kapist konteinerini ja laadimisjaama mikrovõrguni. Valime mudeli objekti võimsuse, energia, ruumi ja kasutuse järgi ning variante võrreldakse pakkumises samade numbritega.',
+   ('Energiasalvestid ja mikrovõrgud', 'Kapist konteinerini ja laadimisjaama mikrovõrguni. Valime mudeli objekti võimsuse, energia, ruumi ja kasutuse järgi.',
     ('/energiasalvestid/#tooted', 'Mudelid ja tehnilised andmed'), ['ralos', 'elecnova', 'ep-energy', 'avant-power'], None),
    ('Päikeseelekter, laadimine ja soojuspumbad', 'Päikesepaneelid, laadimisjaamad ja soojuspumbad partneritelt. Päikesejaama paigaldust juhib meie paigaldusjuht.',
     ('/paikeseelekter/#tooted', 'Paneelid ja salvestid valikus'), ['scanoffice'], None),
@@ -240,14 +250,14 @@ def block(L):
 # Vaihtoehto (haara draft-logot-tuotteet, Martin 9.11.2026): kumppanikorttien ja -paneelien tilalle logot yhdessä rivissä,
 # ilman linkkejä kumppaneiden sivuille. Logot kumppaneiden omilta sivuilta 9.11.2026 (Avant Power: repossa ollut logo),
 # jäljitetty yksivärisiksi vektoreiksi (potrace) osion tekstin sävyyn: assets/kumppanit/logot/<id>.svg.
-# Nimisäännöt kuten muualla: aurinkokatto.com (Gare Energy Oy) ja JSM vain FI, Soleron vain ET, EP Energy piilossa.
+# Nimisäännöt kuten muualla: aurinkokatto.com (Gare Energy Oy) ja Wattwise vain FI, Soleron vain ET, EP Energy piilossa.
 LOGOT = {
- 'fi': ['ralos', 'elecnova', 'avant-power', 'scanoffice', 'gare-energy', 'jsm'],
+ 'fi': ['ralos', 'elecnova', 'avant-power', 'scanoffice', 'gare-energy', 'wattwise'],
  'et': ['ralos', 'elecnova', 'avant-power', 'scanoffice', 'soleron'],
 }
 LOGO_ALA = 3900  # optinen koko: leveys × korkeus px, jotta pitkä sanamerkki ja neliömäinen merkki näyttävät yhtä suurilta
 LOGO_H = (17, 40)
-LOGO_SKAALA = {'elecnova': 0.88, 'ralos': 1.06, 'gare-energy': 1.2}  # silmämääräinen tasaus: Elecnovan lihava sanamerkki, Ralosin ohut,
+LOGO_SKAALA = {'elecnova': 0.88, 'ralos': 1.06, 'gare-energy': 1.2, 'wattwise': 1.18}  # silmämääräinen tasaus: Elecnovan lihava sanamerkki, Ralosin ohut,
 # aurinkokatto.com-logon kaksirivisyys (alarivi luettavaksi)
 LOGO_LABEL = {'fi': 'Kumppanimme', 'et': 'Meie partnerid'}
 

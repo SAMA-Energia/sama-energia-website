@@ -25,10 +25,9 @@ Passiivinen liittymä on kuluerä. Mittarin takana oleva järjestelmä panee sen
 
 Liittymästä maksatte joka kuukausi. Jotta se alkaisi tuottaa, annamme teille kolme asiaa:
 Kokonaiskuvan siitä, mitä markkinoilla tapahtuu ja mihin suuntaan ne liikkuvat.
-Taloudelliset mahdollisuudet kohteessanne, kirjallisesti ja lähteineen.
+Taloudelliset mahdollisuudet kohteessanne.
 Älykkään energianhallinnan, joka muuttaa liittymän kuluerästä omaisuudeksi.
 
-Mikä sähkölaskussanne ja kiinteistössänne muuttuu:
 Reservimarkkinatkapasiteettikorvaus, myös öisin.Tehomaksuthuippu alas, pääsulake kulutuksen mukaan.Energia ja siirtolataus halvalla, käyttö kalliilla.Kiinteistön arvopienempi kiinteä kulu, korkeampi hinta.
 
 reservi: valmiudessa verkolle ↑↓
@@ -41,7 +40,7 @@ Periaatteellinen vuorokausi, ei mittausdataa.
 Kantaverkosta kennoon, kerros kerrallaan
 
 Kuusi karttatasoa: markkinat liittymänne ympärillä.
-Jokainen vaihe lisää karttaan tason, luvun ja lähteen.
+Kokonaiskuva siitä, mitä markkinoilla tapahtuu ja mihin suuntaan ne liikkuvat.
 Kohteen osoiteHae
 Käytä sijaintianitai valitse kohta kartaltaOsoitehaku kulkee palvelimemme kautta Maanmittauslaitokselle tai Viron Maa- ja Ruumiametille ja aurinkotuotto EU:n PVGIS-palvelusta. Emme tallenna sijaintia; lomakkeeseen se menee vain, jos itse viette sen sinne.
 
@@ -87,7 +86,7 @@ Kartalle merkityt hankkeet ovat rakenteilla tai suunnitteilla olevia kantaverkon
 Lähteet: Fingrid, johdon katsaus · 29.10.2026; Fingrid · 8.9.2026; Fingrid · 24.9.2025; Energiavirasto, määräys 2340/000002/2025 · 2.2.2026; hankkeet kartalla: Fingrid, kantaverkon kehittämissuunnitelma 2026–2035 · 2.12.2025
 
 Missä teidän liittymänne on tässä kokonaisuudessa?
-Liittymänne on jo olemassa. Alle 1 MW:n varasto liitetään sen taakse verkkoyhtiön ehdoilla ilman Fingridin liittymissopimushakemusta, ja useimmilla alueilla raja on 2 MW. Kirjallinen arvio sijoittaa kohteenne tälle kartalle, jokainen luku lähteineen.
+Liittymänne on jo olemassa. Alle 1 MW:n varasto liitetään sen taakse verkkoyhtiön ehdoilla ilman Fingridin liittymissopimushakemusta, ja useimmilla alueilla raja on 2 MW. Arvio näyttää, mitä se kohteessanne mahdollistaa.
 Kartan kultainen piste on esimerkki, ei teidän kohteenne.
 Kohteen osoiteHae
 Käytä sijaintianitai valitse kohta kartaltaOsoitehaku kulkee palvelimemme kautta Maanmittauslaitokselle tai Viron Maa- ja Ruumiametille ja aurinkotuotto EU:n PVGIS-palvelusta. Emme tallenna sijaintia; lomakkeeseen se menee vain, jos itse viette sen sinne.
@@ -130,6 +129,15 @@ Ajattelemme kokonaisuutta.
 Olemme valinneet kumppanit sen mukaan, mikä luo yrityksen investoinnille suurimman arvon.
 Investoinnin arvo syntyy monesta osasta. Kun tarjoamme valikoiman eri valmistajia, tuotteita ja palveluita, voimme rakentaa jokaiselle asiakkaalle räätälöidyn ratkaisun, joka luo asiakkaan kiinteistölle eniten arvoa. Lähtökohtana ovat teidän päätöksenne kriteerit, ei yhden laitteen myynti. Kumppaneiden koko valikoima on käytettävissänne.
 Kumppanit ja tuotteet
+
+Aurinkosähkö
+Energiavarasto
+Teidän laitteenne
+Lataus
+Lämpöpumppu
+
+Yksi järjestelmä liittymänne takana
+Ensin katsomme, mitä teillä jo on: tuotantolaitteet, kylmätilat, lämmitys, laturit tai palvelimet. Niistä selviää, mitä kannattaa lisätä ja missä järjestyksessä. Alkuun pääsee yhdelläkin osalla.
 
 Poimintoja valikoimasta
 Tekniset tiedot ovat valmistajien datalehdiltä ja tuotesivuilta.
@@ -273,22 +281,26 @@ SCOP, 35 °C
 Lähde: Mitsubishi Electric, Geodan-esite (Scanoffice), luettu 9.11.2026
 
 Kaikki lämpöpumput9
-Valmistaja ja malli valitaan kohteenne kulutuksen, liittymän ja tilan mukaan, ja vaihtoehdot vertaillaan kirjallisessa arviossa samoilla luvuilla.
+Valmistaja ja malli valitaan kohteenne kulutuksen, liittymän ja tilan mukaan.
 
 Kumppanimme
 
-Vastuuhenkilöt nimeltä.
-Jokaisella projektin vaiheella on nimetty vastuuhenkilö, ja numerot ovat heidän omiaan.
-SAMA Energia Oy · Sörnäisten Rantatie 33 C, 00500 Helsinki · Y-tunnus 3647683-6
-Meistä
+Tiimi
+Energianne kasvattaa yritystänne ja koko aluetta.
+Kun liittymä toimii yrityksen omaksi eduksi, raha ja päätösvalta pysyvät yrityksessä. Se antaa alueen teollisuudelle tilaa kasvaa ja uusille ratkaisuille paikan näyttää voimansa. Siksi perustimme SAMA Energian.
+Tarinamme
 
 Madis MaastikmyyntijohtajaKartoitus, arvio, asiakassuhde ja aggregaattori+358 44 965 4614
+
+Daniel Lammihenkilöstö- ja projektipäällikköHankkeet, palvelut ja henkilöstö
+
 Martin RautiotoimitusjohtajaSopimukset, kumppanuudet ja toimitukset+358 40 701 9099
+
 Viljar PetersellasennuspäällikköAsennuksen toteutus ja laatu kohteella+358 40 635 3245
 
 Vaikeat kysymykset, suorat vastaukset.
 
-Jos ette löydä kysymystänne täältä, kysykää suoraan. Vastaamme kirjallisesti.
+Jos ette löydä kysymystänne täältä, kysykää suoraan.
 
 Pyydä maksuton kartoitus
 
@@ -309,20 +321,20 @@ Ei. Kaikki kolme kassavirtaa (reservitulo, tehomaksu, pörssihinnan vaihtelu) to
 Aurinkosähkö ja sähkövarasto yhdessä
 
 Onko sähkövarasto turvallinen ja millainen takuu sillä on?
-Tarjoamamme teolliset sähkövarastot perustuvat LFP-kemiaan. Niissä on kennotason valvonta ja lämpötilanhallinta. Kaappi on tehty ulkokäyttöön. Vaadimme valmistajalta CE- ja kuljetussertifikaatit. SAMA vastaa projektista, valmistaja antaa laitteelle takuun ja valmistajan nimi on kirjallisessa arviossa. Takuu- ja huoltoehdot sekä tiedon siitä, kenelle soitatte, näette samasta asiakirjasta ennen allekirjoitusta.
+Tarjoamamme teolliset sähkövarastot perustuvat LFP-kemiaan. Niissä on kennotason valvonta ja lämpötilanhallinta. Kaappi on tehty ulkokäyttöön. Vaadimme valmistajalta CE- ja kuljetussertifikaatit. SAMA vastaa projektista, valmistaja antaa laitteelle takuun ja valmistajan nimi on arviossa. Takuu- ja huoltoehdot sekä tiedon siitä, kenelle soitatte, näette samasta asiakirjasta ennen allekirjoitusta.
 Laitevaatimukset
 
 Voiko reservimarkkinatulon taata?
-Takuun sijaan saatte mallin. Kirjallisessa arviossa reservituotto mallinnetaan tuotteittain Fingridin toteutuneista tuntihinnoista niille tunneille, jotka oma käyttönne jättää vapaiksi, ennen aggregaattorin palkkiota ja sen jälkeen. Tulevat vuodet näytetään vaihteluvälinä. Näin teette päätöksen tietoisesti, omien lukujenne pohjalta.
+Takuun sijaan saatte mallin. Arviossa reservituotto mallinnetaan tuotteittain Fingridin toteutuneista tuntihinnoista niille tunneille, jotka oma käyttönne jättää vapaiksi, ennen aggregaattorin palkkiota ja sen jälkeen. Tulevat vuodet näytetään vaihteluvälinä. Näin teette päätöksen tietoisesti, omien lukujenne pohjalta.
 Miten reservihinnat muodostuvat
 
 Aloitetaan kulutustiedoistanne.
 
-Kahden arkipäivän kuluessa tietojen saamisesta tiedätte, kannattaako sähkövarasto kohteessanne ja miten. Saatte kaksisivuisen kirjallisen arvion ilman sitoumuksia:
+Kahden arkipäivän kuluessa tietojen saamisesta tiedätte, kannattaako sähkövarasto kohteessanne ja miten. Arvio on maksuton ja näyttää:
 
 Liittymä ja kulutusprofiili tuntikohtaisista tiedoistanne
 Tehon jako oman kulutuksen, arbitraasin ja reservimarkkinoiden kesken
-Mallinnettu reservituotto tuotteittain lähteineen
+Mallinnettu reservituotto tuotteittain
 Verkkoyhtiön kanta ja se, mitä arvio ei kerro
 
 Lähetämme ohjeen siitä, miten annatte pääsyn tuntikohtaisiin kulutustietoihinne. Kirjallinen arvio on teillä kahden arkipäivän kuluessa tietojen saamisesta.
@@ -867,7 +879,7 @@ NanorailRalos · Kiskoton kiinnitysjärjestelmä harjakatoille · konesauma-, lu
 FLAT25Ralos · Kiskoton asennusjärjestelmä tasakatoille · katon kuorma 5,5 kg/m² · Ralos Oy, ratkaisusivu aurinkovoimalat, luettu 9.11.2026
 KiinnitysjärjestelmätAeroCompact, Esdec, Nordic Sun, Orima Solar · Paneelien kiinnitys katolle ja maahan · tasakatot, harjakatot ja maateline; palomieskytkin Santon · Scanoffice, aurinkopaneelien tuotesivut, luettu 9.11.2026
 
-Tekniset tiedot ovat valmistajien datalehdiltä ja esitteistä. Paneelit, voimalan koko ja invertterit valitaan kohteenne kulutuksen, katon ja liittymän mukaan, ja vaihtoehdot vertaillaan kirjallisessa arviossa samoilla luvuilla. Varavoima koskee valittuja piirejä, jotka suunnitellaan kohdekäynnillä.
+Tekniset tiedot ovat valmistajien datalehdiltä ja esitteistä. Paneelit, voimalan koko ja invertterit valitaan kohteenne kulutuksen, katon ja liittymän mukaan. Varavoima koskee valittuja piirejä, jotka suunnitellaan kohdekäynnillä.
 
 Viisi tapaa tuottaa aurinkosähköä. Yksi mitoitusperiaate.
 Ratkaisu valitaan sen mukaan, mitä kiinteistössä on: kunnossa oleva katto, uusittava katto, piha tai pysäköintialue, tai jo olemassa oleva aurinkovoimala. Mitoitus lähtee aina kulutuksesta, jotta mahdollisimman suuri osa tuotannosta käytetään itse.
@@ -904,7 +916,7 @@ Tuotannon liittämisestä sovitaan verkkoyhtiönne kanssa ennen asennusta, ja lu
 
 Kartoitus näyttääennen kuin mitään tilataan
 
-Kirjallisessa arviossa on voimalan koko ja tuotantoarvio tunneittain, oman käytön osuus ja ylijäämä, ostetun sähkön vähenemä teidän hinnoillanne ja rinnalla sama laskelma sähkövaraston kanssa. Jokaisen luvun vieressä on lähde ja jakso. Jos aurinkosähkö ei kannata kohteessanne, arvio sanoo sen.
+Arviossa on voimalan koko ja tuotantoarvio tunneittain, oman käytön osuus ja ylijäämä, ostetun sähkön vähenemä teidän hinnoillanne ja rinnalla sama laskelma sähkövaraston kanssa. Jokaisen luvun vieressä on lähde ja jakso. Jos aurinkosähkö ei kannata kohteessanne, arvio sanoo sen.
 
 Katto, joka tuottaa.
 Katon uusiminen on joka tapauksessa iso investointi. Kun katto uusitaan, kattoon integroitu aurinkokatto tekee kaksi asiaa kerralla: uuden katon ja voimalan.
@@ -1366,7 +1378,7 @@ M-BackupAtmoce · Varavoiman kytkentäkeskus · verkko 80 A, kuorma 63 A, IP65 �
 HiBattery 1920 ACHoymiles · Pistorasiaan kytkettävä akku mökille ja parvekevoimalalle · 1,92 kWh, 800 VA, enintään 6 akkua, IP66 · Ralos Oy, tuotesivu Hoymiles HiBattery 1920 AC, luettu 9.11.2026
 OptiGrid™Avant Power · Mikroverkko latausasemille ja kiinteistöille · DC-verkko, energiavarastot, lataus ja OptiGrid Cloud -ohjaus, osat myös erikseen · Avant Power, OptiGrid™-sivu, luettu 9.11.2026
 
-Tekniset tiedot ovat valmistajien datalehdiltä ja tuotesivuilta. Varavoima koskee valittuja piirejä, jotka suunnitellaan kohdekäynnillä. Valmistaja ja malli valitaan kohteenne kulutuksen, liittymän ja tilan mukaan, ja vaihtoehdot vertaillaan kirjallisessa arviossa samoilla luvuilla.
+Tekniset tiedot ovat valmistajien datalehdiltä ja tuotesivuilta. Varavoima koskee valittuja piirejä, jotka suunnitellaan kohdekäynnillä. Valmistaja ja malli valitaan kohteenne kulutuksen, liittymän ja tilan mukaan.
 
 Mistä kukin kassavirta riippuu
 Mikä osa on kohteessanne suurin, selviää kulutustiedoista. Siksi kaikki alkaa maksuttomasta kartoituksesta.
@@ -1471,7 +1483,7 @@ Toimiiko sähkövarasto varavoimana?
 Kyllä, kun järjestelmä toteutetaan saarekekäyttöön: invertteri, erotuskytkin ja kriittinen piiri mitoitetaan siihen. Kartoituksessa kerromme, mitä se kohteessanne tarkoittaa.
 
 Onko sähkövarasto turvallinen ja millainen takuu sillä on?
-Tarjoamamme teolliset sähkövarastot perustuvat LFP-kemiaan. Niissä on kennotason valvonta ja lämpötilanhallinta. Kaappi on tehty ulkokäyttöön. Vaadimme valmistajalta CE- ja kuljetussertifikaatit. SAMA vastaa projektista, valmistaja antaa laitteelle takuun ja valmistajan nimi on kirjallisessa arviossa. Takuu- ja huoltoehdot sekä tiedon siitä, kenelle soitatte, näette samasta asiakirjasta ennen allekirjoitusta.
+Tarjoamamme teolliset sähkövarastot perustuvat LFP-kemiaan. Niissä on kennotason valvonta ja lämpötilanhallinta. Kaappi on tehty ulkokäyttöön. Vaadimme valmistajalta CE- ja kuljetussertifikaatit. SAMA vastaa projektista, valmistaja antaa laitteelle takuun ja valmistajan nimi on arviossa. Takuu- ja huoltoehdot sekä tiedon siitä, kenelle soitatte, näette samasta asiakirjasta ennen allekirjoitusta.
 
 Mitä tarkoittaa mittarin takainen järjestelmä?
 Se osa sähköjärjestelmäänne, joka on verkkoyhtiön mittarin takana ja teidän omanne: energiavarasto, aurinkopaneelit ja ohjaus, joka päättää, milloin kulutetaan, varastoidaan, myydään tai pidetään tehoa verkon käytettävissä. Englanniksi behind-the-meter. Verkkoyhtiö näkee vain mittarilukeman. Siitä, mitä sen takana tapahtuu, päätätte te.
@@ -1485,7 +1497,7 @@ Me. Tekniset ehdot ja verkkoyhtiön kanta ovat kirjallisesti kädessä ennen kui
 Neljä sääntöä, joiden mukaan arvio syntyy
 
 Onko rahoitusta saatavilla?
-Kyllä. Leasingrahoitus on mahdollista järjestää, ja arviossa näytämme omarahoituksen ja leasingin vertailun samoilla luvuilla, jotta päätös on helppo.
+Kyllä. Leasingrahoitus on mahdollista järjestää, ja arviossa näette omarahoituksen ja leasingin rinnakkain.
 
 Viisi käsitettä, joita käytämme
 Mittarin takainen järjestelmä: varasto, tuotanto ja ohjaus liittymänne takana, teidän puolellanne mittaria. Monimarkkinapalvelu: aggregaattori myy saman varaston tehoa usealla markkinalla yhtä aikaa (kulutuksenne optimointi, arbitraasi pörssissä, reservit Fingridille). Aggregaattori: yritys, joka kokoaa usean kohteen varastot yhdeksi tarjoukseksi ja tilittää tuoton. Ylläpitokorvaus: korvaus siitä, että varasto on Fingridin käytettävissä, myös silloin kun se ei tee mitään. Arbitraasi: ostetaan, kun sähkö on halpaa, ja myydään tai käytetään, kun se on kallista.
@@ -1501,7 +1513,7 @@ Etusivu›Lataus
 
 Lataus, joka mahtuu liittymäänne.
 
-Toimistolle muutama latauspiste, varikolle pikalaturit: lataus valitaan sen mukaan, kauanko autot seisovat ja paljonko liittymä antaa. Kun liittymän teho ei riitä huippuun, varasto antaa sen, ja aurinkokatos tuottaa sähköä samaan järjestelmään. Latausasemat ovat useammalta valmistajalta, ja vertailu tulee kirjallisena samoilla luvuilla.
+Toimistolle muutama latauspiste, varikolle pikalaturit: lataus valitaan sen mukaan, kauanko autot seisovat ja paljonko liittymä antaa. Kun liittymän teho ei riitä huippuun, varasto antaa sen, ja aurinkokatos tuottaa sähköä samaan järjestelmään. Latausasemat ovat useammalta valmistajalta, ja vaihtoehdot näette rinnakkain.
 
 Pyydä maksuton kartoitus Latausasemat
 
@@ -1661,7 +1673,7 @@ Charge UpEasee · AC-latausasema kotiin · enintään 22 kW, IP54, IK10, OCPP 1.
 AmpIN SmartAmpIN · Type 2 -latauskaapeli · taipuisa −40 °C:ssa, yli 50 000 käyttökertaa, IEC 62196-2 · Scanoffice, tuotesivu AmpIN Smart, luettu 9.11.2026
 LataustolppaScanoffice · Lataustolppa kahdelle latauslaitteelle · maalattu galvanoitu teräs, toimitetaan koottuna · Scanoffice, tuotesivu Easee-latausasemat ja lataustolpat, luettu 9.11.2026
 
-Tekniset tiedot ovat valmistajien datalehdiltä. Latauspisteiden määrä, teho ja kuormanhallinta mitoitetaan pysäköinnin, käytön ja liittymän mukaan, ja vaihtoehdot vertaillaan kirjallisessa arviossa samoilla luvuilla.
+Tekniset tiedot ovat valmistajien datalehdiltä. Latauspisteiden määrä, teho ja kuormanhallinta mitoitetaan pysäköinnin, käytön ja liittymän mukaan.
 
 Latausasema: varasto ottaa huipun.
 
@@ -1725,7 +1737,7 @@ Kuka asentaa ja huoltaa?
 Asennusta johtaa asennuspäällikkömme, ja sähkötyöt ja käyttöönoton tekee rekisteröity sähköurakoitsijakumppanimme. Valmistajan takuu kirjataan tarjoukseen laitekohtaisesti, ja takuu- ja huoltoasiat hoidetaan meidän kauttamme.
 
 Voiko latauksen, varaston ja aurinkosähkön hankkia yhdessä?
-Voi, ja silloin ne mitoitetaan samasta kulutusdatasta. Arviossa ne näkyvät samoilla luvuilla, ja päätätte itse, missä järjestyksessä ne rakennetaan.
+Voi, ja silloin ne mitoitetaan samasta kulutusdatasta. Arviossa ne ovat rinnakkain, ja päätätte itse, missä järjestyksessä ne rakennetaan.
 
 Kertokaa pysäköinnistä ja liittymästä. Laskemme latauksen.
 Kartoitus on maksuton, ja vertailu tulee kirjallisena.
@@ -1829,7 +1841,7 @@ Lähde: Fingrid, Energiavarastot reservimarkkinoilla · 10.2.2025
 VapausYritys, joka pystyy varastoimaan ja ajoittamaan oman energiansa, ei ole yhden tunnin hinnan armoilla. Maa, jossa tällaisia yrityksiä on tuhat, ei ole yhdenkään toimittajan armoilla. Sama logiikka kahdessa kokoluokassa, ja se on syy siihen, miksi tämä työ on isompi asia kuin yksi laite yhden rakennuksen vieressä.
 
 Katsotaan, mitä sähkövarasto tuottaisi teidän liittymänne takana.
-Maksuton kartoitus, kirjallinen arvio kohteenne tuntidatasta, ei sitoumuksia.
+Maksuton kartoitus kohteenne tuntidatasta.
 
 Pyydä maksuton kartoitus
 
@@ -1963,7 +1975,7 @@ Invertterin teho, akun kapasiteetti, mittaus ja tiedonsiirto tarkistetaan reserv
 SAMA
 
 Sopimus aggregaattorin kanssa
-Neuvottelemme ehdot: ohjauksen rajat, teidän etusijanne (huiput, varavoima, oma tuotanto), tuoton jako ja raportointi. Ehdot ovat kirjallisessa arviossa ennen allekirjoitusta.
+Neuvottelemme ehdot: ohjauksen rajat, teidän etusijanne (huiput, varavoima, oma tuotanto), tuoton jako ja raportointi. Ehdot ovat arviossa ennen allekirjoitusta.
 SAMA neuvottelee, te allekirjoitatte
 
 Liittäminen ja säätökoe
@@ -2013,7 +2025,7 @@ Jos myytte omaa aurinkosähköä tai tarvitsette varastoa omiin huippuihin tai v
 
 Kysymykset, jotka kysytään ennen sopimusta.
 
-Vastaukset ovat samat kirjallisessa arviossa, kohteenne luvuilla.
+Vastaukset ovat samat arviossa, kohteenne luvuilla.
 
 Pyydä maksuton kartoitus
 
@@ -2024,7 +2036,7 @@ Voiko sähkövarastoa käyttää samaan aikaan omiin tarpeisiin?
 Kyllä. Ohjausstrategiassa sovitaan etusija: huippujen leikkaus, varavoima ja oma tuotanto ensin, reservi jäljelle jäävällä kapasiteetilla. Mitä enemmän kapasiteettia aggregaattori saa ohjata, sitä enemmän reservituottoa syntyy. Se on tasapaino, joka lasketaan arviossa auki.
 
 Miten aggregaattori saa palkkionsa?
-Palkkio sovitaan aggregaattorisopimuksessa, ja kirjallisessa arviossa se on omana rivinään, ei piilotettuna tuottoarvioon. Näette reservituoton ennen palkkiota, mitä aggregaattori ottaa ja mitä teille jää.
+Palkkio sovitaan aggregaattorisopimuksessa, ja arviossa se on omana rivinään, ei piilotettuna tuottoarvioon. Näette reservituoton ennen palkkiota, mitä aggregaattori ottaa ja mitä teille jää.
 
 Minkä aggregaattorin kanssa SAMA toimii?
 Emme ole sidottuja yhteen aggregaattoriin. Nimeämme kohteellenne sopivimman aggregaattorin tarjouksessa ja perustelemme valinnan tällä sivulla kuvatuilla neljällä perusteella. Sopimuksen aggregaattorin kanssa teette te; me neuvottelemme ehdot, rakennamme yhteyden ja viemme liittymisen läpi.
@@ -2041,11 +2053,11 @@ Pyydä maksuton kartoitus Takaisin reservimarkkinoihin
 
 Etusivu›Palvelut
 
-Kirjallisesta arviosta valmiiseen järjestelmään.
+Arviosta valmiiseen järjestelmään.
 
-Jokainen tilaus alkaa samasta kohdasta: maksuttomasta kirjallisesta arviosta. Tässä on kirjattuna, mitä kukin askel sisältää, mitä te siihen annatte ja mitä sen jälkeen tapahtuu.
+Jokainen tilaus alkaa samasta kohdasta: maksuttomasta arviosta. Tässä on kirjattuna, mitä kukin askel sisältää, mitä te siihen annatte ja mitä sen jälkeen tapahtuu.
 
-2 arkipäiväätietojen saamisesta kirjalliseen arvioon: tiedätte, kannattaako ja miten jatkaa
+2 arkipäiväätietojen saamisesta arvioon: tiedätte, kannattaako ja miten jatkaa
 
 1 yhteyshenkilökoko projektin ajan, kartoituksesta käyttöönottoon ja seurantaan
 
@@ -2058,7 +2070,7 @@ MaksutonArvio
 Jokaiselle yritykselle, jolla on oma sähköliittymä, myös silloin, kun tarjous on jo kädessä.
 
 Mitä sisältää
-Kaksi sivua: liittymä ja kulutusprofiili, tehon jako oman kulutuksen, arbitraasin ja reservimarkkinan kesken, mallinnettu reservituotto tuotteittain lähteineen, verkkoyhtiön kanta ja se, mitä arvio ei sano.
+Kaksi sivua: liittymä ja kulutusprofiili, tehon jako oman kulutuksen, arbitraasin ja reservimarkkinan kesken, mallinnettu reservituotto tuotteittain, verkkoyhtiön kanta ja se, mitä arvio ei sano.
 
 Mitä te annatte
 Tuntikohtaiset kulutustietonne (CSV-lataus Datahubin asiakasportaalista tai verkkoyhtiönne palvelusta, neuvomme miten), yhden sähkölaskun ja pääkaavion.
@@ -2110,7 +2122,7 @@ Miten se etenee ja mikä maksaa milloin.
 Ketään ei lähetetä minnekään, ennen kuin tiedot ovat käsillä. Kaksi ensimmäistä askelta ovat maksuttomia, kohdekäynti hyvitetään sopimuksessa, suunnittelu ja asennus kulkevat sopimuksen mukaan.
 
 01Maksuton kartoitus
-Annatte pääsyn tuntikohtaisiin kulutustietoihinne (Datahubista tai verkkoyhtiöltänne), yhden laskun ja pääkaavion; me kirjoitamme arvion: liittymä, kulutusprofiili, tehon jako, mallinnettu reservituotto tuotteittain lähteineen.
+Annatte pääsyn tuntikohtaisiin kulutustietoihinne (Datahubista tai verkkoyhtiöltänne), yhden laskun ja pääkaavion; me kirjoitamme arvion: liittymä, kulutusprofiili, tehon jako, mallinnettu reservituotto tuotteittain.
 Maksuton · aikaanne noin 20 minuuttia
 
 02Esitarkastus
@@ -2129,14 +2141,14 @@ Päätös on teidän
 Suunnittelu, verkkoyhtiön liittymisasiat, asennus, tarkastukset ja käyttöönotto; aggregaattori liittää varaston monimarkkinapalveluun ja me seuraamme, että järjestelmä tekee sen, minkä arvio näytti.
 Sopimuksen mukaan · yhden yhteyshenkilön kautta
 
-Ensimmäinen askel ei sido mihinkään. Tiedot ja lasku teiltä, kirjallinen arvio meiltä kahden arkipäivän kuluessa tietojen saamisesta.
+Ensimmäinen askel ei sido mihinkään. Tiedot ja lasku teiltä, arvio meiltä.
 
 Pyydä maksuton kartoitus
 
 Neljä sääntöä, joiden mukaan jokainen arvio syntyy.
 Ne ovat samat jokaisessa kohteessa, pienestä suureen.
 
-Jokainen luku kirjallisesti, lähteineen
+Luvut, jotka voitte tarkistaa
 Arviossa ei ole yhtään lukua, jonka alkuperää ette voisi itse tarkistaa. Jos jokin on oletus, se on merkitty oletukseksi.
 
 Reservitulo analysoituna, ei arvattuna
@@ -2149,7 +2161,7 @@ Johdamme projektin alusta loppuun
 Laitteet valitaan kohteenne mukaan, yhdessä maahantuojien kanssa. Asennus, luvat, dokumentaatio ja tilannekuva kulkevat yhden yhteyshenkilön kautta.
 
 Ensimmäinen askel on maksuton.
-Kysely ja kulutustiedot teiltä, kirjallinen arvio meiltä kahden arkipäivän kuluessa tietojen saamisesta.
+Kysely ja kulutustiedot teiltä, arvio meiltä.
 
 Pyydä maksuton kartoitus
 
@@ -2159,7 +2171,7 @@ Etusivu›Kumppanit ja tuotteet
 
 Useita valmistajia. Yksi tarjous kohteenne mukaan.
 
-Tunnemme markkinan: valmistajat, maahantuojat, aggregaattorit ja hintatason. Meillä on useita laitetoimittajia, ja niiden kautta tarjoamme energiavarastot siirrettävästä yksiköstä konttiin, latausasemat ja mikroverkot, aurinkosähkön, lämpöpumput ja asennuksen. Kokoamme tarjouksen kohteenne kulutuksen, liittymän ja tavoitteiden mukaan, valitsemme toimittajien valikoimasta parhaiten sopivan laitteen ja vertaamme vaihtoehdot samoilla luvuilla.
+Tunnemme markkinan: valmistajat, maahantuojat, aggregaattorit ja hintatason. Meillä on useita laitetoimittajia, ja niiden kautta tarjoamme energiavarastot siirrettävästä yksiköstä konttiin, latausasemat ja mikroverkot, aurinkosähkön, lämpöpumput ja asennuksen. Kokoamme tarjouksen kohteenne kulutuksen, liittymän ja tavoitteiden mukaan, valitsemme toimittajien valikoimasta parhaiten sopivan laitteen ja asetamme vaihtoehdot rinnakkain.
 
 Pyydä maksuton kartoitus Koko valikoima
 
@@ -2173,13 +2185,13 @@ Elecnova · Laitteet · ei · Laitteet · ei · ei
 Avant Power · Laitteet · ei · Laitteet · ei · ei
 Scanoffice Oy · ei · Laitteet · Laitteet · Laitteet · ei
 aurinkokatto.com · Asennus · Laitteet ja asennus · Laitteet ja asennus · ei · ei
-JSM Automaatiosähkö Oy · Asennus · Asennus · Asennus · Asennus · ei
+Wattwise Oy · Asennus · Asennus · Asennus · ei · ei
 Aggregaattori · ei · ei · ei · ei · Kohteen mukaan
 
 SAMA mitoittaa, vertaa ja johtaa projektin jokaisella alalla. Asennuspäällikkömme johtaa työmaata, ja sähkötyöt tekee rekisteröity sähköurakoitsija.
 
 Energiavarastot ja mikroverkot
-Kaapista konttiin ja latausaseman mikroverkkoon. Valitsemme mallin kohteen tehon, energian, tilan ja käytön mukaan, ja vaihtoehdot vertaillaan tarjouksessa samoilla luvuilla.
+Kaapista konttiin ja latausaseman mikroverkkoon. Valitsemme mallin kohteen tehon, energian, tilan ja käytön mukaan.
 Mallit ja tekniset tiedot
 
 Ralos Oy
@@ -2253,18 +2265,18 @@ Asennus ja käyttöönotto
 Asennusta johtaa asennuspäällikkömme: yksi aikataulu toimintanne mukaan ja yksi dokumentaatio. Sähkötyöt ja käyttöönoton tekee rekisteröity sähköurakoitsijakumppanimme.
 Näin asennus etenee
 
-JSM Automaatiosähkö Oy
-Suomi · Sastamala · varasto Tampereella · Pirkanmaa
-Miksi valitsimmeJSM asentaa sähkövarastoja myös reservimarkkinakäyttöön, Ralosin kaapit mukaan lukien. Samalta urakoitsijalta tulevat kohteen muut sähkötyöt, aurinkovoimala, lämpöpumput ja lataus, ja työtä johtaa asennuspäällikkömme.
-TaustaYrittäjävetoinen sähkö- ja automaatiourakoitsija, jolla on yli vuosikymmenen kokemus alalta. Toimisto on Sastamalassa ja varasto Tampereella, ja toimialue kattaa koko Pirkanmaan. Asiakkaina ovat yritykset, julkinen sektori ja yksityisasiakkaat.
+Wattwise Oy
+Suomi · tiimit Tampereelta, Turusta ja Oulusta · koko maa
+Miksi valitsimmeWattwise asentaa yritysakustot 215 kWh:sta MWh-luokkaan, kytkee ohjauksen ja tekee kohteen valmiiksi reservimarkkinoille. Samalta tekijältä tulevat aurinkovoimala, latauspisteet ja kohteen muut sähkötyöt, ja työtä johtaa asennuspäällikkömme.
+TaustaVuonna 2024 perustettu asennusyritys, jonka pääpaino on sähkövarastoissa ja aurinkosähkössä. Yrityksen mukaan se on asentanut noin 2 000 akustoa ja 2 500 aurinkovoimalaa. Tiimit lähtevät Tampereelta, Turusta ja Oulusta ympäri Suomen.
 Energiavarastojen asennus
 Aurinkovoimalat
-Lämpöpumput
+Latauspisteet
 Sähkötyöt
 Käyttöönotto
 
-jsmautomaatiosahko.fi
-Lähteet: JSM Automaatiosähkö Oy, etusivu (luettu 9.11.2026).
+wattwise.fi
+Lähteet: Wattwise Oy, etusivu (luettu 30.12.2026).
 
 Pääsy reservimarkkinoille
 Aggregaattori kokoaa sähkövarastot tarjoukseksi, ohjaa niitä automaattisesti ja tilittää tuoton.
@@ -3314,11 +3326,11 @@ LEOFlowair · Kiertoilmakojeet halleihin · katto- tai seinäasennus, termostaat
 VaraajatGalmet ja Scanoffice · Puskuri- ja käyttövesivaraajat lämpöpumpuille · puskurivaraajat 100–1 500 l, käyttövesivaraajat 193–657 l · Scanoffice, tuotesivu puskuri- ja käyttövesivaraajat, luettu 9.11.2026
 LossnayMitsubishi Electric ja Mobair · Lämmöntalteenottava ilmanvaihtolaite · myös Mobair-korvausilmaventtiilit · Scanoffice, ilmanvaihtolaitteet-tuotesivu, luettu 9.11.2026
 
-Tekniset tiedot ovat valmistajien datalehdiltä, esitteistä ja tuotesivuilta. Valmistaja ja malli valitaan kohteenne kulutuksen, liittymän ja tilan mukaan, ja vaihtoehdot vertaillaan kirjallisessa arviossa samoilla luvuilla. Pienkohteiden ja kotien tuotteet löytyvät omalla suodattimellaan.
+Tekniset tiedot ovat valmistajien datalehdiltä, esitteistä ja tuotesivuilta. Valmistaja ja malli valitaan kohteenne kulutuksen, liittymän ja tilan mukaan. Pienkohteiden ja kotien tuotteet löytyvät omalla suodattimellaan.
 
 Näin kokoamme tarjouksen.
 
-Vertailu on meidän työtämme. Saatte valmiin vertailun samoilla luvuilla ja perustelun sille, miksi suosittelemme juuri sitä vaihtoehtoa.
+Vertailu on meidän työtämme. Saatte valmiin vertailun ja perustelun sille, miksi suosittelemme juuri sitä vaihtoehtoa.
 
 01Tarve ensin
 Kulutus tunneittain, liittymä, tila ja tavoitteet. Kartoitus kertoo, mitä kohde tarvitsee: varaston koon, latauksen, aurinkosähkön tai varavoiman.
@@ -3328,8 +3340,8 @@ Maksuton kartoitus
 Valitsemme valikoimasta mallit, jotka sopivat kohteen tehoon, tilaan ja käyttöön, ja pyydämme ajantasaiset hinnat ja toimitusajat.
 Useampi valmistaja
 
-03Vertailu samoilla luvuilla
-Laite, asennus, takuu, reservimarkkinakelpoisuus ja toimitusaika rinnakkain kirjallisessa arviossa.
+03Vaihtoehdot rinnakkain
+Laite, asennus, takuu, reservimarkkinakelpoisuus ja toimitusaika rinnakkain arviossa.
 Kirjallinen arvio
 
 04Yksi vastuu toteutuksesta
@@ -3343,10 +3355,10 @@ Pyydä maksuton kartoitus
 Kysyttyä valikoimasta.
 
 Miksi tarjoatte useampaa merkkiä?
-Koska kohteet eroavat toisistaan: liittymä, kulutus, tila ja tavoitteet. Laajan valikoiman ansiosta tarjous kootaan kohteen tarpeen mukaan. Vertailu samoilla luvuilla on kirjallisessa arviossa.
+Koska kohteet eroavat toisistaan: liittymä, kulutus, tila ja tavoitteet. Laajan valikoiman ansiosta tarjous kootaan kohteen tarpeen mukaan. Vaihtoehdot näette arviossa rinnakkain.
 
 Voimmeko pyytää tiettyä valmistajaa tai mallia?
-Voitte. Laskemme pyytämänne mallin samoilla luvuilla kuin muut vaihtoehdot, ja arviosta näkee erot.
+Voitte. Laskemme pyytämänne mallin muiden vaihtoehtojen rinnalle, ja arviosta näkee erot.
 
 Kuka vastaa takuusta ja huollosta?
 Valmistajan takuu kulkee maahantuojan tai valmistajan kautta, ja ehdot kirjataan tarjoukseen laitekohtaisesti. Takuu- ja huoltoasiat hoidetaan meidän kauttamme: teillä on yksi yhteyshenkilö.
@@ -3372,74 +3384,58 @@ Etusivu›Meistä
 
 Yhteinen verkko, itsenäinen energia.
 
-SAMA Energia suunnittelee ja toteuttaa yrityksille sähköliittymän taakse rakennettavat energiajärjestelmät: energiavaraston, aurinkosähkön, latauksen ja ohjauksen. Valitsemme laitteet useammalta valmistajalta, liitämme järjestelmän aggregaattorin kautta reservimarkkinoille ja kannamme projektista yhden vastuun. Palvelemme Suomea ja Viroa.
+SAMA Energia suunnittelee ja toteuttaa yrityksille sähköliittymän taakse rakennettavat energiajärjestelmät: energiavaraston, aurinkosähkön, latauksen ja ohjauksen. Valitsemme laitteet useammalta valmistajalta, liitämme järjestelmän aggregaattorin kautta reservimarkkinoille ja vastaamme koko projektista. Palvelemme Suomea ja Viroa.
 
-EPCkartoitus, suunnittelu, hankinta, asennus ja liittäminen yhden vastuunkantajan käsissä
+Tarinamme
 
-FI + EEyksi tiimi kahdella markkinalla, Fingridin ja Eleringin säännöissä, molemmilla kielillä
-
-2 arkipäivääkirjallinen arvio tietojen saamisesta, maksutta ja ilman sitoumuksia
-
-Miksi SAMA on olemassa.
-
-Tunnemme markkinan ja kokoamme ratkaisun asiakkaan tarpeen mukaan. Tavoitteemme on olla yritysten kokonaisvaltainen kumppani energiamarkkinalla.
-
-Yhteinen verkko. Jaamme saman sähköverkon ja saman taajuuden. Kun yrityksen liittymä joustaa silloin, kun verkko sitä tarvitsee, se tukee koko järjestelmää, ja reservimarkkinat maksavat tästä joustosta. Itsenäisyys syntyy osallistumisesta: oma tuotanto, oma varasto ja oma päätösvalta yhteisen verkon sisällä. Yhteinen verkko -kartta näyttää, miten Suomen ja Viron verkot, kulutus ja varastot kehittyvät.
-
-Markkina muuttuu. Fingrid hankkii reserviä joka tunnille ja arvioi tarvitsevansa vuoteen 2030 mennessä noin 1 200 MW lisää; energiavarastojen osuus FCR-N-reservin säätökokein todennetusta kapasiteetista oli helmikuussa 2025 jo 29 %, ja Etelä-Suomessa Fingrid rajoittaa suurten varastojen liityntöjä vuoteen 2029. Jokainen näistä muuttaa sitä, mitä yksi liittymä on arvoltaan.
-
-Lähteet: Fingrid, Reservimarkkinat tutuiksi · 11.6.2025; Fingrid, Energiavarastot reservimarkkinoilla · 10.2.2025; Fingrid, tiedote · 24.9.2025. Tarkemmin Reservimarkkinat-sivulla.
-
-Tieto ensin, päätös teidän. Hyvin perillä oleva asiakas tekee itselleen parhaat päätökset. Siksi jokaisella luvulla on lähde ja päivä, vaihtoehdot näkyvät rinnakkain samoilla luvuilla ja päätös on teidän.
-
-Mitä tavoittelemme. Että yrityksen oma liittymä on tuottava omaisuuserä eikä pelkkä kuluerä. Että päätös siitä tehdään omista luvuista.
-
-Miten toimimme.
-
-Kuusi käytäntöä, jotka pätevät jokaisessa projektissa ensimmäisestä yhteydenotosta käyttöönottoon.
-
-Kirjallinen arvio kahdessa arkipäivässä
-Maksuton kartoitus päättyy kirjalliseen arvioon kahden arkipäivän kuluessa tietojen saamisesta. Se kertoo, kannattaako järjestelmä kohteessanne, minkä kokoinen sen pitäisi olla ja mistä tuotto koostuu.
-
-Jokainen luku lähteineen
-Hinnat, tuotot ja tekniset arvot ovat arviossa lähteineen ja päivämäärineen. Reservituotto mallinnetaan toteutuneista tuntihinnoista, ja tulevat vuodet näytetään vaihteluvälinä.
-
-Valmistajista riippumaton
-Valitsemme laitteet useammalta valmistajalta kohteen mukaan ja vertaamme ne samoilla luvuilla. Jokainen energiavarasto käy läpi julkiset laitevaatimuksemme.
-
-Aggregaattori kohteen mukaan
-Valitsemme aggregaattorin kohteenne mukaan, nimeämme sen tarjouksessa ja rakennamme liitännän. Fingridin säätökokeet tehdään ennen markkinoille pääsyä.
-
-Yksi vastuu, yksi yhteyshenkilö
-Projektinjohto on meillä: toimitus, asennus, verkkoyhtiön ilmoitukset ja aggregaattorisopimus. Asennusta johtaa asennuspäällikkömme, ja sähkötyöt tekee rekisteröity sähköurakoitsijakumppanimme.
-
-Kaksi markkinaa, neljä kieltä
-Suomessa Fingridin ja Virossa Eleringin säännöin. Arvio, luvat ja sopimukset suomeksi, viroksi, englanniksi tai ruotsiksi.
-
-Kuka vastaa mistäkin.
-
-Jokaisella projektin vaiheella on nimetty vastuuhenkilö, ja saatte heihin suoran yhteyden. Numerot ovat heidän omiaan, eivät vaihteen.
+Oman energian hallinta tekee yrityksestä itsenäisen ja alueesta vahvan. Sen puolesta teemme työtä yhdessä.
 
 Madis Maastik
 Myyntijohtaja
-Vastaa kartoituksesta ja kirjallisesta arviosta, asiakassuhteista ja aggregaattorikumppanuuksista. Kaikki yhteydenpito ennen allekirjoitusta kulkee hänen kauttaan.
-Tausta: uusiutuvan energian myynnissä vuodesta 2014, ensin Australiassa, sitten Suomessa ja Virossa: aurinkosähkö kodeille ja yrityksille, viime vuosina teolliset energiavarastot, energianhallinta ja reservimarkkinat.
+
+Uusiutuvan energian myynnissä vuodesta 2014. Vuodesta 2023 hän on selvittänyt, miten hybridivoimalat ja parempi ohjaus toisivat asiakkaalle enemmän. Vuodesta 2024 hän on tehnyt yritysten ratkaisuja ja energiavarastoja.
 madis.maastik@samaenergia.fi
 +358 44 965 4614
 
+Daniel Lammi
+Henkilöstö- ja projektipäällikkö
+
+Systeemitieteiden ja viestinnän tausta. Martinin ystävä, jonka kanssa hän on johtanut yhteisiä projekteja vuosia. Yhdistää ihmiset, palvelut ja aikataulun yhdeksi projektiksi.
+
 Martin Rautio
 Toimitusjohtaja
-Vastaa yhtiön suunnasta ja toiminnan suunnittelusta, kumppanuuksista, sopimuksista ja rahoitusjärjestelyistä sekä siitä, että jokainen toimitus etenee sovitussa järjestyksessä.
+
+Pankki- ja rahoitusalan tausta. Rakentaa järjestelmiä, näkee yhteyksiä ja etsii ratkaisuja, jotka toimivat kustannustehokkaasti ja kaikkien osapuolten hyväksi.
 martin.rautio@samaenergia.fi
 +358 40 701 9099
 
 Viljar Petersell
 Asennuspäällikkö
-Vastaa asennuksen toteutuksesta ja laadusta kohteella: asennus toimii ja jättää kiinteistölle myös esteettisen arvon.
-Tausta: peltikatot ja aurinkojärjestelmät; yli kuusi vuotta aurinkojärjestelmien rakentamista yritys- ja yksityiskohteissa katolle, maahan ja kattoon integroituna.
+
+Rakentanut aurinkojärjestelmiä yli kuusi vuotta. Madiksen kanssa hän on työskennellyt vuodesta 2023, jolloin he myivät ja asensivat aurinkokattoja ja aurinkopaneeleita. Kohteella hän vastaa asennuksesta ja sen laadusta.
 +358 40 635 3245
 
+Sama verkko, sama taajuus, sama energia.
+
+Miten tämä tiimi syntyi
+Jokainen meistä tuli energia-alalle omaa tietään: myynnin, rakentamisen, rahoituksen ja järjestelmien kautta. Meitä yhdistää se, miten näemme verkon. Siinä kaikki jakavat saman taajuuden ja pitävät sen yhdessä tasapainossa, mutta päätös omasta energiasta kuuluu omistajalle. Sama on suomeksi ja viroksi sama sana, ja se on myös nimessämme. Itsenäisyys syntyy osallistumisesta: oma tuotanto, oma varasto ja oma päätösvalta yhteisen verkon sisällä.
+
+Mitä se teille tarkoittaa
+Ratkaisunne parissa ovat alusta asti kaikki neljä: markkinan tuntija, rakentaja, rahoituksen osaaja ja projektipäällikkö. Ratkaisu syntyy teidän tarpeestanne, ja teillä on yksi yhteyshenkilö ensimmäisestä puhelusta toimivaan järjestelmään. Meille on kunnia-asia, että tämä tie on teille läpinäkyvä, sujuva ja ennakoitava. Tavoitteemme on olla yritysten kokonaisvaltainen kumppani energiamarkkinalla, jotta yrityksen oma liittymä on tuottava omaisuuserä eikä pelkkä kuluerä.
+
 Rekrytoimme myynnin ja asennuksen osaajia Suomessa ja Virossa. Kirjoittakaa osoitteeseen info@samaenergia.fi.
+
+Miksi nyt
+
+Hajautettu energiajärjestelmä on tämän päivän päätös, ei tulevaisuuden. Teollisuus sähköistyy, maailman tilanne on epävakaa ja joustoa tarvitaan yhä enemmän.
+
+Markkina muuttuu. Fingrid hankkii reserviä joka tunnille ja arvioi tarvitsevansa vuoteen 2030 mennessä noin 1 200 MW lisää; energiavarastojen osuus FCR-N-reservin säätökokein todennetusta kapasiteetista oli helmikuussa 2025 jo 29 %, ja Etelä-Suomessa Fingrid rajoittaa suurten varastojen liityntöjä vuoteen 2029. Jokainen näistä vaikuttaa liittymänne arvoon.
+
+Lähteet: Fingrid, Reservimarkkinat tutuiksi · 11.6.2025; Fingrid, Energiavarastot reservimarkkinoilla · 10.2.2025; Fingrid, tiedote · 24.9.2025. Tarkemmin Reservimarkkinat-sivulla.
+
+Tieto ensin, päätös teidän. Hyvin perillä oleva asiakas tekee itselleen parhaat päätökset. Siksi näytämme teille koko kuvan: mitä markkinoilla tapahtuu, mitkä ovat vaihtoehtonne ja mitä kukin niistä tuo. Päätös on teidän.
+
+Yhteinen verkko -kartta näyttää, miten Suomen ja Viron verkot, kulutus ja varastot kehittyvät.
 
 Verkosto projektinne takana.
 
@@ -3462,19 +3458,18 @@ aurinkokatto.comaurinkokatos ja latauspisteet
 
 Lämpöpumput
 Scanoffice Oyilma-, ilma-vesi- ja maalämpöpumput
-JSM Automaatiosähkö Oyasennus
 
 Asennus ja käyttöönotto
-JSM Automaatiosähkö Oysähkötyöt ja käyttöönotto, Pirkanmaa
+Wattwise Oyvarastojen ja aurinkovoimaloiden asennus, koko Suomi
 aurinkokatto.comkatto-, paneeli- ja akkuasennus
 SAMAasennuspäällikkö johtaa työmaata
 
 Reservimarkkinat
-Aggregaattorivalitaan kohteen mukaan ja nimetään tarjouksessa
+Aggregaattorivalitaan kohteen mukaan Fingridin hyväksymistä reservitoimittajista
 
 Koko valikoima kuvin ja datalehden tiedoin
 
-Rahoitus. Leasingrahoitus on mahdollista järjestää yritysrahoittajien kautta. Rahoittaja ja ehdot valitaan kohteen ja ostajan mukaan, ja oman pääoman ja leasingin vertailu on arviossa samoilla luvuilla.
+Rahoitus. Leasingrahoitus on mahdollista järjestää yritysrahoittajien kautta. Rahoittaja ja ehdot valitaan kohteen ja ostajan mukaan, ja arviossa näette oman pääoman ja leasingin rinnakkain.
 
 Yritys paperilla.
 
@@ -3807,7 +3802,7 @@ Etelä-Suomi: uuden suuren kulutuksen kantaverkkoliitäntä tiukilla 2025–27 �
 Hakemusraja: Fingridin liittymissopimushakemus vähintään 2 MW:n varastoista koko Suomessa, kartalla merkityillä alueilla 1 MW:sta · pienemmät liitetään verkkoyhtiön ehdoilla (Fingrid, kartta voimassa 1.6.2026)
 Reservit: tarve kasvaa 1 200 MW vuoteen 2030 mennessä (Fingrid, 11.6.2025)
 
-Maksuton kirjallinen arvio näyttää, mitä teidän liittymänne voi tehdä: tehomaksu, pörssisähkö ja mallinnettu reservituotto tuotteittain.
+Maksuton arvio näyttää, mitä teidän liittymänne voi tehdä: tehomaksu, pörssisähkö ja mallinnettu reservituotto tuotteittain.
 
 Käytä sijaintianitai valitse kohta kartaltaKohteen osoiteHae
 Osoitehaku kulkee palvelimemme kautta Maanmittauslaitokselle tai Viron Maa- ja Ruumiametille ja aurinkotuotto EU:n PVGIS-palvelusta. Emme tallenna sijaintia; lomakkeeseen se menee vain, jos itse viette sen sinne.
@@ -3916,11 +3911,11 @@ Etusivu›Yhteystiedot
 
 Aloitetaan kulutustiedoistanne.
 
-Kirjallinen arvio kahden arkipäivän kuluessa tietojen saamisesta kertoo, kannattaako sähkövarasto kohteessanne ja miten. Arvio on kaksi sivua ilman sitoumuksia:
+Arvio kertoo, kannattaako sähkövarasto kohteessanne ja miten. Siinä on:
 
 Liittymä ja kulutusprofiili tuntikohtaisista tiedoistanne
 Tehon jako oman kulutuksen, arbitraasin ja reservimarkkinan kesken
-Mallinnettu reservituotto tuotteittain lähteineen
+Mallinnettu reservituotto tuotteittain
 Verkkoyhtiön kanta ja se, mitä arvio ei sano
 
 Te annatte: tuntikohtaiset kulutustietonne (CSV-lataus Datahubin asiakasportaalista tai verkkoyhtiönne palvelusta, neuvomme miten), yhden sähkölaskun ja pääkaavion.
@@ -3964,18 +3959,21 @@ Yhteystiedot
 
 Madis Maastik
 Myyntijohtaja
+
 Kartoitus, aggregaattorit, asiakassuhteet
 madis.maastik@samaenergia.fi
 +358 44 965 4614
 
 Martin Rautio
 Toimitusjohtaja
+
 Suunta, kumppanuudet, sopimukset ja rahoitus
 martin.rautio@samaenergia.fi
 +358 40 701 9099
 
 Viljar Petersell
 Asennuspäällikkö
+
 Asennus, kohde, toteutus ja laatu
 +358 40 635 3245
 
@@ -4044,10 +4042,9 @@ Passiivne liitumine on kuluartikkel. Arvestitagune süsteem paneb selle tulu too
 
 Liitumise eest maksate iga kuu. Et see hakkaks tootma, anname teile kolm asja:
 Tervikliku ülevaate sellest, mis turul toimub ja mis suunas see liigub.
-Majanduslikud võimalused teie objektil, kirjalikult ja allikatega.
+Majanduslikud võimalused teie objektil.
 Targa energiamajandamise, mis muudab liitumise kuluartiklist varaks.
 
-Mis teie arvel ja kinnistul muutub:
 Reserviturgtasu reserveeritud võimsuse eest, ka öösel.Võimsustasudtipp alla, peakaitse tarbimise järgi.Energia ja edastamineodav elekter sisse, kallis välja.Kinnistu väärtusväiksem püsikulu, kõrgem hind.
 
 reserv: valmis võrgu jaoks ↑↓
@@ -4060,7 +4057,7 @@ Põhimõtteline ööpäev, mitte mõõteandmed.
 Põhivõrgust akuelemendini, kiht kihi haaval
 
 Kuus kihti turgu teie liitumise ümber.
-Iga samm lisab kaardile kihi, arvu ja allika.
+Terviklik ülevaade sellest, mis turul toimub ja mis suunas see liigub.
 Objekti aadressOtsi
 Kasuta minu asukohtavõi vali koht kaardilAadressiotsing käib meie serveri kaudu Maa- ja Ruumiametisse või Soome Maanmittauslaitosesse ja päikesetoodang EL-i PVGIS-teenusest. Asukohta me ei salvesta; vormi läheb see ainult siis, kui te selle ise sinna viite.
 
@@ -4106,7 +4103,7 @@ Kaardile märgitud projektid on kavandatud põhivõrgu liinid ja riikidevahelise
 Allikas: ENMAK 2035 indikatiivne maht Eleringi arengukavas 2026–2035 · 9.7.2026
 
 Kus on selles pildis teie liitumine?
-Teie liitumine on juba olemas. Selle taha paigaldatud salvesti ühendatakse võrguettevõtja tingimustel ega vaja uut põhivõrguliitumist. Kirjalik hinnang paneb selle kaardile, iga arv allikaga.
+Teie liitumine on juba olemas. Selle taha paigaldatud salvesti ühendatakse võrguettevõtja tingimustel ega vaja uut põhivõrguliitumist. Hinnang näitab, mida see teie objektil võimaldab.
 Kaardi kuldne punkt on näide, mitte teie objekt.
 Objekti aadressOtsi
 Kasuta minu asukohtavõi vali koht kaardilAadressiotsing käib meie serveri kaudu Maa- ja Ruumiametisse või Soome Maanmittauslaitosesse ja päikesetoodang EL-i PVGIS-teenusest. Asukohta me ei salvesta; vormi läheb see ainult siis, kui te selle ise sinna viite.
@@ -4149,6 +4146,15 @@ Me mõtleme tervikuna.
 Oleme partnerid valinud selle järgi, mis loob ettevõtte investeeringule suurima väärtuse.
 Investeeringu väärtus tuleb paljudest osadest. Kui pakume valikut eri tootjatest, toodetest ja teenustest, saame igale kliendile koostada rätseplahenduse, mis loob tema kinnistule kõige rohkem väärtust. Lähtume teie otsuse kriteeriumidest, mitte ühe seadme müügist. Partnerite kogu valik on teie käsutuses.
 Partnerid ja tooted
+
+Päikeseelekter
+Energiasalvesti
+Teie seadmed
+Laadimine
+Soojuspump
+
+Üks süsteem teie liitumise taga
+Esmalt vaatame, mis teil juba on: tootmisseadmed, külmhooned, küte, laadijad või serverid. Nende järgi selgub, mida on mõistlik lisada ja mis järjekorras. Alustada võib ühest osast.
 
 Näiteid valikust
 Tehnilised andmed on tootjate andmelehtedelt ja tootelehtedelt.
@@ -4292,22 +4298,26 @@ SCOP, 35 °C
 Allikas: Mitsubishi Electric, Geodan brošüür (Scanoffice), loetud 9.11.2026
 
 Kõik soojuspumbad9
-Tootja ja mudel valitakse teie objekti tarbimise, liitumise ja ruumi järgi ning variante võrreldakse kirjalikus hinnangus samade numbritega.
+Tootja ja mudel valitakse teie objekti tarbimise, liitumise ja ruumi järgi.
 
 Meie partnerid
 
-Vastutajad nimeliselt.
-Igal projekti etapil on nimeline vastutaja ja numbrid on nende enda omad.
-SAMA Energia Oy · Sörnäisten Rantatie 33 C, 00500 Helsingi · registrikood (Y-tunnus) 3647683-6
-Meist
+Meeskond
+Teie energia kasvatab teie ettevõtet ja kogu piirkonda.
+Kui liitumine töötab ettevõtte enda huvides, jäävad raha ja otsustusõigus ettevõttesse. See annab piirkonna tööstusele ruumi kasvada ja uutele lahendustele koha, kus end tõestada. Selleks me SAMA Energia lõimegi.
+Meie lugu
 
 Madis MaastikmüügijuhtHinnang, kliendisuhe ja agregaator+358 44 965 4614
+
+Daniel Lammipersonali- ja projektijuhtProjektid, teenused ja personal
+
 Martin RautiotegevjuhtLepingud, partnerlused ja tarned+358 40 701 9099
+
 Viljar PetersellpaigaldusjuhtPaigalduse teostus ja kvaliteet objektil+358 40 635 3245
 
 Rasked küsimused, otsesed vastused.
 
-Kui teie küsimust siin pole, küsige otse. Vastame kirjalikult.
+Kui teie küsimust siin pole, küsige otse.
 
 Küsi tasuta hinnangut
 
@@ -4328,20 +4338,20 @@ Ei. Kõik kolm rahavoogu (reservitulu, võimsustasu, börsihind) töötavad ilma
 Päike ja salvesti koos
 
 Kas salvesti on ohutu ja milline on garantii?
-Tööstuslikud salvestid, mida pakume, on LFP-keemiaga, rakutaseme jälgimise ja temperatuurijuhtimisega ning välitingimustele mõeldud kapis. Tootjalt nõuame CE- ja transpordisertifikaate. SAMA vastutab projekti eest, tootja annab seadme garantii ja tootja nimi on kirjalikus hinnangus. Garantii- ja hooldustingimused ning see, kellele helistate, on samas dokumendis enne allkirja.
+Tööstuslikud salvestid, mida pakume, on LFP-keemiaga, rakutaseme jälgimise ja temperatuurijuhtimisega ning välitingimustele mõeldud kapis. Tootjalt nõuame CE- ja transpordisertifikaate. SAMA vastutab projekti eest, tootja annab seadme garantii ja tootja nimi on hinnangus. Garantii- ja hooldustingimused ning see, kellele helistate, on samas dokumendis enne allkirja.
 Nõuded seadmetele
 
 Kas reservituru tulu saab garanteerida?
-Garantii asemel saate mudeli. Kirjalikus hinnangus modelleeritakse reservitulu toodete kaupa tegelikest tunnihindadest nende tundide jaoks, mis teie enda tarbimisest vabaks jäävad, enne ja pärast agregaatori tasu. Tulevik näidatakse vahemikuna. Nii sünnib otsus teadlikult, teie enda numbrite põhjal.
+Garantii asemel saate mudeli. Hinnangus modelleeritakse reservitulu toodete kaupa tegelikest tunnihindadest nende tundide jaoks, mis teie enda tarbimisest vabaks jäävad, enne ja pärast agregaatori tasu. Tulevik näidatakse vahemikuna. Nii sünnib otsus teadlikult, teie enda numbrite põhjal.
 Kuidas reservihinnad kujunevad
 
 Alustame teie tarbimisandmetest.
 
-Kahe tööpäevaga pärast andmete saamist teate, kas ja kuidas salvesti end teie objektil ära tasub. Hinnang on kahe lehekülje pikkune, kirjalik ja kohustusteta:
+Kahe tööpäevaga pärast andmete saamist teate, kas ja kuidas salvesti end teie objektil ära tasub. Hinnang on tasuta ja näitab:
 
 Liitumine ja tarbimisprofiil teie tunnipõhistest andmetest
 Võimsuse jaotus enda tarbimise, arbitraaži ja reservituru vahel
-Modelleeritud reservitulu toodete kaupa allikatega
+Modelleeritud reservitulu toodete kaupa
 Võrguettevõtja seisukoht ja see, mida hinnang ei ütle
 
 Saadame juhise, kuidas anda ligipääs tunniandmetele. Kahe tööpäevaga pärast andmete saamist on kirjalik hinnang teil.
@@ -4835,7 +4845,7 @@ NanorailRalos · Rööbasteta kinnitussüsteem viilkatustele · valts-, klikkval
 FLAT25Ralos · Rööbasteta paigaldussüsteem lamekatustele · katuse koormus 5,5 kg/m² · Ralos Oy, lahenduste leht päikesejaamad, loetud 9.11.2026
 KinnitussüsteemidAeroCompact, Esdec, Nordic Sun, Orima Solar · Paneelide kinnitus katusele ja maale · lamekatused, viilkatused ja maaraam; tuletõrjelüliti Santon · Scanoffice, päikesepaneelide tootelehed, loetud 9.11.2026
 
-Tehnilised andmed on tootjate andmelehtedelt ja brošüüridelt. Paneelid, jaama suurus ja inverterid valitakse teie objekti tarbimise, katuse ja liitumise järgi ning variante võrreldakse kirjalikus hinnangus samade numbritega. Varutoide hõlmab valitud ahelaid, mis kavandatakse objektikülastusel.
+Tehnilised andmed on tootjate andmelehtedelt ja brošüüridelt. Paneelid, jaama suurus ja inverterid valitakse teie objekti tarbimise, katuse ja liitumise järgi. Varutoide hõlmab valitud ahelaid, mis kavandatakse objektikülastusel.
 
 Viis võimalust päikeseelektriks. Üks dimensioneerimise põhimõte.
 Lahendus valitakse selle järgi, mis kinnistul on: korras katus, uuendamist vajav katus, õu, parkla või juba olemasolev päikesejaam. Dimensioneerimine lähtub alati tarbimisest, et võimalikult suur osa toodangust läheks oma kasutusse.
@@ -4872,7 +4882,7 @@ Tootmise liitumine lepitakse võrguettevõtjaga kokku enne paigaldust ja ehitust
 
 Hinnang näitabenne kui midagi tellitakse
 
-Kirjalikus hinnangus on jaama suurus ja toodangu hinnang tunniti, omatarbe osa ja ülejääk, ostetud elektri vähenemine teie hindadega ja kõrval sama arvutus salvestiga. Iga arvu kõrval on allikas ja periood. Kui päikeseelekter teie objektil ära ei tasu, ütleb hinnang seda.
+Hinnangus on jaama suurus ja toodangu hinnang tunniti, omatarbe osa ja ülejääk, ostetud elektri vähenemine teie hindadega ja kõrval sama arvutus salvestiga. Kui päikeseelekter teie objektil ära ei tasu, ütleb hinnang seda.
 
 Katus, mis toodab.
 Katuse uuendamine on niikuinii suur investeering. Kui katus uuendatakse, teeb katusesse integreeritud päikesekatus kaks asja korraga: uue katuse ja jaama.
@@ -5334,7 +5344,7 @@ M-BackupAtmoce · Varutoite lülituskeskus · võrk 80 A, koormus 63 A, IP65 · 
 HiBattery 1920 ACHoymiles · Pistikupessa ühendatav aku suvilale ja rõdujaamale · 1,92 kWh, 800 VA, kuni 6 akut, IP66 · Ralos Oy, tooteleht Hoymiles HiBattery 1920 AC, loetud 9.11.2026
 OptiGrid™Avant Power · Mikrovõrk laadimisjaamadele ja kinnistutele · DC-võrk, energiasalvestid, laadimine ja OptiGrid Cloudi juhtimine, osad ka eraldi · Avant Power, OptiGrid™ leht, loetud 9.11.2026
 
-Tehnilised andmed on tootjate andmelehtedelt ja tootelehtedelt. Varutoide hõlmab valitud ahelaid, mis kavandatakse objektikülastusel. Tootja ja mudel valitakse teie objekti tarbimise, liitumise ja ruumi järgi ning variante võrreldakse kirjalikus hinnangus samade numbritega.
+Tehnilised andmed on tootjate andmelehtedelt ja tootelehtedelt. Varutoide hõlmab valitud ahelaid, mis kavandatakse objektikülastusel. Tootja ja mudel valitakse teie objekti tarbimise, liitumise ja ruumi järgi.
 
 Millest iga rahavoog sõltub
 Milline osa on teie objektil suurim, selgub tarbimisandmetest. Sellepärast algab kõik tasuta hinnangust.
@@ -5434,7 +5444,7 @@ Kas salvesti töötab varutoitena?
 Jah, kui süsteem on ehitatud saartalitluseks: inverter, eralduslüliti ja kriitiline ahel dimensioneeritakse selleks. Hinnangus ütleme, mida see teie objektil tähendab.
 
 Kas salvesti on ohutu ja milline on garantii?
-Tööstuslikud salvestid, mida pakume, on LFP-keemiaga, rakutaseme jälgimise ja temperatuurijuhtimisega ning välitingimustele mõeldud kapis. Tootjalt nõuame CE- ja transpordisertifikaate. SAMA vastutab projekti eest, tootja annab seadme garantii ja tootja nimi on kirjalikus hinnangus. Garantii- ja hooldustingimused ning see, kellele helistate, on samas dokumendis enne allkirja.
+Tööstuslikud salvestid, mida pakume, on LFP-keemiaga, rakutaseme jälgimise ja temperatuurijuhtimisega ning välitingimustele mõeldud kapis. Tootjalt nõuame CE- ja transpordisertifikaate. SAMA vastutab projekti eest, tootja annab seadme garantii ja tootja nimi on hinnangus. Garantii- ja hooldustingimused ning see, kellele helistate, on samas dokumendis enne allkirja.
 
 Mis on arvestitagune süsteem?
 See osa teie elektrisüsteemist, mis asub võrguettevõtja arvesti taga ja on teie oma: energiasalvesti, päikesepaneelid ja juhtimine, mis otsustab, millal tarbida, salvestada, müüa või hoida võimsust võrgule valmis. Inglise keeles behind-the-meter. Võrguettevõtja näeb ainult arvesti näitu. Mis selle taga toimub, otsustate teie.
@@ -5448,7 +5458,7 @@ Meie. Tehnilised tingimused ja võrguettevõtja seisukoht on kirjalikult käes e
 Neli reeglit, mille järgi hinnang valmib
 
 Kas rahastust on võimalik saada?
-Jah. Liisingrahastus on võimalik korraldada ja hinnangus näitame omafinantseeringu ja liisingu võrdlust samade numbrite pealt, et otsus oleks lihtne.
+Jah. Liisingrahastus on võimalik korraldada ja hinnangus näete omafinantseeringut ja liisingut kõrvuti.
 
 Viis mõistet, mida me kasutame
 Arvestitagune süsteem: salvesti, tootmine ja juhtimine teie liitumise taga, teie poolel arvestit. Mitmeturuteenus: agregaator müüb sama salvesti võimsust mitmel turul korraga (teie tarbimise optimeerimine, arbitraaž börsil, reservid Eleringile). Agregaator: ettevõte, kes koondab mitme objekti salvestid üheks pakkumiseks ja maksab tulu välja. Tasu reserveeritud võimsuse eest: salvesti teenib valmisolekust, kui ta on Eleringile kättesaadav, ka siis, kui teda ei aktiveerita. Arbitraaž: ostmine odaval tunnil, müümine või kasutamine kallil.
@@ -5464,7 +5474,7 @@ Avaleht›Laadimine
 
 Laadimine, mis mahub teie liitumisse.
 
-Kontorile mõni laadimispunkt, depoole kiirlaadijad: laadimine valitakse selle järgi, kui kaua autod seisavad ja kui palju liitumine annab. Kui liitumise võimsusest tipuks ei piisa, annab selle salvesti ning päikesevarikatus toodab elektrit samasse süsteemi. Laadimisjaamad on mitmelt tootjalt ja võrdlus tuleb kirjalikult samade numbritega.
+Kontorile mõni laadimispunkt, depoole kiirlaadijad: laadimine valitakse selle järgi, kui kaua autod seisavad ja kui palju liitumine annab. Kui liitumise võimsusest tipuks ei piisa, annab selle salvesti ning päikesevarikatus toodab elektrit samasse süsteemi. Laadimisjaamad on mitmelt tootjalt ja variandid näete kõrvuti.
 
 Küsi tasuta hinnangut Laadimisjaamad
 
@@ -5607,7 +5617,7 @@ Charge UpEasee · AC-laadimisjaam kodule · kuni 22 kW, IP54, IK10, OCPP 1.6J ·
 AmpIN SmartAmpIN · Type 2 laadimiskaabel · painduv −40 °C juures, üle 50 000 kasutuskorra, IEC 62196-2 · Scanoffice, tooteleht AmpIN Smart, loetud 9.11.2026
 LaadimispostScanoffice · Laadimispost kahele laadijale · värvitud tsingitud teras, tarnitakse kokkupanduna · Scanoffice, tooteleht Easee laadimisjaamad ja laadimispostid, loetud 9.11.2026
 
-Tehnilised andmed on tootjate andmelehtedelt. Laadimispunktide arv, võimsus ja koormuse juhtimine valitakse parkla, kasutuse ja liitumise järgi ning variante võrreldakse kirjalikus hinnangus samade numbritega.
+Tehnilised andmed on tootjate andmelehtedelt. Laadimispunktide arv, võimsus ja koormuse juhtimine valitakse parkla, kasutuse ja liitumise järgi.
 
 Laadimisjaam: salvesti võtab tipu.
 
@@ -5669,10 +5679,10 @@ Kes paigaldab ja hooldab?
 Paigaldust juhib meie paigaldusjuht, elektritööd ja kasutuselevõtu teeb registreeritud elektritööde partner. Tootja garantii kirjutatakse pakkumisse seadme kaupa ning garantii- ja hooldusküsimused käivad meie kaudu.
 
 Kas laadimise, salvesti ja päikeseelektri saab hankida koos?
-Saab ja siis dimensioneeritakse need samade tarbimisandmete põhjal. Hinnangus on need samade numbritega ning teie otsustate, mis järjekorras need ehitatakse.
+Saab ja siis dimensioneeritakse need samade tarbimisandmete põhjal. Hinnangus on need kõrvuti ja teie otsustate, mis järjekorras need ehitatakse.
 
 Rääkige parklast ja liitumisest. Arvutame laadimise.
-Hinnang on tasuta ja võrdlus tuleb kirjalikult.
+Hinnang on tasuta.
 
 Küsi tasuta hinnangut
 
@@ -5739,13 +5749,13 @@ Mida täielikumalt agregaator juhib, seda rohkem tulu. Kui agregaator juhib salv
 
 Strateegia tehakse teie huvides. Kui müüte oma päikeseelektrit, vajate salvestit oma tippude jaoks või varutoiteks, ehitatakse strateegia selle ümber. Agregaator optimeerib, aga teie tingimustel ja teie kasuks.
 
-Eestis hindame iga objekti personaalselt. Meie agregaatoripartner Soleron Energy töötab iga objektiga eraldi: aluseks on turu seis ja teie objekti arvud. Hinnangu teeme koos nendega teie salvesti võimsuse ja mahu järgi. Numbrid tulevad kirjalikus hinnangus toodete kaupa, mitte reklaamis. Soleroni enda avaldatud ülevaated turu kohta on avalikud ja me viitame neile.
+Eestis hindame iga objekti personaalselt. Meie agregaatoripartner Soleron Energy töötab iga objektiga eraldi: aluseks on turu seis ja teie objekti arvud. Hinnangu teeme koos nendega teie salvesti võimsuse ja mahu järgi. Numbrid tulevad hinnangus toodete kaupa, mitte reklaamis. Soleroni enda avaldatud ülevaated turu kohta on avalikud ja me viitame neile.
 
 Küsi tasuta hinnangut Kuidas Soleron Energy töötab
 
 Kuidas reservihinnad kujunevad.
 
-Hinnad kõiguvad. Reservi hind kujuneb turul iga päev. Turg, kuhu tuleb juurde pakkujaid, ei püsi paigal. Seepärast ei luba me numbrit, mida keegi ei tea. Meie hinnang põhineb sellel, mida Elering tegelikult hangib ja mis on tulemas. Tuleviku näitame vahemikuna, kirjalikult.
+Hinnad kõiguvad. Reservi hind kujuneb turul iga päev. Turg, kuhu tuleb juurde pakkujaid, ei püsi paigal. Seepärast ei luba me numbrit, mida keegi ei tea. Meie hinnang põhineb sellel, mida Elering tegelikult hangib ja mis on tulemas. Tuleviku näitame vahemikuna.
 
 Teie ei pea turgu jälgima. Agregaatori automaatne juhtimine viib salvesti iga tund kõige tasuvamasse reservi ja vahetab toodet, kui hinnad liiguvad. Teie saate tulemuse kohta aruande. See ongi kogu mõte: isejuhtiv salvesti.
 
@@ -5776,7 +5786,7 @@ Allikas: Elering, tasakaalustamisvõimsuse kulu · 2026
 VabadusEttevõte, kes suudab oma energiat salvestada ja ajastada, ei ole ühe tunni hinna meelevallas. Riik, kus selliseid ettevõtteid on tuhat, ei ole ühegi tarnija meelevallas. See on sama loogika kahes suurusjärgus ja see on põhjus, miks see töö on suurem kui üks seade ühe hoone kõrval.
 
 Vaatame, mida salvesti teie liitumise taga teeniks.
-Tasuta kirjalik hinnang teie tunniandmetest, kohustusteta.
+Tasuta hinnang teie tunniandmetest.
 
 Küsi tasuta hinnangut
 
@@ -5872,7 +5882,7 @@ Inverteri võimsus, aku maht, mõõtmine ja andmeside kontrollitakse reservitood
 SAMA + agregaator
 
 Leping agregaatoriga
-Lepitakse kokku juhtimise piirid, teie prioriteedid (tipud, varutoide, oma toodang), tulu jagamine ja raporteerimine. Tingimused on kirjalikus hinnangus enne allkirja.
+Lepitakse kokku juhtimise piirid, teie prioriteedid (tipud, varutoide, oma toodang), tulu jagamine ja raporteerimine. Tingimused on hinnangus enne allkirja.
 Teie + agregaator
 
 Eelkvalifitseerimine Eleringiga
@@ -5919,7 +5929,7 @@ Kui müüte oma päikeseelektrit või vajate salvestit oma tippude jaoks või va
 
 Küsimused, mis küsitakse enne lepingut.
 
-Vastused on samad kirjalikus hinnangus, teie objekti numbritega.
+Vastused on samad hinnangus, teie objekti numbritega.
 
 Küsi tasuta hinnangut
 
@@ -5930,7 +5940,7 @@ Kas salvestit saab samal ajal oma tarbeks kasutada?
 Jah. Juhtimisstrateegias lepitakse kokku prioriteet: tippude lõikamine, varutoide ja oma toodang enne, reserv ülejäänud mahuga. Mida rohkem mahtu agregaator juhtida saab, seda rohkem reservitulu tekib. See on tasakaal, mis arvutatakse hinnangus lahti.
 
 Kuidas agregaator oma tasu saab?
-Tasu lepitakse kokku agregaatorilepingus ja kirjalikus hinnangus on see eraldi real, mitte tuluprognoosi sisse peidetud. Te näete reservitulu enne tasu, mida agregaator võtab ja mis teile jääb.
+Tasu lepitakse kokku agregaatorilepingus ja hinnangus on see eraldi real, mitte tuluprognoosi sisse peidetud. Te näete reservitulu enne tasu, mida agregaator võtab ja mis teile jääb.
 
 Mis saab, kui tahame hiljem agregaatorit vahetada?
 Salvesti ja liitumine on teie. Lepingu kestus ja ülesütlemise tingimused vaadatakse läbi enne allkirja ja kirjutatakse hinnangusse, et te teaksite ette, millega ja kui kauaks te end seote.
@@ -5944,11 +5954,11 @@ Küsi tasuta hinnangut Tagasi reservituru juurde
 
 Avaleht›Teenused
 
-Kirjalikust hinnangust valmis süsteemini.
+Hinnangust valmis süsteemini.
 
-Iga tellimus algab samast kohast: tasuta kirjalikust hinnangust. Siin on kirjas, mida iga samm sisaldab, mida te selleks annate ja mis edasi saab.
+Iga tellimus algab samast kohast: tasuta hinnangust. Siin on kirjas, mida iga samm sisaldab, mida te selleks annate ja mis edasi saab.
 
-2 tööpäevaandmete saamisest kirjaliku hinnanguni: te teate, kas ja kuidas edasi minna
+2 tööpäevaandmete saamisest hinnanguni: te teate, kas ja kuidas edasi minna
 
 1 kontaktkogu projekti vältel, hinnangust käivitamise ja seireni
 
@@ -5961,7 +5971,7 @@ TasutaHinnang
 Igale ettevõttele, kellel on oma elektriliitumine, ka siis, kui pakkumine on juba käes.
 
 Mida sisaldab
-Kaks lehekülge: liitumine ja tarbimisprofiil, võimsuse jaotus enda tarbimise, arbitraaži ja reservituru vahel, modelleeritud reservitulu toodete kaupa allikatega, võrguettevõtja seisukoht ja see, mida hinnang ei ütle.
+Kaks lehekülge: liitumine ja tarbimisprofiil, võimsuse jaotus enda tarbimise, arbitraaži ja reservituru vahel, modelleeritud reservitulu toodete kaupa, võrguettevõtja seisukoht ja see, mida hinnang ei ütle.
 
 Mida te annate
 Oma tunnipõhised tarbimisandmed (CSV Eleringi kliendiportaalist või teie võrguettevõtjalt, juhendame), ühe elektriarve ja peakilbi skeemi.
@@ -6013,7 +6023,7 @@ Kuidas see käib ja mis millal maksab.
 Kedagi ei saadeta kuhugi enne, kui andmed on käes. Kaks esimest sammu on tasuta, objektikülastus arvestatakse lepingus maha, projekteerimine ja paigaldus käivad lepingu järgi.
 
 01Tasuta hinnang
-Te annate ligipääsu oma tunnipõhistele tarbimisandmetele (Eleringi kliendiportaalist või teie võrguettevõtjalt), ühe arve ja peakilbi skeemi; meie kirjutame hinnangu: liitumine, tarbimisprofiil, võimsuse jaotus, modelleeritud reservitulu toodete kaupa allikatega.
+Te annate ligipääsu oma tunnipõhistele tarbimisandmetele (Eleringi kliendiportaalist või teie võrguettevõtjalt), ühe arve ja peakilbi skeemi; meie kirjutame hinnangu: liitumine, tarbimisprofiil, võimsuse jaotus, modelleeritud reservitulu toodete kaupa.
 Tasuta · teie aeg umbes 20 minutit
 
 02Eelkontroll
@@ -6032,14 +6042,14 @@ Otsus jääb teile
 Projekteerimine, võrguettevõtja tehnilised tingimused, paigaldus, kontrollid ja käivitamine; agregaator liidab salvesti mitmeturuteenusega ja meie jälgime, et süsteem teeks seda, mida hinnang näitas.
 Lepingu järgi · ühe kontakti kaudu
 
-Esimene samm ei kohusta millekski. Andmed ja arve teilt, kirjalik hinnang meilt kahe tööpäevaga pärast andmete saamist.
+Esimene samm ei kohusta millekski. Andmed ja arve teilt, hinnang meilt.
 
 Küsi tasuta hinnangut
 
 Neli reeglit, mille järgi iga hinnang valmib.
 Need on samad igal objektil, väikesest suureni.
 
-Iga arv kirjalikult, koos allikaga
+Arvud, mida saate kontrollida
 Hinnangus pole ühtegi numbrit, mille päritolu te ei saaks ise üle kontrollida. Kui midagi on eeldus, on see eeldusena märgitud.
 
 Reservitulu analüüsitult, mitte arvatult
@@ -6052,7 +6062,7 @@ Juhime projekti algusest lõpuni
 Seadmed valime teie objekti järgi, koostöös maaletoojatega. Paigaldus, load, dokumentatsioon ja ülevaade käivad ühe kontakti kaudu.
 
 Esimene samm on tasuta.
-Küsimustik ja tarbimisandmed teilt, kirjalik hinnang meilt kahe tööpäevaga pärast andmete saamist.
+Küsimustik ja tarbimisandmed teilt, hinnang meilt.
 
 Küsi tasuta hinnangut
 
@@ -6062,7 +6072,7 @@ Avaleht›Partnerid ja tooted
 
 Mitu tootjat. Üks pakkumine teie objekti järgi.
 
-Tunneme turgu: tootjaid, maaletoojaid, agregaatoreid ja hinnataset. Meil on mitu seadmetarnijat ja nende kaudu pakume energiasalvesteid teisaldatavast seadmest konteinerini, laadimisjaamu ja mikrovõrke, päikeseelektrit, soojuspumpasid ja paigaldust. Paneme pakkumise kokku teie objekti tarbimise, liitumise ja eesmärkide järgi, valime tarnijate valikust kõige sobivama seadme ja võrdleme variante samade numbritega.
+Tunneme turgu: tootjaid, maaletoojaid, agregaatoreid ja hinnataset. Meil on mitu seadmetarnijat ja nende kaudu pakume energiasalvesteid teisaldatavast seadmest konteinerini, laadimisjaamu ja mikrovõrke, päikeseelektrit, soojuspumpasid ja paigaldust. Paneme pakkumise kokku teie objekti tarbimise, liitumise ja eesmärkide järgi, valime tarnijate valikust kõige sobivama seadme ja paneme variandid kõrvuti.
 
 Küsi tasuta hinnangut Kogu valik
 
@@ -6081,7 +6091,7 @@ Soleron Energy · ei · ei · ei · ei · Agregaator ja EMS
 SAMA dimensioneerib, võrdleb ja juhib projekti igas valdkonnas. Paigaldusjuht juhib objekti ning elektritööd teeb registreeritud elektritööde partner.
 
 Energiasalvestid ja mikrovõrgud
-Kapist konteinerini ja laadimisjaama mikrovõrguni. Valime mudeli objekti võimsuse, energia, ruumi ja kasutuse järgi ning variante võrreldakse pakkumises samade numbritega.
+Kapist konteinerini ja laadimisjaama mikrovõrguni. Valime mudeli objekti võimsuse, energia, ruumi ja kasutuse järgi.
 Mudelid ja tehnilised andmed
 
 Ralos Oy
@@ -7147,11 +7157,11 @@ LEOFlowair · Ringlusõhuseadmed hallidele · lae- või seinapaigaldus, termosta
 Paagid ja boileridGalmet ja Scanoffice · Puhverpaagid ja tarbeveeboilerid soojuspumpadele · puhverpaagid 100–1 500 l, tarbeveeboilerid 193–657 l · Scanoffice, tooteleht puhver- ja tarbeveeboilerid, loetud 9.11.2026
 LossnayMitsubishi Electric ja Mobair · Soojustagastusega ventilatsiooniseade · ka Mobairi asendusõhu ventiilid · Scanoffice, ventilatsiooniseadmete tooteleht, loetud 9.11.2026
 
-Tehnilised andmed on tootjate andmelehtedelt, brošüüridelt ja tootelehtedelt. Tootja ja mudel valitakse teie objekti tarbimise, liitumise ja ruumi järgi ning variante võrreldakse kirjalikus hinnangus samade numbritega. Väikeobjektide ja kodude tooted leiate eraldi filtri alt.
+Tehnilised andmed on tootjate andmelehtedelt, brošüüridelt ja tootelehtedelt. Tootja ja mudel valitakse teie objekti tarbimise, liitumise ja ruumi järgi. Väikeobjektide ja kodude tooted leiate eraldi filtri alt.
 
 Nii paneme pakkumise kokku.
 
-Võrdlus on meie töö. Saate valmis võrdluse samade numbritega ja põhjenduse, miks soovitame just seda varianti.
+Võrdlus on meie töö. Saate valmis võrdluse ja põhjenduse, miks soovitame just seda varianti.
 
 01Kõigepealt vajadus
 Tunnipõhine tarbimine, liitumine, ruum ja eesmärgid. Hinnang näitab, mida objekt vajab: salvesti suurust, laadimist, päikeseelektrit või varutoidet.
@@ -7161,8 +7171,8 @@ Tasuta hinnang
 Valime valikust objekti võimsusele, ruumile ja kasutusele sobivad mudelid ning küsime ajakohased hinnad ja tarneajad.
 Mitu tootjat
 
-03Võrdlus samade numbritega
-Seade, paigaldus, garantii, sobivus reserviturule ja tarneaeg kõrvuti kirjalikus hinnangus.
+03Variandid kõrvuti
+Seade, paigaldus, garantii, sobivus reserviturule ja tarneaeg kõrvuti hinnangus.
 Kirjalik hinnang
 
 04Üks vastutaja
@@ -7176,10 +7186,10 @@ Küsi tasuta hinnangut
 Küsimused valiku kohta.
 
 Miks pakute mitut kaubamärki?
-Sest objektid on erinevad: liitumine, tarbimine, ruum ja eesmärgid. Laia valiku toel paneme pakkumise kokku objekti vajaduse järgi. Võrdlus samade numbritega on kirjalikus hinnangus.
+Sest objektid on erinevad: liitumine, tarbimine, ruum ja eesmärgid. Laia valiku toel paneme pakkumise kokku objekti vajaduse järgi. Variandid näete hinnangus kõrvuti.
 
 Kas saame küsida kindlat tootjat või mudelit?
-Saate. Arvutame teie soovitud mudeli samade numbritega nagu teised variandid ja hinnangust on erinevused näha.
+Saate. Arvutame teie soovitud mudeli teiste variantide kõrvale ja hinnangust on erinevused näha.
 
 Kes vastutab garantii ja hoolduse eest?
 Tootja garantii kehtib maaletooja või tootja kaudu ning tingimused kirjutatakse pakkumisse seadme kaupa. Garantii- ja hooldusküsimused käivad meie kaudu: teil on üks kontaktisik.
@@ -7195,7 +7205,7 @@ Meie seadmenõuded on avalikud. Kui teie seade vastab neile, kirjutage aadressil
 Meie seadmenõuded
 
 Rääkige meile oma objektist. Paneme variandid kokku.
-Hinnang on tasuta ja võrdlus tuleb kirjalikult.
+Hinnang on tasuta.
 
 Küsi tasuta hinnangut
 
@@ -7205,74 +7215,58 @@ Avaleht›Meist
 
 Ühine võrk, iseseisev energia.
 
-SAMA Energia projekteerib ja ehitab ettevõtetele elektriliitumise taha energiasüsteeme: energiasalvesti, päikeseelektri, laadimise ja juhtimise. Valime seadmed mitmelt tootjalt, ühendame süsteemi agregaatori kaudu reservituruga ja kanname projekti eest ühte vastutust. Teenindame Eestit ja Soomet.
+SAMA Energia projekteerib ja ehitab ettevõtetele elektriliitumise taha energiasüsteeme: energiasalvesti, päikeseelektri, laadimise ja juhtimise. Valime seadmed mitmelt tootjalt, ühendame süsteemi agregaatori kaudu reservituruga ja vastutame kogu projekti eest. Teenindame Eestit ja Soomet.
 
-EPChinnang, projekteerimine, hange, paigaldus ja liitumine ühe vastutaja käes
+Meie lugu
 
-EE + FIüks meeskond kahel turul, Eleringi ja Fingridi reeglites, mõlemas keeles
-
-2 tööpäevakirjalik hinnang pärast andmete saamist, tasuta ja kohustusteta
-
-Miks SAMA on olemas.
-
-Tunneme turgu ja paneme lahenduse kokku kliendi vajaduse järgi. Meie eesmärk on olla ettevõtete terviklik partner energiaturul.
-
-Ühine võrk. Jagame sama elektrivõrku ja sama sagedust. Kui ettevõtte liitumine paindub siis, kui võrk seda vajab, toetab see kogu süsteemi ning reserviturg maksab selle paindlikkuse eest. Iseseisvus sünnib osalemisest: oma tootmine, oma salvesti ja oma otsustusõigus ühise võrgu sees. Ühise võrgu kaart näitab, kuidas Eesti ja Soome võrgud, tarbimine ja salvestid arenevad.
-
-Turg muutub. Alates 2025. aasta veebruarist hoiab Eesti oma võrgu sagedust ise ja Elering ostab reserve iga päev; alates 2026 maksavad reservide eest kõik tarbijad. Alates 1.1.2026 arvestatakse elektrituruseaduse muudatuse järgi salvesti võrgutasu kalendrikuu netotarbimiselt. Iga selline muutus muudab seda, mida üks liitumine väärt on.
-
-Allikad: Elering, tasakaalustamisvõimsuse kulu · 2026; Elering, hinnakiri ja tüüptingimused · ELTS § 71 lg 10¹, salvestusperiood on kalendrikuu; Kliimaministeerium · 11.09.2024. Täpsemalt Reserviturg-lehel.
-
-Teave enne, otsus teie. Hästi informeeritud klient teeb endale parimad otsused. Seepärast on igal numbril allikas ja kuupäev, variandid on kõrvuti samade numbritega ja otsus jääb teile.
-
-Mida taotleme. Et ettevõtte oma liitumine oleks teeniv vara, mitte pelgalt kuluartikkel. Et otsus selle üle tehtaks oma numbrite pealt.
-
-Kuidas me töötame.
-
-Kuus tava, mis kehtivad igas projektis esimesest kontaktist kasutuselevõtuni.
-
-Kirjalik hinnang kahe tööpäevaga
-Tasuta hinnang lõpeb kirjaliku hinnanguga kahe tööpäeva jooksul pärast andmete saamist. See ütleb, kas süsteem tasub end teie objektil ära, kui suur see peaks olema ja millest tulu koosneb.
-
-Iga number koos allikaga
-Hinnad, tulud ja tehnilised väärtused on hinnangus koos allika ja kuupäevaga. Reservitulu modelleeritakse tegelikest tunnihindadest ja tulevikku näidatakse vahemikuna.
-
-Tootjatest sõltumatu
-Valime seadmed mitmelt tootjalt objekti järgi ja võrdleme neid samade numbritega. Iga energiasalvesti läbib meie avalikud seadmenõuded.
-
-Agregaator objekti järgi
-Valime agregaatori teie objekti järgi ja ehitame ühenduse. Agregaator juhib salvestit reserviturul.
-
-Üks vastutus, üks kontaktisik
-Projektijuhtimine on meie käes: tarne, paigaldus, võrguettevõtja taotlused ja agregaatorileping. Paigaldust juhib meie paigaldusjuht, elektritööd teeb registreeritud elektritööde partner.
-
-Kaks turgu, neli keelt
-Eestis Eleringi ja Soomes Fingridi reeglite järgi. Hinnang, load ja lepingud eesti, soome, inglise või rootsi keeles.
-
-Kes mille eest vastutab.
-
-Igal projekti etapil on nimeline vastutaja ja te saate nendega otse ühendust. Numbrid on nende enda omad, mitte keskjaama omad.
+Kontroll oma energia üle teeb ettevõtte iseseisvaks ja piirkonna tugevaks. Selle nimel me koos töötamegi.
 
 Madis Maastik
 Müügijuht
-Vastutab hinnangu, kliendisuhete ja agregaatoripartnerluste eest. Kogu suhtlus enne allkirja käib tema kaudu.
-Taust: taastuvenergia müügis alates 2014. aastast, algul Austraalias, seejärel Soomes ja Eestis: päikeseelektri lahendused kodudele ja ettevõtetele, viimastel aastatel tööstuslikud energiasalvestid, energiajuhtimine ja reserviturg.
+
+Taastuvenergia müügis aastast 2014. Aastast 2023 on ta otsinud, kuidas hübriidjaamad ja parem juhtimine annaksid kliendile rohkem. Aastast 2024 teeb ta ettevõtete lahendusi ja energiasalvesteid.
 madis.maastik@samaenergia.fi
 +358 44 965 4614
 
+Daniel Lammi
+Personali- ja projektijuht
+
+Süsteemiteaduse ja kommunikatsiooni taust. Martini sõber, kellega ta on aastaid koos projekte juhtinud. Ühendab inimesed, teenused ja ajakava üheks projektiks.
+
 Martin Rautio
 Tegevjuht
-Vastutab ettevõtte suuna ja tegevuse planeerimise, partnerluste, lepingute ja finantseerimislahenduste eest ning selle eest, et iga tarne liigub kokkulepitud järjekorras.
+
+Panganduse ja rahanduse taust. Ehitab süsteeme, näeb seoseid ja otsib lahendusi, mis töötavad kulutõhusalt ja kõigi osapoolte kasuks.
 martin.rautio@samaenergia.fi
 +358 40 701 9099
 
 Viljar Petersell
 Paigaldusjuht
-Vastutab paigalduse teostuse ja kvaliteedi eest objektil: paigaldus töötab ja jätab kinnistule ka esteetilise väärtuse.
-Taust: plekk-katused ja päikesesüsteemid; üle kuue aasta päikesesüsteemide ehitamist äri- ja eraobjektidel katusele, maale ja katusesse integreerituna.
+
+Ehitanud päikesesüsteeme üle kuue aasta. Madisega töötab ta koos aastast 2023, kui nad müüsid ja paigaldasid päikesekatuseid ja päikesepaneele. Objektil vastutab ta paigalduse ja selle kvaliteedi eest.
 +358 40 635 3245
 
+Sama võrk, sama sagedus, sama energia.
+
+Kuidas see kooslus tekkis
+Igaüks meist jõudis energiani oma teed pidi: müügi, ehitamise, rahanduse ja süsteemide kaudu. Meid ühendab see, kuidas me võrku näeme. Seal jagavad kõik sama sagedust ja hoiavad seda koos tasakaalus, aga otsus oma energia üle kuulub omanikule. Sama on eesti ja soome keeles sama sõna ja see on ka meie nimes. Iseseisvus sünnib osalemisest: oma tootmine, oma salvesti ja oma otsustusõigus ühise võrgu sees.
+
+Mida see teile tähendab
+Teie lahenduse juures on algusest peale kõik neli: turu tundja, ehitaja, rahanduse inimene ja projektijuht. Lahendus sünnib teie vajadusest ja teil on üks kontaktisik esimesest kõnest töötava süsteemini. Meile on auasi, et see tee oleks teile läbipaistev, sujuv ja etteaimatav. Meie eesmärk on olla ettevõtete terviklik partner energiaturul, et nende oma liitumine oleks teeniv vara, mitte pelgalt kuluartikkel.
+
 Värbame müügi- ja paigaldusspetsialiste Eestis ja Soomes. Kirjutage aadressile info@samaenergia.fi.
+
+Miks praegu
+
+Hajutatud võrk on tänane otsus, mitte tuleviku oma. Tööstus elektrifitseerub, maailm on ebakindel ja paindlikkust on vaja üha rohkem.
+
+Turg muutub. Alates 2025. aasta veebruarist hoiab Eesti oma võrgu sagedust ise ja Elering ostab reserve iga päev; alates 2026. aastast maksavad reservide eest kõik tarbijad. Alates 1.1.2026 arvestatakse elektrituruseaduse muudatuse järgi salvesti võrgutasu kalendrikuu netotarbimiselt. Iga selline muutus mõjutab teie liitumise väärtust.
+
+Allikad: Elering, tasakaalustamisvõimsuse kulu · 2026; Elering, hinnakiri ja tüüptingimused · ELTS § 71 lg 10¹, salvestusperiood on kalendrikuu; Kliimaministeerium · 11.09.2024. Täpsemalt Reserviturg-lehel.
+
+Teave enne, otsus teie. Hästi informeeritud klient teeb endale parimad otsused. Seepärast näitame teile kogu pilti: mis turul toimub, millised on teie variandid ja mida igaüks neist annab. Otsus jääb teile.
+
+Ühise võrgu kaart näitab, kuidas Eesti ja Soome võrgud, tarbimine ja salvestid arenevad.
 
 Võrgustik teie projekti taga.
 
@@ -7301,7 +7295,7 @@ Elektritööde partnervalitakse objekti asukoha järgi, teeb elektritööd ja k�
 
 Kogu valik piltide ja andmelehe andmetega
 
-Rahastus. Liisingrahastus on võimalik korraldada ärirahastajate kaudu. Rahastaja ja tingimused valitakse objekti ja ostja järgi ning omakapitali ja liisingu võrdlus on hinnangus samade numbrite pealt.
+Rahastus. Liisingrahastus on võimalik korraldada ärirahastajate kaudu. Rahastaja ja tingimused valitakse objekti ja ostja järgi ning hinnangus näete omakapitali ja liisingut kõrvuti.
 
 Ettevõte paberil.
 
@@ -7633,7 +7627,7 @@ Kes maksab: 3,73 €/MWh igal arvel 2026; raha reservide pakkujatele (Elering, 2
 Reservide vajadus: mFRR üles 604 → 754 MW, alla 691 → 991 MW (2026 → 2035) (Elering, AST, Litgrid, 29.7.2025)
 Tiputarbimine: rekord 1 723 MW 5.2.2026 (Elering, arengukava 2026–2035, 9.7.2026)
 
-Tasuta kirjalik hinnang näitab, mida teie liitumine suudab: võimsustasu, börsihind ja modelleeritud reservitulu toodete kaupa.
+Tasuta hinnang näitab, mida teie liitumine suudab: võimsustasu, börsihind ja modelleeritud reservitulu toodete kaupa.
 
 Kasuta minu asukohtavõi vali koht kaardilObjekti aadressOtsi
 Aadressiotsing käib meie serveri kaudu Maa- ja Ruumiametisse või Soome Maanmittauslaitosesse ja päikesetoodang EL-i PVGIS-teenusest. Asukohta me ei salvesta; vormi läheb see ainult siis, kui te selle ise sinna viite.
@@ -7742,11 +7736,11 @@ Avaleht›Kontakt
 
 Alustame teie tarbimisandmetest.
 
-Kirjalik hinnang kahe tööpäevaga pärast andmete saamist näitab, kas ja kuidas salvesti end teie objektil ära tasub. Hinnang on kaks lehekülge ja kohustusteta:
+Hinnang näitab, kas ja kuidas salvesti end teie objektil ära tasub. Selles on:
 
 Liitumine ja tarbimisprofiil teie tunnipõhistest andmetest
 Võimsuse jaotus enda tarbimise, arbitraaži ja reservituru vahel
-Modelleeritud reservitulu toodete kaupa allikatega
+Modelleeritud reservitulu toodete kaupa
 Võrguettevõtja seisukoht ja see, mida hinnang ei ütle
 
 Teie annate: oma tunnipõhised tarbimisandmed (CSV Eleringi kliendiportaalist või teie võrguettevõtjalt, juhendame), ühe elektriarve ja peakilbi skeemi.
@@ -7790,18 +7784,21 @@ Kontaktid
 
 Madis Maastik
 Müügijuht
+
 Hinnangud, agregaatorid, kliendisuhted
 madis.maastik@samaenergia.fi
 +358 44 965 4614
 
 Martin Rautio
 Tegevjuht
+
 Suund, partnerlused, lepingud ja rahastus
 martin.rautio@samaenergia.fi
 +358 40 701 9099
 
 Viljar Petersell
 Paigaldusjuht
+
 Paigaldus, objekt, teostus ja kvaliteet
 +358 40 635 3245
 

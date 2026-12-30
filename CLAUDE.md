@@ -858,3 +858,26 @@ tai tuotekatalogit. Tehty omaan haaraan vertailtavaksi draftin rinnalla (Netlify
 - AVOIN (perustajat): natiivitarkistus muutetuille lauseille (FI Martin, ET Madis); kohdekäynnin hinta ("Maksullinen, hyvitetään sopimuksessa")
   suhteessa tammikuun tarjouksiin; asennuskumppanin nimi; aggregaattorin nimi Suomen sivustolla.
 - Main vain Madiksen OK:lla.
+
+## v63–v71 — tiimikuvat, tarina, Wattwise ja lyhyemmät tekstit (Madis 30.12.2026)
+
+- Lähde: Madiksen esikatselutiedostot `samaenergia-{fi,et}-v71-2026-12-30.standalone.html` (haara v71-taustad tehtiin toisessa
+  keskustelussa, git-paketti ei saapunut). Tiedostot purettu lähteiksi build-standalone.py:n käänteisellä muunnoksella ja sivut
+  yhdistetty v62-lähteisiin (v71 rakentui haaran v62-lubadused päälle, joten v62 on mukana). Tarkistus: näistä lähteistä rakennettu
+  esikatselu on normalisoituna identtinen molempien tiedostojen kanssa.
+- Tiimi: neljä henkilöä studiokuvin (`assets/tiimi/<nimi>-{260,520}.webp`): Madis Maastik, Daniel Lammi (henkilöstö- ja
+  projektipäällikkö / personali- ja projektijuht), Martin Rautio, Viljar Petersell. Etusivulla tumma osio `.k-team` / `.k-ini`
+  (Tiimi / Meeskond → Tarinamme / Meie lugu). Meistä/Meist: tumma osio #tarina / #lugu (tiimi, yhtyvä linja, "Miten tämä tiimi
+  syntyi" / "Kuidas see kooslus tekkis", "Mitä se teille tarkoittaa"), sitten Miksi nyt / Miks praegu. Yhteystiedot/Kontakt: kortit kuvin.
+- Yhtyvä linja: etusivun `.liin` (aurinkosähkö, energiavarasto, omat laitteet, lataus, lämpöpumppu → yksi järjestelmä) ja sama
+  aihe Meistä-sivulla `.lugu-j`. Animaatio pysähtyy, kun prefers-reduced-motion on päällä.
+- Asennuskumppani Suomessa on Wattwise Oy (kumppanisivu #wattwise, logorivi, matriisi, Meistä-ruudukko; vain FI). JSM pois
+  sivustolta; data jää `build_kumppanit.py`:hyn ilman ryhmää. Wattwisen luvut ovat yrityksen omalta sivulta (luettu 30.12.2026).
+- Tekstit: "kirjallinen", "samoilla luvuilla" ja lupauksen toisto pois useista kohdista (arvio, vaihtoehdot rinnakkain); etusivun
+  kuvaus uusi. Muiden sivujen meta-kuvaukset eivät näkyneet esikatselussa, joten ne ovat ennallaan.
+- Kartta (scene.js, scene-et.js): tarra ei katkea reunaan eikä peitä kohteen merkkiä; tasokuvat `kk-*` uusittu.
+- Generaattorit (build_tuotteet.py, build_kumppanit.py, kaart/build_page.py) tuottavat uuden sisällön; llms.txt päivitetty.
+- build-pages.mjs: `REVIEW_BASE` (oletus origin/main). Julkaisukäännös `REVIEW_BASE=HEAD node scripts/build-pages.mjs`, kun lähteet
+  on commitattu → tyhjä review.json, jolloin vanhat tekstit eivät jää julkiseen tiedostoon.
+- Julkaistu mainiin Madiksen päätöksellä 30.12.2026. AVOIN: natiivitarkistus (FI Martin, ET Madis); kunkin tiimiläisen oma suostumus
+  kuvaansa (kuva poistetaan heti pyynnöstä).

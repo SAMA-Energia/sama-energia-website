@@ -592,14 +592,18 @@ function commentOnlyLines(text) {
   return set;
 }
 
+/* Vertailukohta: oletus origin/main. Julkaisukäännös REVIEW_BASE=HEAD (lähteet commitattu) → tyhjä manifesti,
+   sama kuin mainissa: vanhat tekstit eivät jää julkiseen tiedostoon (v71, 30.12.2026). */
+const REVIEW_BASE = process.env.REVIEW_BASE || 'origin/main';
+
 function buildReviewManifest(langData) {
   const manifest = { changes: [] };
   const tmp = mkdtempSync(join(tmpdir(), 'sama-review-'));
   try {
     for (const { lang, source, pageMeta } of langData) {
       const L = LANGS[lang];
-      const baseR = git(['show', `origin/main:${L.src}`]);
-      if (baseR.status !== 0) throw new Error(`origin/main-vertailukohtaa ei löytynyt (${L.src})`);
+      const baseR = git(['show', `${REVIEW_BASE}:${L.src}`]);
+      if (baseR.status !== 0) throw new Error(`${REVIEW_BASE}-vertailukohtaa ei löytynyt (${L.src})`);
       const baseText = baseR.stdout;
       const curText = normalizeCurrent(source.full);
       const hunks = diffHunks(baseText, curText, tmp, lang);

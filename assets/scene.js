@@ -1826,7 +1826,7 @@ class Component extends DCLogic {
     const FONT = '600 11px "IBM Plex Sans", sans-serif', FONTS = '500 10px "IBM Plex Sans", sans-serif';
     /* 04.11.2026: tunnisteet jonoon ja piirto lopuksi tärkeysjärjestyksessä (kohde > valittu kerros > pohjakerros);
        päällekkäinen alemman tärkeyden tunniste jätetään pois, kuten tasokuvissa (puhelimella Fenno-Skan vs. varastoalue). */
-    const LQ = []; let LP = 0;
+    const LQ = []; let LP = 0, SB = null;   /* SB = kohteen merkki: mikään tarra ei peitä sitä */
     const label = (x, y, txt, opt) => { LQ.push([x, y, String(txt).replace(/\s*\n\s*/g, ' · '), opt || {}, g.globalAlpha, LP]); };   /* yksirivinen tarra: rivinvaihto → " · " (EstLink 1 · 350 MW · 2006) */
     const drawLabel = (x, y, txt, opt) => {
       opt = opt || {};
@@ -1948,7 +1948,7 @@ class Component extends DCLogic {
           } else if (k === 'label') {
             if (!showLab(pin.p)) continue;
             const s = PL(pin.p); g.globalAlpha = aa * ctyA(pin.p);
-            label(s[0], s[1], pin.t[lang], { align: 'center', color: pin.green ? '#5BD08D' : (pin.dim ? '#A39C8E' : '#F3EEE1') });
+            label(s[0], s[1], pin.t[lang], { align: 'center', color: pin.dim ? '#A39C8E' : '#F3EEE1' });
             pins.push({ p: s, t: pin.t[lang], s: inLang(pin.s) }); g.globalAlpha = 1;
           } else if (k === 'ring') {
             const s = PL(pin.p); const ca = ctyA(pin.p); g.globalAlpha = aa * ca;
@@ -2028,9 +2028,9 @@ class Component extends DCLogic {
       const s = P(site); g.globalAlpha = al('site');
       for (let k = 0; k < 3; k++) { const ph = (time * 0.35 + k / 3) % 1; g.strokeStyle = 'rgba(212,181,116,' + ((1 - ph) * 0.6).toFixed(3) + ')'; g.lineWidth = 1; g.beginPath(); g.arc(s[0], s[1], 8 + ph * 60, 0, Math.PI * 2); g.stroke(); }
       g.fillStyle = '#F3EEE1'; g.beginPath(); g.arc(s[0], s[1], 5, 0, Math.PI * 2); g.fill();
-      LP = 100;
+      LP = 100; if (g.globalAlpha > 0.05) SB = [s[0] - 10, s[1] - 10, s[0] + 10, s[1] + 10];
       const siteL = kd ? kd.layers[kd.layers.length - 1].name[lang] : '';
-      const SF = '600 13px "IBM Plex Sans", sans-serif', sub = lang === 'et' ? 'SALVESTI · PÄIKE · JUHTIMINE' : 'SÄHKÖVARASTO · AURINKO · OHJAUS';
+      const SF = '600 13px "IBM Plex Sans", sans-serif', sub = lang === 'et' ? 'salvesti · päike · juhtimine' : 'energiavarasto · aurinko · ohjaus';
       g.font = SF; const sw1 = g.measureText(siteL).width; g.font = FONT; const sww = Math.max(sw1, g.measureText(sub).width) + 12;
       if (s[0] + 22 + sww < w - 4) { label(s[0] + 22, s[1] - 6, siteL, { font: SF }); label(s[0] + 22, s[1] + 12, sub, { color: '#A39C8E' }); }
       else if (s[0] - 22 - sww > 4) { label(s[0] - 22, s[1] - 6, siteL, { font: SF, align: 'right' }); label(s[0] - 22, s[1] + 12, sub, { color: '#A39C8E', align: 'right' }); }
@@ -2038,10 +2038,18 @@ class Component extends DCLogic {
       g.globalAlpha = 1;
     }
     LQ.sort((a, b) => b[5] - a[5]);
-    const LB = [];
+    const LB = SB ? [SB] : [];
     for (const q of LQ) {
       const opt = q[3]; g.font = opt.font || FONT;
-      const tw = g.measureText(q[2]).width, al0 = opt.align || 'left';
+      let tw = g.measureText(q[2]).width; const al0 = opt.align || 'left';
+      /* 30.12.2026: tarra ei katkea kartan reunaan (puhelin 390 px: "Helios Nordic Energy · Lapinlahti · 5…"). Merkin tarra lyhenee
+         (paikkakunta pois), kääntyy merkin vasemmalle puolelle tai jää pois; keskitetty tarra siirtyy sisäänpäin. */
+      if (al0 === 'center') q[0] = Math.max(tw / 2 + 8, Math.min(w - tw / 2 - 8, q[0]));
+      else if (al0 === 'left' && q[0] + tw > w - 6) {
+        const osat = q[2].split(' · ');
+        if (osat.length > 2) { q[2] = osat[0] + ' · ' + osat[osat.length - 1]; tw = g.measureText(q[2]).width; }
+        if (q[0] + tw > w - 6) { q[0] -= 20 + tw; if (q[0] < 6) continue; }
+      }
       const bx = al0 === 'center' ? q[0] - tw / 2 - 5 : (al0 === 'right' ? q[0] - tw - 5 : q[0] - 5);
       const bb = [bx - 1, q[1] - 9, bx + tw + 11, q[1] + 9];
       if (q[4] > 0.05) { if (LB.some((o) => bb[0] < o[2] && bb[2] > o[0] && bb[1] < o[3] && bb[3] > o[1])) continue; LB.push(bb); }
@@ -2050,7 +2058,8 @@ class Component extends DCLogic {
     g.globalAlpha = 1;
     this._mapPins = pins;
     // OSM attribution (only on the full map, not in the stage)
-    if (!inStage && kv) { g.font = FONTS; g.textAlign = 'right'; g.fillStyle = '#827C71'; g.fillText(w < 560 ? '© OpenStreetMap contributors' : '© OpenStreetMap contributors · Natural Earth', w - 8, h - 8); }
+    if (this._kkA === undefined) this._kkA = !!document.querySelector('.kk-attr');   /* osion oma lähderivi riittää */
+    if (!inStage && kv && !this._kkA) { g.font = FONTS; g.textAlign = 'right'; g.fillStyle = '#827C71'; g.fillText(w < 560 ? '© OpenStreetMap contributors' : '© OpenStreetMap contributors · Natural Earth', w - 8, h - 8); }
   }
   /* ---------- Section 3: illustrated exploded stack ---------- */
   renderVals() {
@@ -2228,8 +2237,9 @@ function nearest(st,s){var mid=line(s),b=-1,bd=1e9;for(var i=0;i<st.length;i++){
 function mark(st,i){for(var k=0;k<st.length;k++)st[k].classList.toggle('on',k===i);}
 function step(s){var st=s.querySelectorAll('[data-step]');if(!st.length)return;var kind=s.getAttribute('data-live'),i;
  if(kind==='sld'){var f=st[0].getBoundingClientRect(),l=st[st.length-1].getBoundingClientRect(),p=(line(s)-f.top)/Math.max(1,l.bottom-f.top);p=Math.max(0,Math.min(0.999,p));c._p3Lock=p;c._p3=p;i=Math.min(st.length-1,Math.floor(p*st.length));if(last[s.id]!==i){last[s.id]=i;mark(st,i);}return;}
- i=nearest(st,s);
- if(kind==='map'){var lb=st[st.length-1].getBoundingClientRect(),ln=line(s),vm=s.querySelector('.kk-maps'),vr=vm&&vm.getBoundingClientRect(),stk=vr&&vr.left<innerWidth*0.3&&vr.top<=110&&vr.bottom<innerHeight*0.8,endY=stk?vr.bottom:innerHeight*0.12;c._mapP=Math.max(0,Math.min(1,(ln-lb.top)/Math.max(1,ln-endY)));}
+ var tb=kind==='map'&&s.hasAttribute('data-tabs');
+ if(tb){var rc=s.querySelector('.kk-r:checked');i=rc?+rc.id.slice(2):0;c._mapP=i===st.length-1?1:0;}else i=nearest(st,s);
+ if(kind==='map'&&!tb){var lb=st[st.length-1].getBoundingClientRect(),ln=line(s),vm=s.querySelector('.kk-maps'),vr=vm&&vm.getBoundingClientRect(),stk=vr&&vr.left<innerWidth*0.3&&vr.top<=110&&vr.bottom<innerHeight*0.8,endY=stk?vr.bottom:innerHeight*0.12;c._mapP=Math.max(0,Math.min(1,(ln-lb.top)/Math.max(1,ln-endY)));}
  if(i<0||last[s.id]===i)return;last[s.id]=i;mark(st,i);
  if(kind==='map'){var r=s.querySelector('#kk'+i);if(r)r.checked=true;var o={};for(var j=0;j<MAPK.length;j++)o[MAPK[j]]=(j===0||j===i)?1:0;if(c._you)o.site=1;c._mapCur=MAPK[i];c.setMapLayers(o);}
  else if(kind==='proc'){var HB=c._HB;c._ht=HB[Math.min(i,HB.length-1)]+0.01;}}
@@ -2243,7 +2253,7 @@ addEventListener('scroll',tick,{passive:true});addEventListener('resize',functio
 function stOf(el){var y=el&&el.closest('.kk-you');return y?y.querySelector('.kk-st'):null;}
 function say(k){if(!gb)return;var st=act||stOf(gb);[].forEach.call(sec.querySelectorAll('.kk-st'),function(x){if(x!==st)x.textContent='';});if(!st)return;st.textContent=gb.getAttribute('data-'+k)||'';var g=gb.getAttribute('data-go');
  if(g&&l6&&!l6.contains(st)&&(k==='ok'||k==='tap')){var a=document.createElement('a');a.href='#';a.className='kk-go';a.textContent=g;a.addEventListener('click',function(e){e.preventDefault();go6();});st.appendChild(document.createTextNode(' '));st.appendChild(a);}}
-function go6(){var y=l6.getBoundingClientRect().top+scrollY-line(sec)+Math.min(l6.offsetHeight,innerHeight*0.4)/2;scrollTo({top:Math.max(0,y),behavior:'smooth'});}
+function go6(){if(sec.hasAttribute('data-tabs')){pick(sec,ls.length-1);return;}var y=l6.getBoundingClientRect().top+scrollY-line(sec)+Math.min(l6.offsetHeight,innerHeight*0.4)/2;scrollTo({top:Math.max(0,y),behavior:'smooth'});}
 function put(lon,lat,k,n,lab){if(!c||!c._map||!c._kd){if((n||0)<25)setTimeout(function(){put(lon,lat,k,(n||0)+1,lab);},300);return;}var b=c._map.bbox;if(!(lon>b.x0&&lon<b.x1&&lat>b.y0&&lat<b.y1)){say('out');return;}
  window.SAMA_MAP_SITE=c._ll([lon,lat]);c._you=1;var L=c._kd.layers[c._kd.layers.length-1],HU=c._mapHome()==='ee'?'EE':'FI';
  if(L&&L.view&&L.view[HU]){if(!L._v0)L._v0=L.view[HU].slice();var w=(L._v0[2]-L._v0[0])/2,h=(L._v0[3]-L._v0[1])/2;L.view[HU]=[lon-w,lat-h,lon+w,lat+h];}
@@ -2254,9 +2264,11 @@ function paikka(lon,lat,lab){if(!l6)return;var o={before:l6.querySelector('.btn-
 /* 06.11.2026: osoitehaku (oma palvelin → Maa- ja Ruumiamet / Maanmittauslaitos); tila sen lomakkeen viereen, jota käytettiin */
 [].forEach.call(sec.querySelectorAll('.kk-addr'),function(fm){var pend=false,go=function(){needP().then(function(P){P.search(fm,function(r){act=stOf(fm);start();put(r.lon,r.lat,'addr',0,r.t);});if(pend){pend=false;fm.dispatchEvent(new Event('submit',{cancelable:true}));}}).catch(function(){});};fm.addEventListener('focusin',go,{once:true});fm.addEventListener('pointerenter',go,{once:true});fm.addEventListener('submit',function(e){e.preventDefault();if(!fm._kp){pend=true;go();}});});
 [].forEach.call(gbs,function(bt){if(!('geolocation' in navigator)){bt.hidden=true;return;}bt.addEventListener('click',function(){act=stOf(bt);start();say('wait');navigator.geolocation.getCurrentPosition(function(p){put(p.coords.longitude,p.coords.latitude,'ok');},function(){say('no');},{enableHighAccuracy:false,timeout:10000,maximumAge:600000});});});
-if(cv)cv.addEventListener('click',function(e){if(!c||!c._mapInv||!c._map)return;var on=sec.querySelector('[data-step].on');act=stOf(on&&on===l6?l6.querySelector('.kk-geo'):gb);var r=cv.getBoundingClientRect(),M=c._mapInv,q0=M[2]+(e.clientX-r.left-M[0])/(M[4]*M[5]),q1=M[3]+(e.clientY-r.top-M[1])/M[4],b=c._map.bbox;put(b.x0+q0*(b.x1-b.x0),b.y1-q1*(b.y1-b.y0),'tap');});
+if(cv)cv.addEventListener('click',function(e){if(!c||!c._mapInv||!c._map)return;var on=sec.querySelector('[data-step].on');var tb=sec.hasAttribute('data-tabs');act=stOf(tb||(on&&on===l6)?l6.querySelector('.kk-geo'):gb);if(tb)pick(sec,ls.length-1);var r=cv.getBoundingClientRect(),M=c._mapInv,q0=M[2]+(e.clientX-r.left-M[0])/(M[4]*M[5]),q1=M[3]+(e.clientY-r.top-M[1])/M[4],b=c._map.bbox;put(b.x0+q0*(b.x1-b.x0),b.y1-q1*(b.y1-b.y0),'tap');});
 })();
-secs.forEach(function(s){[].forEach.call(s.querySelectorAll('[data-jump]'),function(el){el.addEventListener('click',function(e){var t=s.querySelector('[data-step="'+el.getAttribute('data-jump')+'"]');if(!t)return;e.preventDefault();var y=t.getBoundingClientRect().top+scrollY-line(s)+Math.min(t.offsetHeight,innerHeight*0.4)/2;scrollTo({top:Math.max(0,y),behavior:'smooth'});});});});
+/* v64: data-tabs = kartta yhdellä ruudulla; painike (radio) vaihtaa tason, vieritys ei */
+function pick(s,n){var r=s.querySelector('#kk'+n);if(r&&!r.checked)r.checked=true;tick();}
+secs.forEach(function(s){if(s.hasAttribute('data-tabs')){s.addEventListener('change',function(e){if(e.target.classList.contains('kk-r'))tick();});return;}[].forEach.call(s.querySelectorAll('[data-jump]'),function(el){el.addEventListener('click',function(e){var t=s.querySelector('[data-step="'+el.getAttribute('data-jump')+'"]');if(!t)return;e.preventDefault();var y=t.getBoundingClientRect().top+scrollY-line(s)+Math.min(t.offsetHeight,innerHeight*0.4)/2;scrollTo({top:Math.max(0,y),behavior:'smooth'});});});});
 })();
 /* 06.11.2026: kartan "Vie paikka arviopyyntöön" toiselta sivulta — täytä näkyvä paikkakenttä ja siisti osoite */
 (function(){var h=location.hash,i=h.indexOf('&p=');if(i<0)return;var id=h.slice(1,i),v='';try{v=decodeURIComponent(h.slice(i+3));}catch(e){}var f=document.getElementById('f-place-a');if(f&&v)f.value=v.slice(0,200);try{history.replaceState(null,'','#'+id);}catch(e){}var t=document.getElementById(id);if(t)setTimeout(function(){t.scrollIntoView();},60);})();

@@ -545,33 +545,31 @@ PIILOTETUT = {'ralos-rls-585'}
 def nakyy(p): return p['mk'] not in PIILOTETUT_VALMISTAJAT and p['id'] not in PIILOTETUT
 
 NOTE_AURINKO = {
-    'fi': 'Tekniset tiedot ovat valmistajien datalehdiltä ja esitteistä. Paneelit, voimalan koko ja invertterit valitaan kohteenne kulutuksen, katon ja liittymän mukaan, '
-          'ja vaihtoehdot vertaillaan kirjallisessa arviossa samoilla luvuilla. Varavoima koskee valittuja piirejä, jotka suunnitellaan kohdekäynnillä.',
-    'et': 'Tehnilised andmed on tootjate andmelehtedelt ja brošüüridelt. Paneelid, jaama suurus ja inverterid valitakse teie objekti tarbimise, katuse ja liitumise järgi '
-          'ning variante võrreldakse kirjalikus hinnangus samade numbritega. Varutoide hõlmab valitud ahelaid, mis kavandatakse objektikülastusel.',
+    'fi': 'Tekniset tiedot ovat valmistajien datalehdiltä ja esitteistä. Paneelit, voimalan koko ja invertterit valitaan kohteenne kulutuksen, katon ja liittymän mukaan. '
+          'Varavoima koskee valittuja piirejä, jotka suunnitellaan kohdekäynnillä.',
+    'et': 'Tehnilised andmed on tootjate andmelehtedelt ja brošüüridelt. Paneelid, jaama suurus ja inverterid valitakse teie objekti tarbimise, katuse ja liitumise järgi. '
+          'Varutoide hõlmab valitud ahelaid, mis kavandatakse objektikülastusel.',
 }
 NOTE_LATAUS = {
-    'fi': 'Tekniset tiedot ovat valmistajien datalehdiltä. Latauspisteiden määrä, teho ja kuormanhallinta mitoitetaan pysäköinnin, käytön ja liittymän mukaan, '
-          'ja vaihtoehdot vertaillaan kirjallisessa arviossa samoilla luvuilla.',
-    'et': 'Tehnilised andmed on tootjate andmelehtedelt. Laadimispunktide arv, võimsus ja koormuse juhtimine valitakse parkla, kasutuse ja liitumise järgi '
-          'ning variante võrreldakse kirjalikus hinnangus samade numbritega.',
+    'fi': 'Tekniset tiedot ovat valmistajien datalehdiltä. Latauspisteiden määrä, teho ja kuormanhallinta mitoitetaan pysäköinnin, käytön ja liittymän mukaan.',
+    'et': 'Tehnilised andmed on tootjate andmelehtedelt. Laadimispunktide arv, võimsus ja koormuse juhtimine valitakse parkla, kasutuse ja liitumise järgi.',
 }
 NOTE_KAIKKI = {
-    'fi': 'Tekniset tiedot ovat valmistajien datalehdiltä, esitteistä ja tuotesivuilta. Valmistaja ja malli valitaan kohteenne kulutuksen, liittymän ja tilan mukaan, '
-          'ja vaihtoehdot vertaillaan kirjallisessa arviossa samoilla luvuilla. Pienkohteiden ja kotien tuotteet löytyvät omalla suodattimellaan.',
-    'et': 'Tehnilised andmed on tootjate andmelehtedelt, brošüüridelt ja tootelehtedelt. Tootja ja mudel valitakse teie objekti tarbimise, liitumise ja ruumi järgi '
-          'ning variante võrreldakse kirjalikus hinnangus samade numbritega. Väikeobjektide ja kodude tooted leiate eraldi filtri alt.',
+    'fi': 'Tekniset tiedot ovat valmistajien datalehdiltä, esitteistä ja tuotesivuilta. Valmistaja ja malli valitaan kohteenne kulutuksen, liittymän ja tilan mukaan. '
+          'Pienkohteiden ja kotien tuotteet löytyvät omalla suodattimellaan.',
+    'et': 'Tehnilised andmed on tootjate andmelehtedelt, brošüüridelt ja tootelehtedelt. Tootja ja mudel valitakse teie objekti tarbimise, liitumise ja ruumi järgi. '
+          'Väikeobjektide ja kodude tooted leiate eraldi filtri alt.',
 }
 
 TXT = {
     'fi': dict(src='Lähde', read='luettu', checked='tarkistettu', group='Tuoteryhmä', tab='Näytä',
                note='Tekniset tiedot ovat valmistajien datalehdiltä ja tuotesivuilta. Varavoima koskee valittuja piirejä, jotka suunnitellaan kohdekäynnillä. '
-                    'Valmistaja ja malli valitaan kohteenne kulutuksen, liittymän ja tilan mukaan, ja vaihtoehdot vertaillaan kirjallisessa arviossa samoilla luvuilla.',
+                    'Valmistaja ja malli valitaan kohteenne kulutuksen, liittymän ja tilan mukaan.',
                more='Muut mallit ja ratkaisut', more_l='Tiedot valmistajien tuotesivuilta ja tiedotteista.',
                cols=('Malli', 'Tyyppi', 'Päätiedot', 'Lähde')),
     'et': dict(src='Allikas', read='loetud', checked='kontrollitud', group='Tooterühm', tab='Näita',
                note='Tehnilised andmed on tootjate andmelehtedelt ja tootelehtedelt. Varutoide hõlmab valitud ahelaid, mis kavandatakse objektikülastusel. '
-                    'Tootja ja mudel valitakse teie objekti tarbimise, liitumise ja ruumi järgi ning variante võrreldakse kirjalikus hinnangus samade numbritega.',
+                    'Tootja ja mudel valitakse teie objekti tarbimise, liitumise ja ruumi järgi.',
                more='Teised mudelid ja lahendused', more_l='Andmed tootjate tootelehtedelt ja pressiteadetest.',
                cols=('Mudel', 'Tüüp', 'Põhiandmed', 'Allikas')),
 }
@@ -742,10 +740,10 @@ ETUSIVU_N = 3       # tuotetta per ryhmä (lista voi olla pidempi: kielirajatut 
 ETUSIVU_SPEC = 2    # päätietoa per kortti
 ETUSIVU_TXT = {
     'fi': dict(h='Poimintoja valikoimasta', lead='Tekniset tiedot ovat valmistajien datalehdiltä ja tuotesivuilta.',
-               note='Valmistaja ja malli valitaan kohteenne kulutuksen, liittymän ja tilan mukaan, ja vaihtoehdot vertaillaan kirjallisessa arviossa samoilla luvuilla.',
+               note='Valmistaja ja malli valitaan kohteenne kulutuksen, liittymän ja tilan mukaan.',
                allp='Kaikki tuotteet', allp_url='/kumppanit/#valikoima'),
     'et': dict(h='Näiteid valikust', lead='Tehnilised andmed on tootjate andmelehtedelt ja tootelehtedelt.',
-               note='Tootja ja mudel valitakse teie objekti tarbimise, liitumise ja ruumi järgi ning variante võrreldakse kirjalikus hinnangus samade numbritega.',
+               note='Tootja ja mudel valitakse teie objekti tarbimise, liitumise ja ruumi järgi.',
                allp='Kõik tooted', allp_url='/partnerid/#valik'),
 }
 # Ryhmän painike korttien alla (Martin 9.11.2026 klo 21.30: iso tyhjä "Koko valikoima" -kortti pois, tilalle pieni painike)
