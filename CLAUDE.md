@@ -901,3 +901,6 @@ tai tuotekatalogit. Tehty omaan haaraan vertailtavaksi draftin rinnalla (Netlify
 - Daniel myös Yhteystiedot/Kontakt-sivulle Madiksen jälkeen: puhelin ja toistaiseksi info@samaenergia.fi, kunnes hänellä on oma
   osoite (Madis 30.12.2026); sama sähköposti Meistä/Meist-sivulla. Neljä ihmistä rivissä, yrityksen tiedot koko rivin levyisenä alla
   (alasivut.css `.lt .ccard.co`).
+- Meistä-sivun verkosto-osio: "valitaan kohteen mukaan Fingridin hyväksymistä reservitoimittajista" palasi v71-tiedoston mukana → v62:n
+  sanamuoto "valitaan kohteen mukaan ja nimetään tarjouksessa", vartija `reservitoimittaja-v62`. Muut v62-lauseet tarkistettu julkisia
+  sivuja vasten 30.12.2026: vanhoja sanamuotoja ei ole.
