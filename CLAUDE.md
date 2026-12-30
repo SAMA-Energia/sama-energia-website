@@ -904,3 +904,16 @@ tai tuotekatalogit. Tehty omaan haaraan vertailtavaksi draftin rinnalla (Netlify
 - Meistä-sivun verkosto-osio: "valitaan kohteen mukaan Fingridin hyväksymistä reservitoimittajista" palasi v71-tiedoston mukana → v62:n
   sanamuoto "valitaan kohteen mukaan ja nimetään tarjouksessa", vartija `reservitoimittaja-v62`. Muut v62-lauseet tarkistettu julkisia
   sivuja vasten 30.12.2026: vanhoja sanamuotoja ei ole.
+
+## v71-3 — Meistä-sivun viesti (LUONNOS 30.12.2026, ei julkaistu ennen Madiksen hyväksyntää)
+
+- Madis 30.12.2026: lause "Meile on auasi, et see tee oleks teile läbipaistev, sujuv ja etteaimatav" ei ole paras, Meist-osion viestiä pitää
+  työstää ammattimaisesti. Samana päivänä: SAMA perustettiin myös läpinäkyväksi integraatiokumppaniksi, joka tekee siirtymästä sujuvamman ja
+  helpomman luotettavien kumppaneiden kautta.
+- "Mida see teile tähendab" / "Mitä se teille tarkoittaa": kaksi ensimmäistä lausetta ennallaan. Kunnia-asia-lause ja "kokonaisvaltainen
+  kumppani … tuottava omaisuuserä" -lause korvattu toisella kappaleella: miksi SAMA perustettiin ja kolme asiaa, jotka asiakas voi tarkistaa.
+  Läpinäkyvä = hinta, aikataulu ja kumppanin valinnan syy ennen päätöstä; sujuva = valmistaja, asentaja ja aggregaattori samassa projektissa,
+  luvat ja verkkoyhtiö SAMAn hoidossa; ennakoitava = laitteet tilataan vasta, kun hinta ja liittymän teho on vahvistettu.
+- Jokainen väite on jo julkisella sivulla (etusivun vaiheet 3–5, Palvelut, Kumppanit) ja lupauslistassa (kohdat kontakt, hind, liit, bron).
+- Perustelu: konkreettinen kieli lisää tyytyväisyyttä ja ostohalukkuutta (Packard & Berger 2021, Journal of Consumer Research 47(5), 787–806).
+- AVOIN: Madiksen hyväksyntä, FI natiivitarkistus (Martin).

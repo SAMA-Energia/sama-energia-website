@@ -232,7 +232,7 @@
 /* v64 (30.12.2026): tarina ja tiimi samassa tummassa osiossa — kaksi kultaista linjaa yhtyy yhdeksi kuten kaapelit etusivun kuvassa */
 .lt .tume .lead{max-width:none;margin-top:14px;font-size:clamp(19px,1.7vw,23px)}
 .lugu-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px clamp(36px,8vw,120px);margin-top:clamp(32px,4vw,52px)}
-.lugu-2 h3{margin:0 0 12px;font:400 26px/1.2 var(--font-display);color:var(--ink)}.lugu-2 p{margin:0;font-size:17px;line-height:1.62;color:var(--ink-2)}
+.lugu-2 h3{margin:0 0 12px;font:400 26px/1.2 var(--font-display);color:var(--ink)}.lugu-2 p{margin:0;font-size:17px;line-height:1.62;color:var(--ink-2)}.lugu-2 p+p{margin-top:14px}
 .lugu-w{margin:clamp(20px,2.4vw,32px) 0 0}.lugu-j{display:block;width:100%;height:clamp(110px,13vw,170px);overflow:visible;filter:drop-shadow(0 0 7px rgba(232,209,147,.55))}.lugu-j .l1,.lugu-j .l2{display:none}.lood{margin-top:clamp(34px,4vw,56px)}.lt .tume .lugu-2+.join{margin-top:clamp(40px,4.4vw,60px)}.lt .tume .lugu-2+.join{margin-top:clamp(40px,4.4vw,60px)}.lt .tume .lood .person p:not(.contact){font-size:15.5px;line-height:1.58}.lood .contact{margin-top:auto;padding-top:6px}@media (max-width:1100px){.lugu-j .l4{display:none}.lugu-j .l2{display:inline}}@media (max-width:640px){.lugu-j .l2{display:none}.lugu-j .l1{display:inline}}.lugu-j path{fill:none;stroke:#C7A45C;stroke-width:2.5;vector-effect:non-scaling-stroke}
 /* rajaus on sisemmässä svg:ssä: IntersectionObserver ei näe elementtiä, jonka oma clip-path on tyhjä (30.12.2026: viiva ei piirtynyt vierittäjälle) */
 .lugu-j{clip-path:inset(0 -20px -20px);transition:clip-path 1.5s var(--ease)}.js .lugu-w.pre .lugu-j{clip-path:inset(0 -20px 100%)}

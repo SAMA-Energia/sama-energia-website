@@ -3423,7 +3423,8 @@ Miten tämä tiimi syntyi
 Jokainen meistä tuli energia-alalle omaa tietään: myynnin, rakentamisen, rahoituksen ja järjestelmien kautta. Meitä yhdistää se, miten näemme verkon. Siinä kaikki jakavat saman taajuuden ja pitävät sen yhdessä tasapainossa, mutta päätös omasta energiasta kuuluu omistajalle. Sama on suomeksi ja viroksi sama sana, ja se on myös nimessämme. Itsenäisyys syntyy osallistumisesta: oma tuotanto, oma varasto ja oma päätösvalta yhteisen verkon sisällä.
 
 Mitä se teille tarkoittaa
-Ratkaisunne parissa ovat alusta asti kaikki neljä: markkinan tuntija, rakentaja, rahoituksen osaaja ja projektipäällikkö. Ratkaisu syntyy teidän tarpeestanne, ja teillä on yksi yhteyshenkilö ensimmäisestä puhelusta toimivaan järjestelmään. Meille on kunnia-asia, että tämä tie on teille läpinäkyvä, sujuva ja ennakoitava. Tavoitteemme on olla yritysten kokonaisvaltainen kumppani energiamarkkinalla, jotta yrityksen oma liittymä on tuottava omaisuuserä eikä pelkkä kuluerä.
+Ratkaisunne parissa ovat alusta asti kaikki neljä: markkinan tuntija, rakentaja, rahoituksen osaaja ja projektipäällikkö. Ratkaisu syntyy teidän tarpeestanne, ja teillä on yksi yhteyshenkilö ensimmäisestä puhelusta toimivaan järjestelmään.
+Perustimme SAMAn, jotta yrityksen ei tarvitsisi koota energiajärjestelmäänsä yksin. Tuomme valmistajan, asentajan ja aggregaattorin samaan projektiin, hankimme luvat ja asioimme verkkoyhtiön kanssa puolestanne. Ennen päätöstä näette hinnan, aikataulun ja jokaisen kumppanin kohdalla syyn, miksi valitsimme sen. Laitteet tilaamme vasta, kun hinta ja liittymän teho on vahvistettu.
 
 Rekrytoimme myynnin ja asennuksen osaajia Suomessa ja Virossa. Kirjoittakaa osoitteeseen info@samaenergia.fi.
 
@@ -7263,7 +7264,8 @@ Kuidas see kooslus tekkis
 Igaüks meist jõudis energiani oma teed pidi: müügi, ehitamise, rahanduse ja süsteemide kaudu. Meid ühendab see, kuidas me võrku näeme. Seal jagavad kõik sama sagedust ja hoiavad seda koos tasakaalus, aga otsus oma energia üle kuulub omanikule. Sama on eesti ja soome keeles sama sõna ja see on ka meie nimes. Iseseisvus sünnib osalemisest: oma tootmine, oma salvesti ja oma otsustusõigus ühise võrgu sees.
 
 Mida see teile tähendab
-Teie lahenduse juures on algusest peale kõik neli: turu tundja, ehitaja, rahanduse inimene ja projektijuht. Lahendus sünnib teie vajadusest ja teil on üks kontaktisik esimesest kõnest töötava süsteemini. Meile on auasi, et see tee oleks teile läbipaistev, sujuv ja etteaimatav. Meie eesmärk on olla ettevõtete terviklik partner energiaturul, et nende oma liitumine oleks teeniv vara, mitte pelgalt kuluartikkel.
+Teie lahenduse juures on algusest peale kõik neli: turu tundja, ehitaja, rahanduse inimene ja projektijuht. Lahendus sünnib teie vajadusest ja teil on üks kontaktisik esimesest kõnest töötava süsteemini.
+Me lõime SAMA selleks, et ettevõte ei peaks oma energiasüsteemi üksi kokku panema. Toome tootja, paigaldaja ja agregaatori ühte projekti, hangime load ja suhtleme teie eest võrguettevõtjaga. Enne otsust näete hinda, ajakava ja iga partneri juures põhjust, miks me ta valisime. Seadmed tellime alles siis, kui hind ja liitumise võimsus on kinnitatud.
 
 Värbame müügi- ja paigaldusspetsialiste Eestis ja Soomes. Kirjutage aadressile info@samaenergia.fi.
 
