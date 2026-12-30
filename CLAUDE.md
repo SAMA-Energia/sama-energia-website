@@ -898,3 +898,6 @@ tai tuotekatalogit. Tehty omaan haaraan vertailtavaksi draftin rinnalla (Netlify
   alue vahvistuu, ei "kasva", kuten Meistä-sivulla ("alueesta vahvan" / "piirkonna tugevaks"). Vakaumus, ei lupaus: ei lukua, ei "teidän".
 - Kappale lauseen alla ennallaan. AVOIN: FI natiivitarkistus (Martin).
 - Danielin puhelinnumero etusivun tiimiosioon ja Meistä/Meist-sivulle samaan muotoon kuin muilla (Madis 30.12.2026).
+- Daniel myös Yhteystiedot/Kontakt-sivulle Madiksen jälkeen: puhelin ja toistaiseksi info@samaenergia.fi, kunnes hänellä on oma
+  osoite (Madis 30.12.2026); sama sähköposti Meistä/Meist-sivulla. Neljä ihmistä rivissä, yrityksen tiedot koko rivin levyisenä alla
+  (alasivut.css `.lt .ccard.co`).
