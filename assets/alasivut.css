@@ -13,8 +13,8 @@
 .lt .km-paysp{background:rgba(138,106,42,.06)}
 
 /* ---------- painikkeet ja linkit ---------- */
-.lt .btn-primary{background:#12110F;color:#F7F3EA}
-.lt .btn-primary:hover{background:#2C2924}.lt .btn-primary:active{background:#000}
+.lt .btn-primary{background:#D4B574;color:#14120D}   /* kulta myös vaalealla (Madis 30.12.2026) */
+.lt .btn-primary:hover{background:#C7A45C}.lt .btn-primary:active{background:#B8954F}
 .lt .btn-ghost{color:#12110F;border-color:rgba(18,17,15,.28)}
 .lt .btn-ghost:hover{border-color:#12110F;background:rgba(18,17,15,.04)}
 .lt .btn:focus-visible{outline-color:#12110F}
@@ -97,8 +97,8 @@
 .tuo-f label{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:8px 15px;border:1px solid var(--line-2);border-radius:999px;background:var(--card);font:500 14.5px/1.2 var(--font-body);color:var(--ink);cursor:pointer;user-select:none;transition:background-color .2s,border-color .2s,color .2s}
 .tuo-f label span{font:600 12.5px/1 var(--font-body);color:var(--ink-3);font-variant-numeric:tabular-nums}
 .tuo-f label:hover{border-color:var(--ink)}
-.tuo-f input:checked+label{background:var(--ink);border-color:var(--ink);color:#F7F4EE}
-.tuo-f input:checked+label span{color:#CFC8B8}
+.tuo-f input:checked+label{background:#D4B574;border-color:#C7A45C;color:#14120D}
+.tuo-f input:checked+label span{color:#4A3D1F}
 .tuo-f input:focus-visible+label{outline:2px solid var(--gold-deep);outline-offset:2px}
 .tuo-g{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}
 .tc{display:flex;flex-direction:column;min-width:0;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;scroll-margin-top:96px}
