@@ -722,6 +722,12 @@ if (jsBytes > 20 * 1024) err(`assets/site.js ${jsBytes} tavua > 20 kt`);
 for (const f of ['assets/site.css', 'assets/fonts.css', 'assets/site.js', 'assets/alasivut.css']) if (/googleapis|gstatic|https?:\/\//.test(read(f))) err(`${f} viittaa ulkoiseen osoitteeseen`);
 /* v53: alasivujen vaalea teema ja tuotevalikoima omassa tiedostossaan (ladataan vain alasivuille). */
 { const b = statSync(join(ROOT, 'assets/alasivut.css')).size; if (b > 40 * 1024) err(`assets/alasivut.css ${b} tavua > 40 kt`); }
+/* Painikkeet ovat aina kultaisia, myös vaalealla pohjalla (Madis 30.12.2026). Vartija kaataa tarkistuksen, jos .btn-primary saa muun taustan. */
+for (const f of ['assets/site.css', 'assets/alasivut.css', 'assets/kartta.css'])
+  for (const [, sel, body] of read(f).matchAll(/([^{}]*\.btn-primary[^{}]*)\{([^}]*)\}/g)) {
+    const bg = /background(?:-color)?:\s*([^;}]+)/.exec(body);
+    if (bg && !/^#(?:D4B574|E2C88E|C7A45C|B8954F)$/i.test(bg[1].trim())) err(`${f}: painikkeen tausta ei ole kultaa (${sel.trim()} → ${bg[1].trim()})`);
+  }
 /* 5.11.2026: kartan sijaintipainike (kk-geo etusivulla, km-geo /verkko/- ja /vork/-sivulla) toimii vain, jos
    Permissions-Policy sallii sijainnin omalle alkuperälle — geolocation=() esti sen tuotannossa kokonaan. */
 {

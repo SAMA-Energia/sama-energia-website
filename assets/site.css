@@ -647,7 +647,7 @@ h1 em,h2 em{color:var(--gold-2)}
 .map-tip small{color:var(--ink-3)}
 .k-chalk{--paper:#F7F4EE;--paper-2:#EFEBE3;--paper-3:#E7E1D6;--ink:#12110F;--ink-2:#4A453C;--ink-3:#6B655A;--line:#DED7C9;--line-2:#C9C1B1;--gold:#8A6A2A;--gold-2:#97752F;--gold-deep:#7A5E22;--gold-soft:#E9DFC6;--gold-pale:#EFE7D3;background:#F7F4EE;color:#12110F;color-scheme:light}
 .k-chalk .btn-ghost{background:transparent;border-color:rgba(18,17,15,.28)}.k-chalk .btn-ghost:hover{border-color:#12110F;background:rgba(18,17,15,.04)}
-.k-chalk .btn-primary{background:#12110F;color:#F7F3EA}.k-chalk .btn-primary:hover{background:#2C2924}.k-chalk .btn-primary:active{background:#000}
+.k-chalk .btn-primary:hover{background:#C7A45C}.k-chalk .btn-primary:active{background:#B8954F}
 .k-chalk .field input,.k-chalk .field select,.k-chalk .field textarea{background:#FFFDF8}
 .k-hero{--hh:clamp(600px,calc(100vh - 130px),860px);position:relative;overflow:hidden;background:#0A0A09}
 .k-hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.84fr);gap:clamp(36px,4.5vw,76px);align-items:center;min-height:var(--hh)}

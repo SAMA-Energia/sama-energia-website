@@ -881,3 +881,10 @@ tai tuotekatalogit. Tehty omaan haaraan vertailtavaksi draftin rinnalla (Netlify
   on commitattu → tyhjä review.json, jolloin vanhat tekstit eivät jää julkiseen tiedostoon.
 - Julkaistu mainiin Madiksen päätöksellä 30.12.2026. AVOIN: natiivitarkistus (FI Martin, ET Madis); kunkin tiimiläisen oma suostumus
   kuvaansa (kuva poistetaan heti pyynnöstä).
+
+## v71-1 — painikkeet kultaisiksi (Madis 30.12.2026)
+
+- Madis: painikkeet takaisin kultaisiksi. Pääpainikkeet (`.btn-primary`) ovat kultaisia (#D4B574, teksti #14120D) kaikilla sivuilla,
+  myös vaalealla pohjalla (`.k-chalk`, `.lt`); samoin alasivujen valittu suodatin. Kumoaa v44:n "vaalealla musta" ja v53:n
+  "painikkeet grafiittina". Hiiren alla ja painettuna tummempi kulta (#C7A45C, #B8954F), jotta painike erottuu vaalealta.
+- verify-pages vartioi: `.btn-primary` ei saa muuta kuin kultaista taustaa.
