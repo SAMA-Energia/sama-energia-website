@@ -1039,7 +1039,7 @@
    },
    "concl": {
     "fi": "Fingrid hankkii joka tunti keskimäärin 1 500 MW reservikapasiteettia ja arvioi tarvitsevansa vuoteen 2030 mennessä 1 200 MW lisää, ja reservien kustannukset katetaan tasepalvelumaksuilla, joita Fingrid perii tasevastaavilta.",
-    "et": "Balti põhivõrguettevõtjate prognoosis kasvab mFRR-reservi vajadus 2035. aastaks üles 604-lt 754 megavatini ja alla 691-lt 991 megavatini. Reservide kulu maksab alates 2026. aastast iga tarbija oma elektriarvel 3,73 eurot megavatt-tunni kohta."
+    "et": "Balti põhivõrguettevõtjate prognoosis kasvab mFRR-reservi vajadus 2035. aastaks üles 604-lt 754 megavatini ja alla 691-lt 991 megavatini. Reservide kulu maksab alates 2026. aastast iga tarbija oma elektriarvel: 2,97 eurot megavatt-tunni kohta alates 1. jaanuarist 2027 ja 3,89 eurot alates 1. maist 2027."
    },
    "big": {
     "FI": {
@@ -1059,7 +1059,8 @@
       "et": "mFRR üles vajadus Balti juhtimisplokis 2026 → 2035 · alla 691 → 991 MW"
      },
      "src": [
-      "el-frr"
+      "el-frr",
+      "el-kiisa"
      ]
     }
    },
@@ -1070,8 +1071,8 @@
      "src": "fg-tase"
     },
     "EE": {
-     "fi": "Jokainen sähkönkäyttäjä maksaa vuodesta 2026 laskullaan tasapainotuskapasiteetin kulua 3,73 €/MWh; rahat saavat reservejä tarjoavat voimalaitokset, eivät Elering tai valtio.",
-     "et": "Iga elektritarbija maksab alates 2026. aastast arvel tasakaalustamisvõimsuse kulu 3,73 €/MWh; raha saavad reserve pakkuvate elektrijaamade omanikud, mitte Elering ega riik.",
+     "fi": "Jokainen sähkönkäyttäjä maksaa vuodesta 2026 laskullaan tasapainotuskapasiteetin kulua, 2,97 €/MWh 1.1.2027 alkaen ja 3,89 €/MWh 1.5.2027 alkaen; rahat saavat reservejä tarjoavat voimalaitokset, eivät Elering tai valtio.",
+     "et": "Iga elektritarbija maksab alates 2026. aastast arvel tasakaalustamisvõimsuse kulu, 2,97 €/MWh alates 1.1.2027 ja 3,89 €/MWh alates 1.5.2027; raha saavad reserve pakkuvate elektrijaamade omanikud, mitte Elering ega riik.",
      "src": "el-tvk"
     }
    },
@@ -1571,7 +1572,8 @@
      },
      "src": [
       "el-2025",
-      "el-tvk"
+      "el-tvk",
+      "el-kiisa"
      ]
     }
    },
@@ -1628,10 +1630,10 @@
        "et": "Kes maksab"
       },
       "v": {
-       "fi": "3,73 €/MWh jokaisella laskulla 2026; rahat reservien tarjoajille",
-       "et": "3,73 €/MWh igal arvel 2026; raha reservide pakkujatele"
+       "fi": "jokaisella laskulla 2,97 €/MWh 1.1.2027 alkaen ja 3,89 €/MWh 1.5.2027 alkaen; rahat reservien tarjoajille",
+       "et": "igal arvel 2,97 €/MWh alates 1.1.2027 ja 3,89 €/MWh alates 1.5.2027; raha reservide pakkujatele"
       },
-      "s": "Elering, 29.6.2026",
+      "s": {"fi": "Elering, 29.6.2026 ja lokakuu 2026", "et": "Elering, 29.6.2026 ja oktoober 2026"},
       "src": "el-tvk"
      },
      {
@@ -1948,6 +1950,15 @@
    "title": "Tasakaalustamisvõimsuse kulu",
    "date": "29.6.2026",
    "url": "https://www.elering.ee/tasakaalustamisvoimsuse-kulu"
+  },
+  "el-kiisa": {
+   "pub": "Elering",
+   "title": "Elering vähendab Kiisa elektrijaama osalemist reserviturul ja alustab ettevalmistusi jaama rendile andmiseks",
+   "date": "oktoober 2026",
+   "url": "https://www.elering.ee/artikkel/elering-vahendab-kiisa-elektrijaama-osalemist-rese",
+   "fi": {
+    "date": "lokakuu 2026"
+   }
   },
   "el-frr": {
    "pub": "Elering, AST, Litgrid",
