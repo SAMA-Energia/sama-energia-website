@@ -286,7 +286,7 @@ Valmistaja ja malli valitaan kohteenne kulutuksen, liittymän ja tilan mukaan.
 Kumppanimme
 
 Tiimi
-Energianne kasvattaa yritystänne ja koko aluetta.
+Hyvin johdettu energia kasvattaa yritystä ja vahvistaa koko aluetta.
 Kun liittymä toimii yrityksen omaksi eduksi, raha ja päätösvalta pysyvät yrityksessä. Se antaa alueen teollisuudelle tilaa kasvaa ja uusille ratkaisuille paikan näyttää voimansa. Siksi perustimme SAMA Energian.
 Tarinamme
 
@@ -4303,7 +4303,7 @@ Tootja ja mudel valitakse teie objekti tarbimise, liitumise ja ruumi järgi.
 Meie partnerid
 
 Meeskond
-Teie energia kasvatab teie ettevõtet ja kogu piirkonda.
+Hästi juhitud energia kasvatab ettevõtet ja tugevdab kogu piirkonda.
 Kui liitumine töötab ettevõtte enda huvides, jäävad raha ja otsustusõigus ettevõttesse. See annab piirkonna tööstusele ruumi kasvada ja uutele lahendustele koha, kus end tõestada. Selleks me SAMA Energia lõimegi.
 Meie lugu
 
